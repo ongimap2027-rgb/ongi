@@ -1,0 +1,549 @@
+'use strict';
+const $=s=>document.querySelector(s);
+const phoneLayout=matchMedia('(max-width: 800px)');
+const mobile=()=>phoneLayout.matches;
+const elPane=$('#pane'),content=$('#pane-content'),dialog=$('#dialog'),search=$('#search'),listBtn=$('#listbtn');
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
+const rows=new Map([...places,...routes].map(p=>[p.id,p]));
+const get=id=>rows.get(id);
+const typeWord={sauna:'사우나',camp:'캠핑장',all:'전체'};
+const regions=['전국','서울','경기','인천','강원','충북','충남','대전','세종','전북','전남','광주','경북','경남','대구','울산','부산','제주'];
+const bathLists=[
+ {key:'domestic',link:'baths',label:'전국'},
+ {key:'capital',link:'seoul-bundang',label:'서울·분당'}
+].map(list=>({...list,theme:list.label+' '+places.filter(p=>p.bathLists?.includes(list.key)).length+'곳'}));
+const bathList=theme=>bathLists.find(list=>list.theme===theme);
+const themes={'모든 테마':null,...Object.fromEntries(bathLists.map(list=>[list.theme,null])),[saunaReviews]:null,'찜질방 50선':null,[campReviews]:null,'디지털 디톡스':/휴대폰 보관|휴대폰 사용 금지/,'호텔·리조트':/호텔|리조트|소노벨|소노캄|아난티|롯데호텔|그랜드 하얏트/,'온천':/온천|탄산수/,'프라이빗':/프라이빗|개인실|1인 |독립된|독채/,'찜질방':/찜질|한증막|숯가마|불가마/,'핀란드식':/핀란드/,'바다':/해변|바닷|해수욕장|오션뷰|바다|해안/,'숲':/숲|산자락|휴양림|편백나무/,'글램핑':/글램핑/,'카라반':/카라반/,'오토캠핑':/오토캠핑|자동차야영/};
+const topic=p=>[p.name,...p.tags,p.desc].join(' ');
+const compact=q=>q.toLowerCase().replace(/[\s·&()\-]/g,'').replace(/찝질/g,'찜질');
+const fullRegion={충북:'충청북도',충남:'충청남도',전북:'전라북도 전북특별자치도',전남:'전라남도',경북:'경상북도',경남:'경상남도',강원:'강원도 강원특별자치도',경기:'경기도',제주:'제주도 제주특별자치도'};
+const reviewCategory=theme=>(bathList(theme)||theme===saunaReviews)?'sauna':theme===campReviews?'camp':null;
+function matches(p,q){
+ const d=p.auto;
+ const camping=d?[campReviews,'오토캠핑 200',d.name,d.area,d.registryName,d.address,d.mapAddress,d.who,d.scene,d.facilities,d.summary].join(' '):'';
+ const b=p.spa;
+ const bathing=b?[saunaReviews,'사우나 200','찜질방 200',b.name,b.area,b.city,b.registryName,b.address,b.who,b.kind,b.facilities,b.nights,b.summary].join(' '):'';
+ const text=compact([...(p.aliases||[]),...(p.areaNames||[]),bathing,p.region,fullRegion[p.region]||'',p.city,p.address,p.name,camping,typeWord[p.type],p.type==='camp'?'야영장 캠핑':'사우나',...p.tags,p.desc,p.collection==='jjim50'?'찜질방 50선':'',p.detox?'디지털 디톡스 휴대폰 보관':'' ,newSpot(p)?'신상 신규':''].join(' '));
+ return q.trim().split(/\s+/).every(word=>{
+   if(word==='사우나')return p.type==='sauna';
+   if(['캠핑장','야영장','캠핑'].includes(word))return p.type==='camp';
+   return text.includes(compact(word))
+ });
+}
+const regionOrder=p=>regions.includes(p.region)?regions.indexOf(p.region):regions.length;
+const areaText=p=>p.region===p.city||p.city==='지점 미확인'?p.region:p.region+' '+p.city;
+const newSpot=p=>p.type==='sauna'&&p.opened>='2025'&&!!p.openSource;
+const sourceLink=(url,label)=>`<a class="source" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${icon('link',15)}${esc(label)}</a>`;
+const dist=(a,b)=>km(a,b)<.05?'같은 단지':'직선 '+kmText(km(a,b));
+const tripLength=r=>km(get(r.a),get(r.b));
+const courseGroups=[
+ {key:'all',label:'전체',list:routes},
+ {key:'newcourses',label:'새 코스',list:routes.filter(r=>r.recent)},
+ {key:'shortcourses',label:'직선 5km 이내',list:routes.filter(r=>tripLength(r)<=5).sort((p,q)=>tripLength(p)-tripLength(q))}
+];
+for(const g of courseGroups)g.stops=new Set(g.list.flatMap(r=>[r.a,r.b]));
+const currentGroup=()=>courseGroups.find(g=>g.key===state.courseView);
+let saved=new Set(),stored=true;
+try{saved=new Set(JSON.parse(localStorage.getItem('ongi-favorites-v1')||'[]').filter(id=>get(id)))}catch{stored=false}
+let toastTimer;
+function toast(message){
+ const box=$('#toast');box.textContent=message;box.classList.add('on');clearTimeout(toastTimer);toastTimer=setTimeout(()=>box.classList.remove('on'),2800);
+}
+let state={view:'home',category:'all',area:'전국',theme:'모든 테마',q:'',focus:null,offset:0,courseView:'all'};
+let stack=[],draft={},searchTimer;
+const atlas=createNaverMap(id=>openItem(id),toast);
+// Only category clicks opt into distance sorting. Never put coordinates in the
+// URL, bookmarks or navigation history. A pending fix can serve both categories.
+let proximity={status:'idle'};
+const nearbyList=()=>state.nearby&&!state.focus&&(state.view==='list'||state.view==='new');
+const positionMessages={
+ pending:'내 위치를 확인하고 있어요.',
+ denied:'가까운 순으로 보려면 위치 권한을 허용해 주세요.',
+ unavailable:'현재 위치를 확인할 수 없어요.',
+ timeout:'위치 확인이 지연되고 있어요.',
+ unsupported:'이 브라우저에서는 위치를 확인할 수 없어요.'
+};
+function requestPosition({center=false,fresh=false}={}){
+ if(center)toast(positionMessages.pending);
+ if(proximity.status==='pending'){
+   if(center)proximity.center=true;
+   return;
+ }
+ const request=proximity={status:'pending',center};
+ function finish(status,point){
+   if(proximity!==request)return;
+   proximity={status,point};
+   // The user may have changed category, opened details, or raised the sheet.
+   if(nearbyList())render('keep',true);
+   if(request.center){
+     if(point)atlas.control('locate',point);
+     else toast(positionMessages[status]);
+   }
+ }
+ try{
+   if(!navigator.geolocation)return finish('unsupported');
+   navigator.geolocation.getCurrentPosition(({coords})=>{
+     const {latitude:lat,longitude:lng}=coords;
+     if(!Number.isFinite(lat)||!Number.isFinite(lng)||Math.abs(lat)>90||Math.abs(lng)>180)return finish('unavailable');
+     finish('ready',{lat,lng});
+   },err=>finish(err.code===1?'denied':err.code===3?'timeout':'unavailable'),
+   {enableHighAccuracy:true,timeout:9000,maximumAge:fresh?0:30000});
+ }catch{finish('unavailable')}
+}
+const distanceText=d=>d<.05?'50m 이내':kmText(d);
+function nearbyHeader(first,distance){
+ const {status}=proximity;
+ const ready=Number.isFinite(distance);
+ const message=ready?'내 위치에서 가까운 순':status==='ready'?'현재 이용 가능한 장소가 없어요.':positionMessages[status];
+ const retry=status==='pending'||status==='unsupported'||(status==='ready'&&!ready)?'':`<button data-action="refresh-location">${icon('refresh',15)}${ready?'위치 갱신':'다시 시도'}</button>`;
+ const preview=ready?`<button class="nearest-place" data-action="expand" aria-controls="scrollbody">
+   <span class="kind ${first.type}">${icon(first.type,21)}</span>
+   <span class="nearest-info"><small>내 위치에서 직선 ${distanceText(distance)}</small><strong>${esc(first.name)}</strong></span>
+   ${icon('down',18)}</button>`:'';
+ return `<div class="nearby${ready?' ready':''}">
+   <div class="nearby-status"><span role="status">${icon('locate',16)}${message}</span>${retry}</div>${preview}</div>`;
+}
+function currentRows(){
+ const data=matchingPlaces();
+ if(state.courseView==='all')return data;
+ const ids=currentGroup().stops;
+ return data.filter(p=>ids.has(p.id));
+}
+function matchingPlaces(){
+ const section=bathList(state.theme);
+ return places.filter(p=>(state.category==='all'||p.type===state.category)&&(state.area==='전국'||p.region===state.area)&&(section?p.bathLists?.includes(section.key):state.theme===saunaReviews?!!p.spa:state.theme===campReviews?!!p.auto:state.theme==='찜질방 50선'?p.collection==='jjim50':!themes[state.theme]||themes[state.theme].test(topic(p)))&&(!state.q||matches(p,state.q))&&(state.view!=='new'||newSpot(p))&&(state.view!=='saved'||saved.has(p.id)||routes.some(r=>saved.has(r.id)&&(r.a===p.id||r.b===p.id))));
+}
+function saveButton(id,style=''){
+ let mark=saved.has(id);return `<button class="save ${style}${mark?' marked':''}" aria-label="${esc(get(id).title||get(id).name)} ${mark?'저장 취소':'저장'}" aria-pressed="${mark}" data-save="${id}">${icon('bookmark',20)}</button>`;
+}
+function save(id){
+ if(saved.has(id))saved.delete(id);else saved.add(id);
+ try{localStorage.setItem('ongi-favorites-v1',JSON.stringify([...saved]));stored=true}catch{stored=false}
+ for (const n of document.querySelectorAll(`[data-save="${id}"]`)){
+   n.classList.toggle('marked',saved.has(id));n.setAttribute('aria-pressed',saved.has(id));n.setAttribute('aria-label',(get(id).title||get(id).name)+(saved.has(id)?' 저장 취소':' 저장'));
+ }
+ toast((saved.has(id)?'저장함에 추가했어요.':'저장함에서 삭제했어요.')+(stored?'':' 브라우저를 닫으면 변경 내용이 사라져요.'));
+ if(state.view==='saved'&&!state.focus)render('keep',true);
+}
+const shortNames={c28:'도덕산캠핑장',jc01:'북수원온천',e19:'양양한스오토캠핑장',s0:'맥퀸즈 클럽 사우나',c17:'산정호수 온천사우나',e7:'해브나인 스파',w1:'오레브 핫스프링',w19:'서귀포자연휴양림',c32:'용인자연휴양림',s31:'상주은모래비치 캠핑장',e27:'미래지 오토캠핑장',c15:'율암온천 숯가마',s6:'등억알프스온천',s15:'소노캄 경주 스파',c25:'강동그린웨이',e10:'어반오아시스'};
+Object.assign(shortNames,{
+ e30:'안면도마린캠핑장',e13:'아일랜드 리솜',ac7132:'금성산성캠핑장',spa118:'담양온천',
+ ac100620:'영도 마리노',spa142:'태종대온천',ac2851:'창원휴양림',ac320:'광교호수공원',
+ ac2717:'제주돌하르방',spa076:'유성온천불가마',ac7541:'전월산캠핑장',spa083:'엠원업 스파',
+ s13:'거제해수보양온천',ac722:'대관령솔내음',spa063:'대관령 솔가마',s10:'스파밸리',
+ ac100790:'카멜리아힐즈',w13:'쏠비치 진도',w29:'광주시민의 숲',s4:'허심청',
+ spa174:'양남해수온천랜드',s35:'자전거공원 캠핑장',a2:'화천숲속야영장',w18:'관음사지구 야영장',
+ ac100764:'산우물쉼터',e12:'스파 도고',spa064:'척산온천휴양촌'
+});
+function routeCard(r){
+  const a=get(r.a), b=get(r.b);
+  return `<article class="course-card">
+    <button class="course-hit" data-open="${r.id}">
+      ${photo(r)}
+      <span class="course-title">${esc(r.title)}</span>
+      <span class="stops">${icon(a.type,18)}<span>${esc(shortNames[a.id]||a.name)}</span><span class="toward">${icon('right',13)}</span>${icon(b.type,18)}<span>${esc(shortNames[b.id]||b.name)}</span></span>
+    </button>${saveButton(r.id,'float')}
+  </article>`
+}
+function locationRow(p,distance=''){
+ return `<article class="place-row">
+    <button class="place-open" data-open="${p.id}">
+      ${rowThumb(p)}
+      <span class="row-info"><span class="row-kicker">${esc(areaText(p))}${p.inactive?` <em class="inactive-label">${esc(p.inactive.label)}</em>`:''}${distance?' · '+distance:''}${newSpot(p)?`<em>${p.opened} ${p.renew||'개장'}</em>`:''}</span>
+      <strong>${esc(p.name)}</strong><span class="row-tag">${esc(p.tags.slice(0,3).join(' · '))}</span></span>
+    </button>${saveButton(p.id)}
+ </article>`
+}
+function empty(msg,savedView=false){
+ return `<div class="empty">${icon(savedView?'bookmark':'search',34)}<h3>${msg}</h3><p>${savedView?'코스나 장소에서 책갈피를 눌러<br>다음에 갈 곳을 모아보세요.':'다른 지역이나 검색어를 선택해 보세요.'}</p><button class="secondary" data-action="home">${savedView?'추천 코스 둘러보기':'전체 지도 보기'}</button></div>`;
+}
+function title(label,sign,actions='',extra=''){
+ return `<div class="panel-head"><div class="heading"><h2>${icon(sign,24)}${label}${extra}</h2>${actions}</div></div>`;
+}
+function scrollBody(html){return `<div class="scroller" id="scrollbody">${html}</div>`}
+function displayCourses(data){
+ const ids=new Set((state.courseView==='all'?data:matchingPlaces()).map(p=>p.id));
+ const groups=courseGroups.map(g=>({...g,list:g.list.filter(r=>ids.has(r.a)||ids.has(r.b))}));
+ const valid=groups.find(g=>g.key===state.courseView).list;
+ const at=valid.length?state.offset%valid.length:0;
+ const list=valid.slice(at).concat(valid.slice(0,at));
+ let head=title('추천 코스','route',list.length>1?`<button class="shuffle" data-action="shuffle">${icon('refresh',16)}다른 코스</button>`:'');
+ if(!list.length){
+   if(!data.length)return head+scrollBody(empty('조건에 맞는 장소가 없어요.'));
+   return head+scrollBody(`<p class="subtle info-copy">이 조건으로 묶인 코스가 아직 없어요. 장소를 선택하면 가까운 사우나나 캠핑장을 확인할 수 있어요.</p>`+data.map(p=>locationRow(p)).join(''))
+ }
+ const tabs=`<div class="course-tabs" role="group" aria-label="추천 코스 모아보기">${groups.map(g=>
+   `<button data-courses="${g.key}" aria-pressed="${g.key===state.courseView}" ${g.list.length?'':'disabled'}>${g.label} <b>${g.list.length}</b></button>`
+ ).join('')}</div>`;
+ return head+scrollBody(tabs+collectionBar(data)+list.map(r=>routeCard(r)).join('')+`<p class="end-note">사진을 누르면 코스와 사진 출처를 볼 수 있어요.</p>`);
+}
+function showCourses(key){
+ if(!courseGroups.some(g=>g.key===key))return;
+ state.courseView=key;state.offset=0;state.view='home';
+ render(state.area==='전국'?'keep':'group');expand(true);
+}
+function displayList(data){
+ if (state.view==='saved'){
+   const items=[...saved].reverse().map(get), ps=items.filter(p=>p.type&&data.includes(p)),rs=items.filter(r=>r.title&&data.some(p=>r.a===p.id||r.b===p.id));
+   return title('저장함','bookmark','',`<b>${ps.length+rs.length}</b>`)+scrollBody(!saved.size?empty('아직 저장한 곳이 없어요.',true):ps.length+rs.length===0?empty('이 조건에 맞는 저장 항목이 없어요.'):`<p class="subtle saved-note">이 브라우저에 저장된 장소와 코스예요.</p>${rs.map(r=>routeCard(r)).join('')}${ps.length?'<h3 class="subhead">저장한 장소</h3>':''}${ps.map(p=>locationRow(p)).join('')}`)
+ }
+ const isNew=state.view==='new';
+ const headline=bathList(state.theme)?'사우나 모음':isNew?'신상 사우나':state.q?'검색 결과':state.courseView!=='all'?currentGroup().label+' 장소':state.theme===saunaReviews?'사우나 후기':state.theme===campReviews?'오토캠핑 후기':state.theme==='찜질방 50선'?'추가된 찜질방':state.category==='all'?'장소 목록':typeWord[state.category];
+ const distances=new Map();
+ if(nearbyList()&&proximity.point){
+   // Keep closed sites at the end and out of the nearest-place preview.
+   for(const p of data)if(!p.inactive)distances.set(p,km(proximity.point,p));
+   data.sort((a,b)=>(distances.get(a)??Infinity)-(distances.get(b)??Infinity));
+ }
+ else if(isNew)data.sort((a,b)=>b.opened.localeCompare(a.opened));
+ else if(state.q)data.sort((a,b)=>Number(compact(b.name).includes(compact(state.q)))-Number(compact(a.name).includes(compact(state.q))));
+ else if(state.theme===saunaReviews)data.sort((a,b)=>a.spa.no-b.spa.no);
+ else if(state.theme===campReviews)data.sort((a,b)=>a.auto.no-b.auto.no);
+ else data.sort((a,b)=>Number(!!a.inactive)-Number(!!b.inactive)||regionOrder(a)-regionOrder(b)||a.city.localeCompare(b.city,'ko')||a.name.localeCompare(b.name,'ko'));
+ const nearby=nearbyList()&&data.length?nearbyHeader(data[0],distances.get(data[0])):'';
+ return title(headline,isNew?'sparkle':state.q?'search':'list',`<button class="shuffle" data-action="filters">${icon('sliders',16)}필터</button>`,`<b>${data.length}곳</b>`)+nearby+scrollBody(
+    collectionBar(data)+(isNew?'<p class="subtle intro">2025~2026년에 문을 열거나 새로 단장한 곳이에요. 지역과 테마로 좁혀 보세요.</p>':'')+
+    (data.length?data.map(p=>locationRow(p,distances.has(p)?'직선 '+distanceText(distances.get(p)):'')).join(''):empty('일치하는 장소가 없어요.')));
+}
+function bar(label,id){
+ return `<div class="detail-bar"><button data-action="back" class="back">${icon('left',18)}${label}</button><div>${saveButton(id)}<button class="close" aria-label="상세 닫기" data-action="dismiss">${icon('x',20)}</button></div></div>`
+}
+function courseDetail(r,prev){
+ const a=get(r.a),b=get(r.b);
+ const samePin=eq(a,b);
+ return bar(prev,r.id)+scrollBody(`<div class="detail route-detail">${photo(r,true)}
+    <h2>${esc(r.title)}</h2>
+    <div class="distance">${icon('route',17)}${dist(a,b)} <span>·</span> 캠핑 후 사우나 · 1박 2일</div>
+    <p class="description">${esc(r.desc)}</p>
+    <section class="itinerary" aria-label="방문 순서">
+    ${[a,b].map((p,i)=>`<button class="step" data-open="${p.id}">
+      <span class="kind ${p.type}">${icon(p.type,23)}</span>
+      <span><small>${i?'둘째 날 · 철수 후 사우나':'첫째 날 · 캠핑장 1박'}</small><strong>${esc(p.name)}</strong><span class="step-address">${esc(p.address)}</span></span>
+      ${icon('right',18)}
+    </button>`).join('')}
+    </section>
+    ${r.guide?`<div class="trip-guide">${sourceLink(...r.guide)}</div>`:''}
+    ${samePin?`<p class="on-site">두 곳이 같은 단지에 있어요. 네이버 길찾기는 첫날 도착할 캠핑장까지 안내해요.</p>`:''}
+    ${samePin?naverActions(null,a):naverActions(a,b)}
+    ${coursePhotos(a,b)}
+    <p class="end-note">${a.approx||b.approx?'대략적인 위치가 포함된 코스예요. 지도에서 시설 주소를 확인한 뒤 출발하세요. ':''}${samePin?'단지 안에서의 이동은 현장 안내를 따라 주세요.':'거리와 점선은 두 지점을 직선으로 이은 값이에요. 실제 경로와 소요 시간은 지도 앱에서 확인하세요.'} 방문 전에 운영일과 예약 조건을 확인해 주세요.</p>
+ </div>`)
+}
+function detailRow(ic,label,value,addon=''){
+ return `<div class="fact">${icon(ic,18)}<div><small>${label}</small><span>${esc(value)}</span></div>${addon}</div>`;
+}
+function placeDetail(p,prev){
+ const near=p.inactive?[]:places.filter(o=>!o.inactive&&o.type!==p.type&&!/투숙객 전용|회원만 이용|숙박 전용|운영이 중단/.test(topic(o))).map(o=>({p:o,d:km(p,o)})).sort((a,b)=>a.d-b.d).slice(0,3);
+ const course=routes.find(r=>r.a===p.id||r.b===p.id);
+ return bar(prev,p.id)+scrollBody(`<div class="detail place-detail">
+  <div class="where ${p.type}">${icon(p.type,20)}${typeWord[p.type]}<span>·</span>${esc(areaText(p))}</div>
+  <h2>${esc(p.name)}</h2>
+  ${p.inactive?`<section class="inactive-note"><strong>${esc(p.inactive.label)}</strong><p>${esc(p.inactive.note)}</p>${p.inactive.source?sourceLink(p.inactive.source,'운영 상태 확인'):''}</section>`:''}
+  <div class="tags">${p.opened?`<em>${esc(p.opened)} ${p.renew||'개장'}</em>`:''}${p.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div>
+  ${placePhoto(p)}
+  ${reviewIntro(p)}
+  <section class="facts">
+  ${detailRow('pin','주소',p.address,`<button class="copyaddr" aria-label="주소 복사" data-action="copy">${icon('copy',18)}</button>`)}
+  ${p.inactive?'':`${detailRow('price','참고 요금',p.price||'시설 안내에서 최신 요금을 확인해 주세요.')}
+  ${detailRow('clock',p.type==='camp'?'입실·퇴실':'운영 시간',p.hours||'방문일의 이용 시간을 시설에 문의해 주세요.')}`}
+  </section>
+  <div class="links">
+  ${!p.inactive?sourceLink(p.source,'시설 정보 출처'):''}
+  ${p.coordSource?sourceLink(p.coordSource,'위치 출처'):''}
+  ${p.spa?.geoSource?sourceLink(p.spa.geoSource,'위치 출처'):''}
+  ${p.auto?.reference&&p.auto.reference!==p.inactive?.source?sourceLink(p.auto.reference,'고캠핑 정보'):''}
+  ${p.priceSource?sourceLink(p.priceSource,'이용 요금 출처'):''}
+  ${p.openSource&&p.openSource!==p.source?sourceLink(p.openSource,(p.renew||'개장')+' 소식'):''}
+  </div>
+  ${p.spa?.positionNote?`<p class="end-note">${esc(p.spa.positionNote)}</p>`:''}
+  ${p.auto?.positionNote?`<p class="end-note">${esc(p.auto.positionNote)}</p>`:''}
+  ${p.inactive?'':`${naverActions(null,p)}
+  <p class="end-note">${p.approx?'대략적인 위치예요. 출발 전 주소를 대조해 주세요. ':''}요금과 운영 시간은 변동될 수 있어요. 방문 전 이용 조건과 예약 여부를 확인해 주세요.</p>`}
+  ${p.spa?saunaNotes(p):campNotes(p)}
+  ${course?`<h3 class="subhead">이곳을 담은 추천 코스</h3>${routeCard(course)}`:''}
+  ${p.inactive?'':`<h3 class="subhead">가까운 ${p.type==='sauna'?'캠핑장':'사우나'}</h3>
+  ${near.map(o=>locationRow(o.p,dist(p,o.p))).join('')}`}
+  </div>`);
+}
+function isOpen(){return elPane.classList.contains('expanded')}
+function expand(value){
+ elPane.classList.toggle('expanded',Boolean(value));$('#grab').setAttribute('aria-expanded',String(Boolean(value)));
+ $('#grab').setAttribute('aria-label',value?'아래 창 접기':'아래 창 펼치기');
+ if(!value&&mobile())$('#scrollbody')?.scrollTo({top:0});
+}
+function headerState(data){
+ elPane.classList.toggle('near-list',Boolean(nearbyList()&&data.length));
+ for(let b of document.querySelectorAll('[data-type]'))b.setAttribute('aria-pressed',String(b.dataset.type===state.category));
+ const navId=state.view==='saved'?'saved':state.view==='new'?'new':'map';
+ for(let b of document.querySelectorAll('nav button')){
+    if(b.id==='nav-'+navId)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')
+ }
+ const filterActive=state.area!=='전국'||state.theme!=='모든 테마';
+ $('#more').classList.toggle('applied',filterActive);
+ $('#more .filter-word').textContent=filterActive?(state.area!=='전국'?state.area:state.theme):'필터';
+ $('#clear').hidden=!search.value;
+ const canList=state.view==='home'&&!state.focus;
+ listBtn.innerHTML=canList?`${icon('list',19)} 목록 보기 <span>${data.length}</span>`:state.focus?`${icon('left',17)} 돌아가기`:`${icon('route',19)} 추천 코스`;
+}
+// Keep the detail URL so Back also works when the browser discards this page.
+let lastDetail='';
+function syncDetailURL(){
+ const next=state.focus||(state.courseView!=='all'?state.courseView:bathList(state.theme)?.link||(state.theme==='찜질방 50선'?'jjim50':state.theme===saunaReviews?'spa200':state.theme===campReviews?'auto200':''));
+ if(next===lastDetail)return;
+ lastDetail=next;
+ try{
+   const url=new URL(location.href);
+   if(next)url.searchParams.set('show',next);
+   else url.searchParams.delete('show');
+   if(url.href!==location.href)history.replaceState(history.state,'',url);
+ }catch{} // Some embedded views disallow history changes.
+}
+function render(kind='keep',keepScroll=false){
+ syncDetailURL();
+ let data=currentRows();const selected=get(state.focus);
+ const detail=Boolean(selected);
+ let previous=stack.at(-1)?.state;
+ let prev=previous?.focus?(get(previous.focus)?.title?'코스 상세':'장소 상세'):(state.view==='home'?'추천 코스':state.view==='new'?'신상 사우나':state.view==='saved'?'저장함':state.q?'검색 결과':'장소 목록');
+ let y=keepScroll?$('#scrollbody')?.scrollTop:0;
+ content.innerHTML=detail?(selected.title?courseDetail(selected,prev):placeDetail(selected,prev)):state.view==='home'?displayCourses(data):displayList(data);
+ if(y)$('#scrollbody').scrollTop=y;
+ headerState(data);
+ let focus=detail?(selected.title?[get(selected.a),get(selected.b)]:[selected]):[];
+ // Keep unlocated or inactive records in the list only.
+ atlas.set(data.filter(p=>!p.inactive),{focus:focus.filter(p=>!p.inactive),connection:selected?.title?selected:null,kind:selected?.inactive?'keep':kind});
+}
+function clean(){
+ clearTimeout(searchTimer);
+ state={view:'home',area:'전국',theme:'모든 테마',category:'all',offset:0,q:'',focus:null,courseView:'all'};
+ stack=[];search.value='';
+}
+function home(){clean();render('home');expand(false)}
+function showBathList(list){
+ clean();state.category='sauna';state.view='list';state.theme=list.theme;
+ render('home');expand(true);
+}
+function openItem(id){
+ if(state.focus===id){expand(true);return}
+ if(!get(id))return;
+ stack.push({state:{...state},where:atlas.snapshot(),scroll:$('#scrollbody')?.scrollTop||0,expanded:isOpen()});
+ if(stack.length>25)stack.shift();
+ state.focus=id;
+ const object=get(id);
+ if(object.title||state.category!=='all'&&object.type!==state.category)state.category='all';
+ render('focus');expand(true);
+}
+function back(all=false){
+ const last=all?stack.shift():stack.pop();if(all)stack=[];
+ if(!last)return home();
+ state=last.state;search.value=state.q;render('keep');atlas.restore(last.where);
+ $('#scrollbody').scrollTop=last.scroll;expand(last.expanded);
+}
+function changeType(category){
+ clearTimeout(searchTimer);stack=[];
+ const keepNew=state.view==='new'&&!state.focus&&category==='sauna';
+ state.category=category; state.focus=null;state.offset=0;state.courseView='all';
+ if(category==='all'&&reviewCategory(state.theme))state.theme='모든 테마';
+ if((category==='sauna'&&['글램핑','카라반','오토캠핑',campReviews].includes(state.theme))||(category==='camp'&&['온천','프라이빗','찜질방',...bathLists.map(list=>list.theme),saunaReviews,'찜질방 50선','핀란드식','디지털 디톡스','호텔·리조트'].includes(state.theme)))state.theme='모든 테마';
+ const unfiltered=state.area==='전국'&&state.theme==='모든 테마'&&!state.q;
+ state.view=category==='all'&&unfiltered?'home':'list';
+ if(keepNew)state.view='new';
+ state.nearby=category!=='all';
+ if(state.nearby)requestPosition();
+ const kind=state.area!=='전국'||state.q?'group':(atlas.snapshot().home?'home':'keep');
+ render(kind);expand(false);
+}
+function doSearch(submit=false){
+ clearTimeout(searchTimer);
+ const q=search.value.trim();
+ const collection=reviewCategory(state.theme);
+ if(!q&&!collection){home();return}
+ stack=[];state={view:'list',q,category:collection||'all',theme:collection?state.theme:'모든 테마',area:collection?state.area:'전국',focus:null,offset:0,courseView:'all'};
+ render('group');expand(true);
+ if(submit){search.blur();if(currentRows().length===1)openItem(currentRows()[0].id)}
+}
+function modalTop(text){
+ return `<div class="dialog-top"><h2 id="dialog-title">${text}</h2><button class="close" data-action="close-dialog" aria-label="닫기">${icon('x',21)}</button></div>`
+}
+function showFilters(){
+ draft={area:state.area,theme:state.theme};
+ const group=(k,opts)=>opts.map(v=>`<button data-filter="${k}" data-value="${v}" aria-pressed="${draft[k]===v}">${v}</button>`).join('');
+ dialog.innerHTML=modalTop('지역과 테마')+`<div class="dialog-body">
+    <h3>지역</h3><div class="area-options">${group('area',regions)}</div>
+    <h3>테마</h3><div class="theme-options">${group('theme',Object.keys(themes).filter(t=>!(state.category==='sauna'&&['글램핑','카라반','오토캠핑',campReviews].includes(t))&&!(state.category==='camp'&&['온천','프라이빗','찜질방',...bathLists.map(list=>list.theme),saunaReviews,'찜질방 50선','핀란드식','디지털 디톡스','호텔·리조트'].includes(t))))}</div>
+    <p class="detox-note" id="spa-note" hidden>사우나·찜질방 200곳의 이용 후기와 시설, 수면·심야 이용 정보를 모았어요.</p>
+    <p class="detox-note" id="camp-note" hidden>전국 오토캠핑장 200곳의 이용 후기와 편의시설, 방문 전 주의점을 모았어요.</p>
+    <p class="detox-note" id="set-note" hidden>북수원온천을 포함해 전국에서 고른 찜질방 50곳이에요.</p>
+    <p class="detox-note" id="detox-note" hidden>시설에서 사우나 안 휴대폰 반입이나 사용을 금지한다고 안내하는 곳만 보여 드려요.</p></div><div class="dialog-buttons"><button class="secondary" data-action="reset-filter">${icon('refresh',16)} 초기화</button><button class="primary" data-action="apply" id="apply"></button></div>`;
+ updateOptions();dialog.showModal()
+}
+function updateOptions(){
+ for(let b of dialog.querySelectorAll('[data-filter]'))b.setAttribute('aria-pressed',String(b.dataset.value===draft[b.dataset.filter]));
+ $('#spa-note').hidden=draft.theme!==saunaReviews;
+ $('#camp-note').hidden=draft.theme!==campReviews;
+ $('#set-note').hidden=draft.theme!=='찜질방 50선';
+ $('#detox-note').hidden=draft.theme!=='디지털 디톡스';
+ const before=state;state={...state,...draft};const count=matchingPlaces().length;state=before;
+ $('#apply').textContent=count?count+'곳 보기':'일치하는 장소 없음';$('#apply').disabled=!count;
+}
+function info(showMapStatus=false){
+ const mapIntro=showMapStatus?`<span id="map-status" aria-live="polite">${atlas.status()}</span>`:'현재 네이버 지도를 사용 중이에요.';
+ const n=places.filter(p=>p.type==='sauna').length;
+ dialog.innerHTML=modalTop('온기맵 이용 안내')+`<div class="dialog-body info">
+    <div class="info-links">${$('#help-links').innerHTML}</div>
+    <p class="guide-lead">모닥불과 사우나의 온기\n온기맵은 전국 17개 시도의 사우나·찜질방과 목욕·스파 시설 ${n}곳, 캠핑장 ${places.length-n}곳을 모았어요.</p>
+    <h3>지도 읽는 법</h3>
+    <div class="legend">
+      <span><span class="kind sauna">${icon('sauna',20)}</span>사우나·찜질방</span>
+      <span><span class="kind camp">${icon('camp',20)}</span>캠핑장</span>
+    </div>
+    <p>장소가 모여 있으면 대표 핀만 보여요. 지도를 확대하거나 장소 목록에서 각 시설을 확인하세요.</p>
+    <h3>장소와 코스 선정 기준</h3><p>2026년 12월 21일 기준으로 시설 홈페이지, 한국관광공사 고캠핑, 관광 정보와 언론 보도를 참고했어요. 신상 사우나는 2025~2026년 개장·재개장·리뉴얼 정보가 있는 곳이에요. </p>
+    <p>추천 코스 ${routes.length}개는 첫날 캠핑하고 다음 날 사우나에 들르는 1박 2일 일정이에요.</p>
+    <h3>사우나 모음</h3><p>사우나와 목욕탕, 세신샵, 헤드스파를 지역별로 정리했어요. 두 목록에 같은 시설이 포함될 수 있어요.</p>
+    <h3>${saunaReviews}</h3><p>전국 17개 시도 사우나와 찜질방의 시설 특징과 방문 후기를 모았어요.</p>
+    <h3>${campReviews}</h3><p>전국 캠핑장 200곳의 후기와 시설 정보를 모았어요. 휴장·휴업·운영 종료 안내가 있는 곳은 목록에서만 볼 수 있고 지도와 주변 추천에서 제외했어요. </p>
+    <h3>시설 사진</h3><p>한국관광공사 고캠핑과 관광 정보 등을 활용했어요. 사진에는 시설 외관과 부대시설도 포함돼요. </p>
+    <h3>내 위치에서 가까운 순</h3><p>사우나나 캠핑장을 누르고 위치 권한을 허용하면 현재 위치에서 직선거리가 가까운 순으로 정렬해요.</p>
+    <h3>저장과 위치 정보</h3><p>책갈피는 이 브라우저에만 보관해요. 거리 계산은 브라우저에서 하고 위치 이력을 저장하지 않아요. </p>
+    <h3>지도와 길찾기</h3><p>${mapIntro} 장소 검색과 길찾기는 네이버 지도로 연결돼요. </p>
+    <h3>지도 자료</h3><p>네이버 지도 © NAVER Corp. 코스의 점선은 두 장소를 잇는 직선입니다. 실제 자동차 경로는 코스 상세에서 확인하세요.</p>
+    </div>`;
+ dialog.showModal();
+}
+async function copyAddress(){
+ let p=get(state.focus);if(!p?.address)return;
+ try{await navigator.clipboard.writeText(p.address);toast('주소를 복사했어요.')}
+ catch{let range=document.createRange();range.selectNodeContents($('.fact div span'));window.getSelection().removeAllRanges();window.getSelection().addRange(range);toast('선택된 주소를 복사해 주세요.')}
+}
+document.addEventListener('click',e=>{
+ const link=e.target.closest('a[data-naver]');
+ if(link){
+   // In an embedded viewer a new tab may be denied without any browser message.
+   if(link.target==='_blank')link.closest('.naver-actions').querySelector('.link-help').open=true;
+   return;
+ }
+ const b=e.target.closest('button');if(!b||b.disabled)return;
+ const d=b.dataset;
+ if(d.copyWeb)return copyMapLink(b);
+ if(d.picture)return photoDialog(get(d.picture));
+ if(d.courses){
+   showCourses(d.courses);
+   if(e.detail===0)$(`[data-courses="${d.courses}"]`)?.focus({preventScroll:true});
+   return;
+ }
+ if(d.list){
+   const list=bathLists.find(item=>item.link===d.list);
+   if(list)showBathList(list);
+   return;
+ }
+ if(d.type)return changeType(d.type);
+ if(d.open)return openItem(d.open);
+ if(d.save)return save(d.save);
+ if(d.filter){draft[d.filter]=d.value;updateOptions();return}
+ switch(d.action){
+  case 'home':home();break;
+  case 'clear':search.value='';doSearch();break;
+  case 'new':case 'saved':
+   clean();state.view=d.action;if(d.action==='new')state.category='sauna';render('home');expand(true);break;
+  case 'list':
+   if(state.focus)return back();
+   if(state.view!=='home'){
+     if(bathList(state.theme)){home();expand(true);return}
+     if(state.view==='list'&&!state.q&&routes.some(r=>currentRows().some(p=>p.id===r.a||p.id===r.b))){
+        state.view='home';render();expand(true);return;
+     }
+     home();expand(true);return;
+   }
+   state.view='list';render();expand(true);break;
+  case 'shuffle':state.offset+=1;render();expand(true);break;
+  case 'dismiss':back(true);break;
+  case 'back':back();break;
+  case 'info':info();break;
+  case 'business':$('#business').showModal();break;
+  case 'close-dialog':dialog.close();break;
+  case 'filters':showFilters();break;
+  case 'spa200':case 'all-saunas':
+   clean();state.category='sauna';state.view='list';
+   if(d.action==='spa200')state.theme=saunaReviews;
+   render('home');expand(true);break;
+  case 'auto200':case 'all-camps':
+   clean();state.category='camp';state.view='list';
+   if(d.action==='auto200')state.theme=campReviews;
+   render('home');expand(true);break;
+  case 'reset-filter':draft={area:'전국',theme:'모든 테마'};updateOptions();break;
+  case 'apply':
+   dialog.close();stack=[];Object.assign(state,draft,{focus:null,offset:0,courseView:'all'});
+   if(reviewCategory(state.theme)&&state.category==='all'&&state.view!=='saved')state.category=reviewCategory(state.theme);
+   if(state.view==='new'&&reviewCategory(state.theme))state.view='list';
+   if(state.view==='home'&&(state.theme!=='모든 테마'||state.area!=='전국'))state.view='list';
+   render(state.area!=='전국'||state.q?'group':'home');expand(false);break;
+  case 'copy':copyAddress();break;
+  case 'refresh-location':requestPosition({fresh:true});render('keep');break;
+  case 'locate':requestPosition({center:true,fresh:true});break;
+  case 'plus':case 'minus':case 'fit':atlas.control(d.action);break;
+  case 'expand':expand(!isOpen());break;
+ }
+});
+for(const modal of [dialog,$('#business')])modal.addEventListener('click',e=>{
+ const box=modal.getBoundingClientRect();if(e.target===modal&&(e.clientX<box.left||e.clientX>box.right||e.clientY<box.top||e.clientY>box.bottom))modal.close();
+});
+search.addEventListener('input',e=>{
+ $('#clear').hidden=!search.value;clearTimeout(searchTimer);
+ if(!e.isComposing)searchTimer=setTimeout(()=>doSearch(false),260);
+});
+search.addEventListener('compositionend',()=>{clearTimeout(searchTimer);searchTimer=setTimeout(()=>doSearch(false),260)});
+$('#searchbar').addEventListener('submit',e=>{e.preventDefault();doSearch(true)});
+document.addEventListener('keydown',e=>{
+ if(e.key!=='Escape'||dialog.open||$('#business').open)return;
+ if(state.focus)back();else if(isOpen()&&mobile())expand(false);else home();
+});
+// Keep the recovery controls in view even near the bottom of a phone screen.
+elPane.addEventListener('toggle',e=>{
+ if(e.target.matches('details.link-help[open]'))e.target.scrollIntoView({block:'nearest'});
+},true);
+let dragY=null,dragged=false;
+elPane.addEventListener('pointerdown',e=>{
+ dragged=false;
+ if(!mobile()||!e.target.closest('#grab,.panel-head,.detail-bar'))return;
+ dragY=e.clientY;
+});
+elPane.addEventListener('pointermove',e=>{
+ if(dragY==null||Math.abs(e.clientY-dragY)<15)return;
+ dragged=true;expand(e.clientY<dragY);dragY=null;
+});
+elPane.addEventListener('click',e=>{
+ if(dragged){e.stopPropagation();dragged=false;return}
+ if(!e.target.closest('button,a')&&e.target.closest('.panel-head,.detail-bar'))expand(!isOpen());
+},true);
+window.addEventListener('pointerup',()=>{dragY=null});
+elPane.addEventListener('touchstart',evt=>{
+ if(mobile()&&!isOpen())dragY=evt.touches[0].clientY;
+},{passive:true});
+elPane.addEventListener('touchmove',evt=>{
+ if(mobile()&&!isOpen()&&dragY!=null&&dragY-evt.touches[0].clientY>16){dragY=null;expand(true)}
+},{passive:true});
+render('home');expand(false);
+
+// Shared links open a specific collection, course, facility or map status without changing saved items.
+function openSharedView(){
+ const params=new URLSearchParams(location.search);
+ const target=params.get('show');
+ if(!target)return;
+ // Older collection links use a count or an event title. Real place IDs take priority.
+ const list=bathLists.find(item=>item.link===target)
+   ||(!get(target)&&/^[a-z]+102$/.test(target)?bathLists[0]:['anniversary','seoul56'].includes(target)?bathLists[1]:null);
+ if(list)return showBathList(list);
+ if(target==='newcourses'||target==='shortcourses'){
+   showCourses(target);
+ }else if(target==='spa200'||target==='jjim200'||target==='sauna200'){
+   state.view='list';state.theme=saunaReviews;state.category='sauna';render('home');expand(true);
+ }else if(target==='auto200'){
+   state.view='list';state.theme=campReviews;state.category='camp';render('home');expand(true);
+ }else if(target==='jjim50'){
+   state.view='list';state.theme='찜질방 50선';render('home');expand(true);
+ }else if(target==='naver'){
+   info(true);
+   $('#map-status')?.closest('p')?.previousElementSibling?.scrollIntoView({block:'start'});
+ }else if(get(target))openItem(target);
+}
+openSharedView();

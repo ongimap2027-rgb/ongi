@@ -1,0 +1,15 @@
+/* Operator details on the map and on the standalone service page. */
+.business-data{margin:0;border-block:1px solid var(--line);padding:10px 0;font-size:1rem;line-height:1.6}
+.business-data>div{display:grid;grid-template-columns:6rem minmax(0,1fr);align-items:baseline;gap:14px;padding:7px 0}
+.business-data dt{color:var(--gray);font-size:.9rem;font-weight:550}
+.business-data dd{margin:0;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.email-address{display:inline-block;max-width:100%;text-decoration:underline;text-underline-offset:4px;color:var(--walnut);letter-spacing:0;user-select:all}
+.copy-email{border:1px solid #deccb6;border-radius:7px;margin-left:8px;font-weight:600;padding:4px 9px;font-size:.875rem;line-height:1.35;background:var(--paper);color:var(--walnut);cursor:pointer}
+.copy-email:hover{background:#f5e6d3}
+.copy-status:not(:empty){display:block;font-size:.875rem;margin-top:6px;color:var(--clay)}
+@media(max-width:520px){
+ .business-data>div{grid-template-columns:5.6rem minmax(0,1fr);gap:7px}
+ .business-data>div:last-child{display:block}
+ .business-data>div:last-child dt{margin-bottom:3px}
+ .copy-email{padding:6px 10px}
+}
