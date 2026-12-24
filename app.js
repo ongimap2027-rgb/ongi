@@ -306,11 +306,37 @@ const collectionTitles={
  'chabak':'차박 성지','chabak-main':'차박 성지 기본 목록','chabak-extra':'차박 성지 별도 지점',
  'newcourses':'새 추천 코스','shortcourses':'직선 5km 이내 추천 코스'
 };
+const collectionDescriptions={
+ 'baths':'전국의 사우나와 목욕 시설을 지역별로 살펴보고 위치와 이용 정보를 확인하세요.',
+ 'seoul-bundang':'서울과 분당의 사우나를 지도에서 찾아보고 시설별 특징과 가는 길을 비교하세요.',
+ 'spa200':'전국 사우나 200곳의 방문 후기를 모았습니다. 목욕탕과 찜질방의 특징을 읽고 가고 싶은 곳을 지도에서 찾아보세요.',
+ 'auto200':'오토캠핑장 방문 후기를 읽고 사이트 종류와 편의시설을 비교해 보세요. 지역별 위치와 길찾기도 확인할 수 있습니다.',
+ 'jjim50':'전국 찜질방 50곳을 지도에서 살펴보고 이용 시간과 시설별 특징을 확인하세요.',
+ 'chabak':'전국 차박 명소 35곳의 위치와 방문 후기를 모았습니다. 방문 전 현장의 차박 허용 여부를 확인하세요.',
+ 'chabak-main':'차박 성지 기본 목록에서 지역별 캠핑장과 명소의 위치, 방문 후기와 이용 팁을 살펴보세요.',
+ 'chabak-extra':'같은 관광지 안에서도 차박 위치가 다른 별도 지점을 지도에서 확인하고 방문 후기를 살펴보세요.',
+ 'newcourses':'온기맵에 새로 추가된 1박 2일 여행 코스입니다. 캠핑장과 다음 날 들를 사우나를 함께 찾아보세요.',
+ 'shortcourses':'캠핑장과 사우나 사이의 직선거리가 5km 이내인 여행 코스를 모았습니다. 출발 전에 실제 이동 경로를 확인하세요.'
+};
 function syncTitle(key){
  const item=get(state.focus);
  const label=item?.title?item.area+' · '+item.title:item?.name?item.name+' · '+item.region+' '+item.city:collectionTitles[key];
  document.title=label?label+' | 온기맵':pageTitle;
- if(pageDescription)pageDescription.content=item?.desc||initialDescription;
+ const description=item?.desc||collectionDescriptions[key]||initialDescription;
+ if(pageDescription)pageDescription.content=description;
+ // Keep the active view link distinct from the home page without sharing tracking parameters.
+ const shareUrl=new URL('https://ongimap.com/');
+ if(key)shareUrl.searchParams.set('show',key);
+ for(const [selector,value] of [
+   ['meta[property="og:url"]',shareUrl.href],
+   ['meta[property="og:title"]',document.title],
+   ['meta[property="og:description"]',description],
+   ['meta[name="twitter:title"]',document.title],
+   ['meta[name="twitter:description"]',description]
+ ]){
+   const tag=$(selector);
+   if(tag)tag.content=value;
+ }
 }
 let lastDetail='';
 function syncDetailURL(){
