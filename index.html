@@ -14,6 +14,29 @@
 <link rel="preconnect" href="https://oapi.map.naver.com">
 <link rel="stylesheet" href="style.css?v=responsive-1224">
 <link rel="stylesheet" href="business.css?v=124">
+<style>
+/* A responsive banner can reset its parent's height to auto !important.
+   Give the app one viewport-sized grid row so only the list scrolls. */
+body {
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  grid-template-rows:100vh;
+  grid-template-rows:100dvh;
+}
+body > .shell {
+  grid-area:1 / 1;
+  align-self:stretch;
+  min-width:0;
+  min-height:0;
+  height:auto;
+  overflow-y:auto;
+}
+/* On short screens, let a tall ad scroll away instead of shrinking the map. */
+body > .shell > main {min-height:220px}
+@media(max-width:800px) {
+  body > .shell > main {min-height:calc(220px + var(--peek))}
+}
+</style>
 <script id="naver-sdk" async src="https://oapi.map.naver.com/openapi/v3/maps.js?ncpKeyId=o897qrm6cn"></script>
 <script defer src="icons.js?v=map-photos-1224"></script>
 <script defer src="data.js?v=map-photos-1224"></script>
