@@ -3175,6 +3175,26 @@ const places = [
    "summary": "학동흑진주몽돌해수욕장 길 건너 국립공원 야영장으로 여름 물놀이와 샤워장이 강점이다.",
    "campNo": "3389",
    "season": "봄, 여름, 가을, 겨울"
+  },
+  "aliases": [
+   "한려해상 학동야영장",
+   "한려해상 학동 자동차야영장"
+  ],
+  "chabak": {
+   "kind": "캠핑장",
+   "links": [
+    {
+     "label": "네이버 블로그",
+     "href": "https://blog.naver.com/plus9948/222916986773"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=lZ9GTTD-SKU"
+    }
+   ],
+   "summary": "거제 학동몽돌해변 건너편 국립공원 야영장이에요. 차에 연결하는 텐트를 이용한 여행자의 후기가 있어요.",
+   "tip": "일반 차량은 B1~13, C1~26, D1~19, F1~24에서 차박할 수 있어요. 캠핑카와 카라반은 별도 기준을 확인하세요.",
+   "guide": "https://res.knps.or.kr/contents/usagePolicy.do"
   }
  },
  {
@@ -6950,6 +6970,25 @@ const places = [
    "address": "경기도 가평군 가평읍 자라섬로 60",
    "campNo": "2616",
    "season": "봄, 여름, 가을, 겨울"
+  },
+  "aliases": [
+   "자라섬 서도",
+   "자라섬 캠핑장 오토캠핑존"
+  ],
+  "chabak": {
+   "kind": "캠핑장",
+   "links": [
+    {
+     "label": "네이버 블로그",
+     "href": "https://blog.naver.com/veriteli/224315844460"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=qFkK6ydSsT4"
+    }
+   ],
+   "summary": "북한강을 따라 자전거길과 산책로가 이어져요. 차량 옆에 자리를 잡은 오토캠핑존 후기를 모았어요.",
+   "tip": "텐트와 차박을 함께 계획한다면 한 자리에서 둘 다 허용하는지 예약 전에 확인하세요. 서도 공원 주차장과 캠핑장 입구가 달라요."
   }
  },
  {
@@ -7681,6 +7720,24 @@ const places = [
    "registryName": "평화누리캠핑장",
    "campNo": "7254",
    "season": "봄, 여름, 가을, 겨울"
+  },
+  "aliases": [
+   "평화누리캠핑장 오토캠핑존"
+  ],
+  "chabak": {
+   "kind": "캠핑장",
+   "links": [
+    {
+     "label": "네이버 블로그",
+     "href": "https://blog.naver.com/wndus3359/222295778026"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=oDfvH5pi3yM"
+    }
+   ],
+   "summary": "임진각 평화누리공원과 연결되는 캠핑장이에요. 오토 구역에서 짐을 풀고 잔디광장과 바람개비 언덕을 산책한 후기가 있어요.",
+   "tip": "평화주차장과 캠핑장 입구를 구분하세요. 예약 전에 오토 구역의 차량 수와 입장 시간을 확인하세요."
   }
  },
  {
@@ -7951,55 +8008,6 @@ const places = [
    "platform": "네이버블로그;티스토리",
    "address": "경기도 화성시 우정읍 궁평항로 81-22",
    "campNo": "100250"
-  }
- },
- {
-  "id": "ac7096",
-  "type": "camp",
-  "name": "향남오토캠핑장",
-  "region": "경기",
-  "city": "화성시",
-  "address": "경기도 화성시 향남읍 도이2길 113-36",
-  "lat": 37.138245,
-  "lng": 126.928181,
-  "approx": true,
-  "tags": [
-   "오토캠핑",
-   "숲",
-   "도심인근"
-  ],
-  "desc": "넓은 사이트와 깨끗한 시설로 지인 초대 캠핑에 적합하다는 가이드가 있다.",
-  "price": "",
-  "hours": "",
-  "source": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=7096",
-  "opened": "",
-  "openSource": "",
-  "auto": {
-   "no": 32,
-   "area": "수도권",
-   "name": "향남오토캠핑장",
-   "scene": "숲/도심인근",
-   "who": "가족/초보",
-   "facilities": "개수대·샤워실·화장실, 사이트당 차량1대",
-   "limits": "확인 필요",
-   "notes": "화성시민 우선예약 등 예약 조건 확인 필요, 후기 최신성 확인 필요",
-   "links": [
-    {
-     "href": "https://guide-eastsunny.tistory.com/29",
-     "label": "티스토리"
-    }
-   ],
-   "platform": "티스토리",
-   "address": "경기도 화성시 향남읍 도이2길 113-36",
-   "registryName": "화성시 향남 오토캠핑장",
-   "campNo": "7096",
-   "mapAddress": "경기도 화성시 만세구 향남읍 도이2길 113-26",
-   "reference": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=7096"
-  },
-  "inactive": {
-   "label": "운영 중단",
-   "note": "화성시 안내에 따라 2026년 10월 1일부터 운영이 중단됐어요. 아래 후기와 사진은 운영 당시의 기록이에요.",
-   "source": "https://yeyak.hscity.go.kr/1098/3058/campCalendarList.do?campIdx=2"
   }
  },
  {
@@ -8772,57 +8780,6 @@ const places = [
   }
  },
  {
-  "id": "ac2991",
-  "type": "camp",
-  "name": "춘천캠핑월드",
-  "region": "강원",
-  "city": "춘천시",
-  "address": "강원특별자치도 춘천시 서면 툇골길 693-4",
-  "lat": 37.9300828,
-  "lng": 127.6418609,
-  "approx": true,
-  "tags": [
-   "오토캠핑",
-   "계곡",
-   "숲"
-  ],
-  "desc": "넓은 사이트와 그늘, 두 곳 수영장과 계곡, 청결·친절 후기가 강하다.",
-  "price": "",
-  "hours": "",
-  "source": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=2991",
-  "opened": "",
-  "openSource": "",
-  "auto": {
-   "no": 53,
-   "area": "강원",
-   "name": "춘천캠핑월드",
-   "scene": "계곡/숲",
-   "who": "가족",
-   "facilities": "프리미엄 타프존·오토, 수영장 2곳, 트램펄린, 잔디광장",
-   "limits": "확인 필요",
-   "notes": "진입도로 좁고 편의시설 거리 후기",
-   "links": [
-    {
-     "href": "https://camfit.co.kr/lounge/68821eb62c1c7c001d691c05",
-     "label": "캠핏"
-    },
-    {
-     "href": "https://m.blog.naver.com/atarax_3/222409794832",
-     "label": "네이버 블로그"
-    }
-   ],
-   "platform": "캠핏;네이버블로그",
-   "address": "강원 춘천시 서면 툇골길 693",
-   "campNo": "2991",
-   "reviewAddress": "강원 춘천시 서면 툇골길 693"
-  },
-  "inactive": {
-   "label": "고캠핑 휴업 표기",
-   "note": "고캠핑에 휴업 중으로 등록된 곳이에요. 재개장 여부와 운영 기간은 시설 공지를 확인하세요.",
-   "source": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=2991"
-  }
- },
- {
   "id": "ac3539",
   "type": "camp",
   "name": "홍천강오토캠핑장",
@@ -9551,58 +9508,6 @@ const places = [
   }
  },
  {
-  "id": "ac100551",
-  "type": "camp",
-  "name": "소도야영장",
-  "region": "강원",
-  "city": "태백시",
-  "address": "강원특별자치도 태백시 천제단길 181 (소도동)",
-  "lat": 37.1180783925893,
-  "lng": 128.95173884307,
-  "approx": false,
-  "tags": [
-   "오토캠핑",
-   "산",
-   "숲"
-  ],
-  "desc": "해발 863m 태백산국립공원 야영장으로 시원한 바람과 오토 48사이트 정보가 있다.",
-  "price": "",
-  "hours": "",
-  "source": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=100551",
-  "opened": "",
-  "openSource": "",
-  "auto": {
-   "no": 71,
-   "area": "강원",
-   "name": "소도야영장",
-   "scene": "산/숲",
-   "who": "커플/솔캠/등산객",
-   "facilities": "오토·카라반전용·설치형카라반 구분, 샤워장·전기",
-   "limits": "카라반 구역 별도, 반려동물 확인 필요",
-   "notes": "바람 강함, 온수·매점 없음 후기, 추첨 예약",
-   "links": [
-    {
-     "href": "https://adolfkim.tistory.com/441",
-     "label": "티스토리"
-    },
-    {
-     "href": "https://m.blog.naver.com/capsule00/223494271667",
-     "label": "네이버 블로그"
-    }
-   ],
-   "platform": "티스토리;네이버블로그",
-   "address": "태백시",
-   "registryName": "태백산국립공원 소도야영장",
-   "campNo": "100551",
-   "season": "봄, 여름, 가을, 겨울"
-  },
-  "inactive": {
-   "label": "고캠핑 휴업 표기",
-   "note": "고캠핑에 휴업 중으로 등록된 곳이에요. 재개장 여부와 운영 기간은 시설 공지를 확인하세요.",
-   "source": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=100551"
-  }
- },
- {
   "id": "ac3587",
   "type": "camp",
   "name": "병지방오토캠핑장",
@@ -9882,57 +9787,6 @@ const places = [
   }
  },
  {
-  "id": "ac8098",
-  "type": "camp",
-  "name": "블루문오토캠핑장",
-  "region": "세종",
-  "city": "연서면",
-  "address": "세종특별자치시 연서면 기와말1길 20",
-  "lat": 36.5585894,
-  "lng": 127.2498372,
-  "approx": false,
-  "tags": [
-   "오토캠핑",
-   "산"
-  ],
-  "desc": "실내 온수수영장과 놀이시설로 아이 동반 만족 후기가 반복된다.",
-  "price": "",
-  "hours": "",
-  "source": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=8098",
-  "opened": "",
-  "openSource": "",
-  "auto": {
-   "no": 80,
-   "area": "충청",
-   "name": "블루문오토캠핑장",
-   "scene": "산",
-   "who": "가족",
-   "facilities": "실내외 수영장, 트램펄린, 샤워실, 매점",
-   "limits": "개인 카라반 가능, 반려견 확인 필요",
-   "notes": "인조잔디 사이트 간격 좁다는 후기",
-   "links": [
-    {
-     "href": "https://camfit.co.kr/camp/61af0b1245347c001e9e992d",
-     "label": "캠핏"
-    },
-    {
-     "href": "https://bluekoostar.tistory.com/entry/%EC%84%B8%EC%A2%9C-%EC%84%B8%EC%A2%9C%EC%8B%9C-%EB%B8%94%EB%A3%A8%EB%AC%B8%EC%98%A4%ED%86%A0%EC%BA%A0%ED%95%91%EC%9E%A5-%EC%96%B4%EB%A6%B0%EC%9D%B4-%EC%8B%A4%EB%82%B4-%EC%88%98%EC%98%81%EC%9E%A5-%EC%9D%B8%EC%A1%B0%EC%9E%94%EB%94%94-%EC%82%AC%EC%9D%B4%ED%8A%B8",
-     "label": "티스토리"
-    }
-   ],
-   "platform": "캠핏;티스토리",
-   "address": "세종특별자치시 연서면 기와말1길 20",
-   "registryName": "블루문 오토캠핑",
-   "campNo": "8098",
-   "season": "봄, 여름, 가을, 겨울"
-  },
-  "inactive": {
-   "label": "고캠핑 휴업 표기",
-   "note": "고캠핑에 휴업 중으로 등록된 곳이에요. 재개장 여부와 운영 기간은 시설 공지를 확인하세요.",
-   "source": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=8098"
-  }
- },
- {
   "id": "ac7548",
   "type": "camp",
   "name": "몽산포오토캠핑장",
@@ -10118,57 +9972,6 @@ const places = [
    "address": "충청남도 태안군 남면 마검포길 313-30",
    "campNo": "6789",
    "season": "봄, 여름, 가을, 겨울"
-  }
- },
- {
-  "id": "ac6986",
-  "type": "camp",
-  "name": "무창포오토캠핑장",
-  "region": "충남",
-  "city": "보령시",
-  "address": "충청남도 보령시 웅천읍 관당리 806-9번지",
-  "lat": 36.2412036,
-  "lng": 126.5357239,
-  "approx": false,
-  "tags": [
-   "오토캠핑",
-   "바다"
-  ],
-  "desc": "무창포해수욕장과 맞닿아 바다 산책과 해루질을 즐기기 좋다.",
-  "price": "",
-  "hours": "",
-  "source": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=6986",
-  "opened": "",
-  "openSource": "",
-  "auto": {
-   "no": 85,
-   "area": "충청",
-   "name": "무창포오토캠핑장",
-   "scene": "바다",
-   "who": "가족/커플",
-   "facilities": "샤워실, 개수대, 전기 확인 필요",
-   "limits": "카라반·캠핑카 정책 변동, 반려동물 확인 필요",
-   "notes": "계절 운영, 현장 선착순 여부 확인 필요",
-   "links": [
-    {
-     "href": "https://sgeng2325.tistory.com/817",
-     "label": "티스토리"
-    },
-    {
-     "href": "https://m.blog.naver.com/sukuyu38/224044686589",
-     "label": "네이버 블로그"
-    }
-   ],
-   "platform": "티스토리;네이버블로그",
-   "address": "충청남도 보령시 웅천읍 관당리 806-9",
-   "registryName": "무창포해수욕장 오토캠핑장",
-   "campNo": "6986",
-   "season": "봄, 여름, 가을"
-  },
-  "inactive": {
-   "label": "고캠핑 휴업 표기",
-   "note": "고캠핑에 휴업 중으로 등록된 곳이에요. 재개장 여부와 운영 기간은 시설 공지를 확인하세요.",
-   "source": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=6986"
   }
  },
  {
@@ -10816,56 +10619,6 @@ const places = [
    "address": "충청북도 괴산군 청천면 화양로 733-38",
    "campNo": "7848",
    "season": "봄, 여름, 가을, 겨울"
-  }
- },
- {
-  "id": "acx100",
-  "type": "camp",
-  "name": "천동오토캠핑장",
-  "region": "충북",
-  "city": "단양군",
-  "address": "충청북도 단양군 단양읍 다리안로 534",
-  "lat": 36.97334523,
-  "lng": 128.41775526,
-  "approx": true,
-  "tags": [
-   "오토캠핑",
-   "산",
-   "계곡"
-  ],
-  "desc": "소백산 자락 구역이 나뉘어 한적하고 시설이 깔끔하다는 후기가 있다.",
-  "price": "",
-  "hours": "",
-  "source": "https://www.dytc.or.kr/main/44",
-  "opened": "",
-  "openSource": "",
-  "auto": {
-   "no": 100,
-   "area": "충청",
-   "name": "천동오토캠핑장",
-   "scene": "산/계곡",
-   "who": "가족/커플",
-   "facilities": "오토·일반 사이트, 물놀이장, 샤워실, 전기",
-   "limits": "확인 필요",
-   "notes": "닭 소음 후기, 개수대 온수 확인",
-   "links": [
-    {
-     "href": "https://m.blog.naver.com/gomtn/222887984033",
-     "label": "네이버 블로그"
-    },
-    {
-     "href": "https://joyjoo.tistory.com/29",
-     "label": "티스토리"
-    }
-   ],
-   "platform": "네이버블로그;티스토리",
-   "address": "충청북도 단양군 단양읍 다리안로 528-10",
-   "reviewAddress": "충청북도 단양군 단양읍 다리안로 528-10"
-  },
-  "inactive": {
-   "label": "동계 휴장",
-   "note": "단양관광공사는 2026년 11월부터 2027년 3월까지 동계 휴장을 공지했어요. 재개장 날짜는 공사 안내를 확인하세요.",
-   "source": "https://www.ceondongcamp.dytc.or.kr/main/63?action=read&action-value=ef7793604658a6e6b07a13c64e55fc15"
   }
  },
  {
@@ -12580,54 +12333,6 @@ const places = [
   }
  },
  {
-  "id": "ac8101",
-  "type": "camp",
-  "name": "주전패밀리오토캠핑장",
-  "region": "울산",
-  "city": "동구",
-  "address": "울산광역시 동구 주전해안길 300 (주전동)",
-  "lat": 35.5517652,
-  "lng": 129.4552481,
-  "approx": false,
-  "tags": [
-   "오토캠핑",
-   "바다",
-   "몽돌해변"
-  ],
-  "desc": "주전몽돌해수욕장 바로 앞이라 아이 물놀이와 트램펄린을 함께 즐기기 좋다는 후기다.",
-  "price": "",
-  "hours": "",
-  "source": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=8101",
-  "opened": "",
-  "openSource": "",
-  "auto": {
-   "no": 146,
-   "area": "경상",
-   "name": "주전패밀리오토캠핑장",
-   "scene": "바다/몽돌해변",
-   "who": "가족",
-   "facilities": "해변 인접, 놀이시설 후기",
-   "limits": "확인 필요",
-   "notes": "예약 경쟁",
-   "links": [
-    {
-     "href": "https://nananabar.tistory.com/19",
-     "label": "티스토리"
-    }
-   ],
-   "platform": "티스토리",
-   "address": "울산광역시 동구 주전해안길 300",
-   "registryName": "주전패밀리캠핑장",
-   "campNo": "8101",
-   "reference": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=8101"
-  },
-  "inactive": {
-   "label": "운영 중단",
-   "note": "고캠핑에는 폐업으로, 캠핑장 안내에는 운영 중단으로 표시돼 있어요. 최신 재개장 공지를 확인해 주세요.",
-   "source": "https://ocamp.net/site/find_view_photo.html?id=4918"
-  }
- },
- {
   "id": "acx148",
   "type": "camp",
   "name": "작천정 별빛야영장",
@@ -13721,53 +13426,6 @@ const places = [
   }
  },
  {
-  "id": "ac100304",
-  "type": "camp",
-  "name": "청도 약초농원캠핑장",
-  "region": "경북",
-  "city": "청도군",
-  "address": "경상북도 청도군 운문면 운문로 1074-27",
-  "lat": 35.6675834273037,
-  "lng": 129.005026651942,
-  "approx": false,
-  "tags": [
-   "오토캠핑",
-   "계곡",
-   "숲"
-  ],
-  "desc": "계살피계곡 최상층의 오래된 나무 그늘과 문복산 산책이 강점이다.",
-  "price": "",
-  "hours": "",
-  "source": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=100304",
-  "opened": "",
-  "openSource": "",
-  "auto": {
-   "no": 175,
-   "area": "경상",
-   "name": "청도 약초농원캠핑장",
-   "scene": "계곡/숲",
-   "who": "가족",
-   "facilities": "A·B구역 9x7m 등 사이트 크기 후기",
-   "limits": "확인 필요",
-   "notes": "성수기 요금·예약 확인 필요",
-   "links": [
-    {
-     "href": "https://m.blog.naver.com/yoonjung_e/223726155920",
-     "label": "네이버 블로그"
-    }
-   ],
-   "platform": "네이버블로그",
-   "address": "경북 청도군 운문로 1074-27",
-   "registryName": "약초농원 캠핑장",
-   "campNo": "100304"
-  },
-  "inactive": {
-   "label": "고캠핑 폐업 표기",
-   "note": "고캠핑 상세 안내에서 폐업으로 표시한 곳이에요. 이후 운영 재개 여부는 확인되지 않았어요.",
-   "source": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=100304"
-  }
- },
- {
   "id": "ac100041",
   "type": "camp",
   "name": "염전해변캠핑장",
@@ -13854,6 +13512,24 @@ const places = [
    "registryName": "영덕 고래불 국민 야영장",
    "campNo": "2217",
    "season": "봄, 여름, 가을, 겨울"
+  },
+  "aliases": [
+   "고래불해수욕장"
+  ],
+  "chabak": {
+   "kind": "캠핑장",
+   "links": [
+    {
+     "label": "네이버 블로그",
+     "href": "https://blog.naver.com/tuggabi1/224513411722"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=82-aIRw5bkA"
+    }
+   ],
+   "summary": "고래불해변 옆 소나무 숲에 자리한 국민야영장이에요. 바다까지 산책하고 카라반에서 하루를 보낸 후기가 있어요.",
+   "tip": "일반 야영장과 자동차 야영장, 카라반 구역은 차량 배치 조건이 달라요. 예약 화면에서 차종과 자리를 확인하세요."
   }
  },
  {
@@ -14218,6 +13894,24 @@ const places = [
    "address": "제주특별자치도 제주시 애월읍 일주서로 6083-3",
    "campNo": "100936",
    "season": "봄, 여름, 가을, 겨울"
+  },
+  "aliases": [
+   "곽지해수욕장"
+  ],
+  "chabak": {
+   "kind": "캠핑장",
+   "links": [
+    {
+     "label": "네이버 블로그",
+     "href": "https://blog.naver.com/heyluna-/224295401249"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=oNhTQlLXjFg"
+    }
+   ],
+   "summary": "곽지해변에 가까운 야자수 그늘에서 제주 서쪽 바다와 해 질 녘 풍경을 즐긴 여행기를 모았어요.",
+   "tip": "렌터카를 포함해 차종별로 이용 가능한 자리를 예약처에 확인하세요. 공영주차장과 캠핑장 입구는 달라요."
   }
  },
  {
@@ -14686,61 +14380,6 @@ const places = [
    "address": "제주특별자치도 제주시 애월읍 광령남서길 40",
    "campNo": "6840",
    "season": "봄, 여름, 가을, 겨울"
-  }
- },
- {
-  "id": "ac102300",
-  "type": "camp",
-  "name": "김녕해수욕장 야영장",
-  "region": "제주",
-  "city": "제주시",
-  "address": "제주특별자치도 제주시 구좌읍 김녕리 497-4",
-  "lat": 33.5570245950247,
-  "lng": 126.759880601197,
-  "approx": false,
-  "tags": [
-   "오토캠핑",
-   "바다",
-   "해변 잔디"
-  ],
-  "desc": "에메랄드빛 김녕 바다 앞 잔디밭에서 텐트·차박을 했다는 후기가 반복되며 동쪽 여행 거점으로 자주 언급된다.",
-  "price": "",
-  "hours": "",
-  "source": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=102300",
-  "opened": "",
-  "openSource": "",
-  "auto": {
-   "no": 197,
-   "area": "제주",
-   "name": "김녕해수욕장 야영장",
-   "scene": "바다·해변 잔디",
-   "who": "가족·커플·솔캠",
-   "facilities": "잔디 야영, 화장실·개수대, 성수기 유료 운영 후기",
-   "limits": "반려동물·카라반·트레일러 확인 필요",
-   "notes": "바람이 매우 강하고 계절별 요금·샤워시설·차량 진입 구역 확인 필요, 선착순 여부 확인 필요",
-   "links": [
-    {
-     "href": "https://m.blog.naver.com/srjjangjjang/223057174870",
-     "label": "네이버 블로그"
-    },
-    {
-     "href": "https://brunch.co.kr/@pekkle81/28",
-     "label": "브런치"
-    },
-    {
-     "href": "https://campingjido.com/camping/detail/9825",
-     "label": "campingjido.com"
-    }
-   ],
-   "platform": "네이버블로그·브런치·캠핑지도",
-   "address": "제주특별자치도 제주시 구좌읍 김녕리",
-   "campNo": "102300",
-   "reference": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=102300"
-  },
-  "inactive": {
-   "label": "폐업 신고",
-   "note": "이 주소로 등록된 야영장은 2026년 9월 8일 폐업 신고가 처리됐어요. 다음 시즌 운영 여부는 확인되지 않았어요.",
-   "source": "https://db114.kr/place/culture/view/C42_6510000_CDFI2262132026000004"
   }
  },
  {
@@ -23069,6 +22708,1154 @@ const places = [
   "aliases": [
    "양덕광천수"
   ]
+ },
+ {
+  "id": "car001",
+  "type": "camp",
+  "name": "유동둔치휴양지",
+  "region": "강원",
+  "city": "평창군",
+  "address": "강원 평창군 평창읍 약수리 381-2 일대",
+  "lat": 37.34426,
+  "lng": 128.38703,
+  "approx": true,
+  "tags": [
+   "평창강",
+   "자갈밭",
+   "산책"
+  ],
+  "desc": "평창강이 휘어지는 곳에 자갈밭과 잔디밭이 이어져요. 강 건너 산을 바라보며 산책한 여행기가 있어요.",
+  "price": "",
+  "hours": "",
+  "source": "https://camiut.com/p/free-%EC%9C%A0%EB%8F%99%EB%91%94%EC%B9%98%ED%9C%B4%EC%96%91%EC%A7%80/",
+  "opened": "",
+  "openSource": "",
+  "chabak": {
+   "kind": "강변",
+   "links": [
+    {
+     "label": "네이버 블로그",
+     "href": "https://blog.naver.com/redbox_jcre/224151920149"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=fv6_Fcc-NbQ"
+    }
+   ],
+   "tip": "둔치로 차가 들어갈 수 있는지, 화장실은 열려 있는지 확인하세요. 비가 오거나 수위가 오르면 강변을 피하세요."
+  }
+ },
+ {
+  "id": "car002",
+  "type": "camp",
+  "name": "마곡유원지",
+  "region": "강원",
+  "city": "홍천군",
+  "address": "강원 홍천군 서면 마곡길 394-40 일대",
+  "lat": 37.7304559,
+  "lng": 127.5671092,
+  "approx": true,
+  "tags": [
+   "홍천강",
+   "충의대교",
+   "수상레저"
+  ],
+  "desc": "충의대교 아래로 홍천강이 잔잔하게 흐르는 곳이에요. 여름에는 수상레저를 즐기는 사람들도 많아요.",
+  "price": "",
+  "hours": "",
+  "source": "https://findby.co.kr/details/25100-517204475211-st-652bf0a44e0223ae1805eba5",
+  "opened": "",
+  "openSource": "",
+  "chabak": {
+   "kind": "강변",
+   "links": [
+    {
+     "label": "네이버 블로그",
+     "href": "https://blog.naver.com/seolphrodite_/224503571905"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=UJ0Vs6w36uo"
+    }
+   ],
+   "tip": "유원지 입구에서 차량 진입과 야영 가능 구역을 확인하세요. 취사 제한이 있어요."
+  }
+ },
+ {
+  "id": "car003",
+  "type": "camp",
+  "name": "모곡밤벌유원지",
+  "region": "강원",
+  "city": "홍천군",
+  "address": "강원 홍천군 서면 밤벌길 133 일대",
+  "lat": 37.7030988,
+  "lng": 127.601067,
+  "approx": true,
+  "tags": [
+   "홍천강",
+   "자갈밭",
+   "강변 산책"
+  ],
+  "desc": "홍천강을 따라 모래와 자갈이 섞인 둔치가 길게 펼쳐져요. 강 건너 산을 마주한 차박 후기가 있어요.",
+  "price": "",
+  "hours": "",
+  "source": "https://qab.purpleo.kr/article/2510",
+  "opened": "",
+  "openSource": "",
+  "chabak": {
+   "kind": "강변",
+   "links": [
+    {
+     "label": "네이버 블로그",
+     "href": "https://blog.naver.com/eeeeung_d97/224431133567"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=gzfXwRAMclw"
+    }
+   ],
+   "tip": "진입로가 좁고 비포장 구간이 있어요. 비가 예보된 날에는 둔치 출입을 피하세요."
+  }
+ },
+ {
+  "id": "car004",
+  "type": "camp",
+  "name": "궁평항 솔밭",
+  "region": "경기",
+  "city": "화성시",
+  "address": "경기 화성시 만세구 서신면 궁평리 660-41 일대",
+  "lat": 37.120964,
+  "lng": 126.68504,
+  "approx": true,
+  "tags": [
+   "서해 낙조",
+   "해송",
+   "수산시장"
+  ],
+  "desc": "궁평항 쪽으로 해가 질 때 소나무 사이로 서해가 보여요. 해변 산책과 수산시장 방문을 함께 담은 여행기가 있어요.",
+  "price": "",
+  "hours": "",
+  "source": "https://data.star365.site/p/%EC%A7%80%EC%97%AD/%ED%99%94%EC%84%B1-%EA%B0%80%EB%B3%BC%EB%A7%8C%ED%95%9C%EA%B3%B3",
+  "opened": "",
+  "openSource": "",
+  "aliases": [
+   "궁평항 노지 차박지",
+   "궁평리해변",
+   "궁평해송군락지"
+  ],
+  "chabak": {
+   "kind": "해변",
+   "links": [
+    {
+     "label": "네이버 블로그",
+     "href": "https://blog.naver.com/sub2in/223558726558"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=RCE-R_0UBwI"
+    }
+   ],
+   "tip": "지도는 궁평리 해송 군락지 일대를 가리켜요. 솔밭 안에서 야영하지 마세요. 주변 유료 차박지는 관리인에게 출입구와 이용료를 확인하세요."
+  }
+ },
+ {
+  "id": "car005",
+  "type": "camp",
+  "name": "동막해변 야영장",
+  "region": "인천",
+  "city": "강화군",
+  "address": "인천 강화군 화도면 해안남로 1495 일대",
+  "lat": 37.5933008325026,
+  "lng": 126.45668494439,
+  "approx": true,
+  "tags": [
+   "강화도",
+   "갯벌",
+   "솔밭"
+  ],
+  "desc": "물이 빠지면 넓은 갯벌이 드러나는 강화도 남쪽 해변이에요. 해 질 무렵 솔밭 데크에서 바다를 바라본 후기가 있어요.",
+  "price": "",
+  "hours": "",
+  "source": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=102241",
+  "opened": "",
+  "openSource": "",
+  "chabak": {
+   "kind": "야영장",
+   "links": [
+    {
+     "label": "네이버 블로그",
+     "href": "https://blog.naver.com/jio1450/224501240171"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=oPPAs4DS-LM"
+    }
+   ],
+   "tip": "마을회에서 운영하는 야영 구역과 공영주차장이 나뉘어 있어요. 차량을 둘 수 있는 자리와 운영 기간을 확인하세요."
+  }
+ },
+ {
+  "id": "car007",
+  "type": "camp",
+  "name": "아야진해수욕장",
+  "region": "강원",
+  "city": "고성군",
+  "address": "강원 고성군 토성면 아야진해변길 일대",
+  "lat": 38.27874,
+  "lng": 128.554303,
+  "approx": true,
+  "tags": [
+   "동해",
+   "바위 해안",
+   "산책"
+  ],
+  "desc": "바닷속 바위가 비칠 만큼 맑은 물과 모래사장이 어우러진 곳이에요. 아야진항과 해변을 함께 둘러본 후기가 있어요.",
+  "price": "",
+  "hours": "",
+  "source": "https://mulkko.kr/map/e191ad09/",
+  "opened": "",
+  "openSource": "",
+  "chabak": {
+   "kind": "해변",
+   "links": [
+    {
+     "label": "네이버 블로그",
+     "href": "https://blog.naver.com/srorolog_funtrip/224423724977"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=WHZhRwSkKzw"
+    }
+   ],
+   "tip": "지도는 해변 대표 위치예요. 항구와 해변은 주차 위치가 달라요. 공영주차장에서는 야영과 취사를 할 수 없어요."
+  }
+ },
+ {
+  "id": "car008",
+  "type": "camp",
+  "name": "외옹치해변",
+  "region": "강원",
+  "city": "속초시",
+  "address": "강원 속초시 대포동 596-2 일대",
+  "lat": 38.1821714439,
+  "lng": 128.6075711642,
+  "approx": true,
+  "tags": [
+   "바다향기로",
+   "조도",
+   "해안 산책"
+  ],
+  "desc": "모래사장에서 조도가 보이고 해안 산책로인 바다향기로가 가까워요. 외옹치항과 해변을 이어 걸은 후기가 있어요.",
+  "price": "",
+  "hours": "",
+  "source": "https://www.sokcho.go.kr/ct/tour/attraction/nature?contentSeq=86",
+  "opened": "",
+  "openSource": "",
+  "coordSource": "https://kor.clubrichtour.co.kr/bbs/board.php?bo_table=datagokr_Kor&wr_id=7596",
+  "aliases": [
+   "외옹치해수욕장"
+  ],
+  "chabak": {
+   "kind": "해변",
+   "links": [
+    {
+     "label": "네이버 블로그",
+     "href": "https://blog.naver.com/golf_is_my_house/223108370840"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=Ncc_5Xpc-u0"
+    }
+   ],
+   "tip": "해변 쪽 대표 위치예요. 백사장에서는 야영과 취사가 금지돼요. 숙박은 인근 허가된 시설을 이용하세요."
+  }
+ },
+ {
+  "id": "car010",
+  "type": "camp",
+  "name": "사천진해변",
+  "region": "강원",
+  "city": "강릉시",
+  "address": "강원 강릉시 사천면 사천진리 사천진해변 일대",
+  "lat": 37.84117735,
+  "lng": 128.875302,
+  "approx": true,
+  "tags": [
+   "사천진항",
+   "모래사장",
+   "동해 일출"
+  ],
+  "desc": "사천진항과 맞닿은 백사장에서 아침 바다를 본 후기가 있어요. 해변의 바위와 방파제를 따라 걸을 수 있어요.",
+  "price": "",
+  "hours": "",
+  "source": "https://qcl.purpleo.kr/article/4759",
+  "opened": "",
+  "openSource": "",
+  "chabak": {
+   "kind": "해변",
+   "links": [
+    {
+     "label": "네이버 블로그",
+     "href": "https://blog.naver.com/andoo7/224447528005"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=Lv9Erg8yxhg"
+    }
+   ],
+   "tip": "인근 사천해변과 이름이 비슷해요. 사천진리 쪽인지 확인하고 차량 진입과 야영은 지정 구역에서만 하세요."
+  }
+ },
+ {
+  "id": "car012",
+  "type": "camp",
+  "name": "동강둔치공원",
+  "region": "강원",
+  "city": "영월군",
+  "address": "강원 영월군 영월읍 하송리 61-19 일대",
+  "lat": 37.17952,
+  "lng": 128.46987,
+  "approx": true,
+  "tags": [
+   "동강대교",
+   "산책",
+   "영월읍"
+  ],
+  "desc": "영월읍에서 가까운 동강대교 아래 둔치예요. 탁 트인 강변에서 산책하고 아침 풍경을 본 여행기가 있어요.",
+  "price": "",
+  "hours": "",
+  "source": "https://mapcarta.com/ko/W1187795601",
+  "opened": "",
+  "openSource": "",
+  "aliases": [
+   "동강둔치",
+   "동강대교"
+  ],
+  "chabak": {
+   "kind": "강변",
+   "links": [
+    {
+     "label": "네이버 블로그",
+     "href": "https://blog.naver.com/libido72/224457171348"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=c2kXrVs5Thg"
+    }
+   ],
+   "tip": "행사와 강 수위에 따라 출입이 달라져요. 둔치의 주차 가능 구역과 야영 허용 구역을 구분하세요."
+  }
+ },
+ {
+  "id": "car013",
+  "type": "camp",
+  "name": "꽃지해수욕장",
+  "region": "충남",
+  "city": "태안군",
+  "address": "충남 태안군 안면읍 꽃지해안로 400 일대",
+  "lat": 36.5005552,
+  "lng": 126.3370664,
+  "approx": true,
+  "tags": [
+   "안면도",
+   "일몰",
+   "할미할아비바위"
+  ],
+  "desc": "물이 빠지면 할미바위와 할아비바위로 이어지는 갯벌이 드러나요. 해 질 무렵 두 바위를 배경으로 사진을 남긴 후기가 많아요.",
+  "price": "",
+  "hours": "",
+  "source": "https://qcm.purpleo.kr/article/2948",
+  "opened": "",
+  "openSource": "",
+  "aliases": [
+   "꽃지해변"
+  ],
+  "chabak": {
+   "kind": "해변",
+   "links": [
+    {
+     "label": "네이버 블로그",
+     "href": "https://blog.naver.com/jasmineordinarytrvl/224421702555"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=-EhC0QcD9Ts"
+    }
+   ],
+   "tip": "물때에 따라 풍경이 달라져요. 해변의 지정 야영 구역을 확인하세요. 공영주차장에서는 야영과 취사가 금지돼요."
+  }
+ },
+ {
+  "id": "car015",
+  "type": "camp",
+  "name": "삼탄유원지",
+  "region": "충북",
+  "city": "충주시",
+  "address": "충북 충주시 산척면 명서리 삼탄유원지 일대",
+  "lat": 37.0694,
+  "lng": 128.03168,
+  "approx": true,
+  "tags": [
+   "명서교",
+   "자갈밭",
+   "물가 산책"
+  ],
+  "desc": "산 사이로 물길이 굽어 흐르고 자갈밭과 잔디가 이어져요. 가족과 함께 강가를 찾은 캠핑 후기가 있어요.",
+  "price": "",
+  "hours": "",
+  "source": "https://camiut.com/p/free-%EC%82%BC%ED%83%84%EC%9C%A0%EC%9B%90%EC%A7%80/",
+  "opened": "",
+  "openSource": "",
+  "chabak": {
+   "kind": "강변",
+   "links": [
+    {
+     "label": "네이버 블로그",
+     "href": "https://blog.naver.com/wlfltka0/224431326338"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=3RgYFTbPRcY"
+    }
+   ],
+   "tip": "차량이 들어가지 못하는 구간이 있어요. 명서교 주변 통제선과 야영 가능 구역을 확인하고 비가 오면 물가를 피하세요."
+  }
+ },
+ {
+  "id": "car016",
+  "type": "camp",
+  "name": "동호해수욕장",
+  "region": "전북",
+  "city": "고창군",
+  "address": "전북 고창군 해리면 동호리 동호해수욕장 일대",
+  "lat": 35.5181949778,
+  "lng": 126.4845145428,
+  "approx": true,
+  "tags": [
+   "고창 갯벌",
+   "송림",
+   "서해 낙조"
+  ],
+  "desc": "해송 사이로 서해가 보이고 바닷물이 빠지면 넓은 갯벌이 드러나요. 고창의 저녁 바다를 담은 방문기예요.",
+  "price": "",
+  "hours": "",
+  "source": "https://www.koreatriptips.com/en/location.html?mapX=126.4845145428&mapY=35.5181949778&page=1",
+  "opened": "",
+  "openSource": "",
+  "aliases": [
+   "동호해변"
+  ],
+  "chabak": {
+   "kind": "해변",
+   "links": [
+    {
+     "label": "네이버 블로그",
+     "href": "https://blog.naver.com/wlfhtlsl/224488794417"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=8RWpXlVbPAI"
+    }
+   ],
+   "tip": "해변 주차장과 송림 안 유료 캠핑장은 별도예요. 숙박은 캠핑장 예약과 차량 진입 조건을 먼저 확인하세요."
+  }
+ },
+ {
+  "id": "car018",
+  "type": "camp",
+  "name": "조금나루유원지",
+  "region": "전남",
+  "city": "무안군",
+  "address": "전남 무안군 망운면 송현리 1070-13 일대",
+  "lat": 34.9953,
+  "lng": 126.33556,
+  "approx": true,
+  "tags": [
+   "해송",
+   "모래사장",
+   "낙조"
+  ],
+  "desc": "해송 그늘에서 바다가 세 방향으로 보이는 무안의 해변이에요. 모래사장을 따라 조용히 산책한 후기가 있어요.",
+  "price": "",
+  "hours": "",
+  "source": "https://camiut.com/p/free-%EC%A1%B0%EA%B8%88%EB%82%98%EB%A3%A8%EC%9C%A0%EC%9B%90%EC%A7%80/",
+  "opened": "",
+  "openSource": "",
+  "aliases": [
+   "조금나루해수욕장"
+  ],
+  "chabak": {
+   "kind": "해변",
+   "links": [
+    {
+     "label": "네이버 블로그",
+     "href": "https://blog.naver.com/prmorning/224286512489"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=zfKxCcFS1hk"
+    }
+   ],
+   "tip": "모래가 무른 곳과 경사진 곳은 차량 진입을 피하세요. 취사 제한이 있어요. 현장에서 지정 야영 구역과 화장실 개방 여부를 확인하세요."
+  }
+ },
+ {
+  "id": "car019",
+  "type": "camp",
+  "name": "남열해돋이해수욕장",
+  "region": "전남",
+  "city": "고흥군",
+  "address": "전남 고흥군 영남면 남열리 남열해돋이해수욕장 일대",
+  "lat": 34.58072,
+  "lng": 127.48732,
+  "approx": true,
+  "tags": [
+   "일출",
+   "송림",
+   "우주발사전망대"
+  ],
+  "desc": "이른 아침 백사장에서 해돋이를 보고 고흥우주발사전망대에 들른 차박 여행기를 볼 수 있어요.",
+  "price": "",
+  "hours": "",
+  "source": "https://camiut.com/p/free-%EB%82%A8%EC%97%B4%ED%95%B4%EB%8F%8B%EC%9D%B4%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5/",
+  "opened": "",
+  "openSource": "",
+  "chabak": {
+   "kind": "해변",
+   "links": [
+    {
+     "label": "네이버 블로그",
+     "href": "https://blog.naver.com/tuggabi1/224517161992"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=5IUSEbrrZsk"
+    }
+   ],
+   "tip": "성수기 운영 구역과 요금이 달라질 수 있어요. 식수와 간식을 준비하고 야영 허용 여부를 확인하세요."
+  }
+ },
+ {
+  "id": "car020",
+  "type": "camp",
+  "name": "익금해수욕장",
+  "region": "전남",
+  "city": "고흥군",
+  "address": "전남 고흥군 금산면 익금해변길 32 일대",
+  "lat": 34.43029,
+  "lng": 127.146108,
+  "approx": true,
+  "tags": [
+   "거금도",
+   "모래사장",
+   "바다 산책"
+  ],
+  "desc": "거금도 남쪽의 조용한 모래사장이에요. 섬을 차로 한 바퀴 돌며 익금해변에 들른 여행기가 있어요.",
+  "price": "",
+  "hours": "",
+  "source": "https://fpt.purpleo.co.kr/view/12011",
+  "opened": "",
+  "openSource": "",
+  "chabak": {
+   "kind": "해변",
+   "links": [
+    {
+     "label": "네이버 블로그",
+     "href": "https://blog.naver.com/tlswldud68/224323810645"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=t-FTnuCem14"
+    }
+   ],
+   "tip": "핀은 해변 입구 화장실 부근이에요. 매점과 화장실 개방 여부, 해변의 차량 진입 및 야영 구역을 확인하세요."
+  }
+ },
+ {
+  "id": "car021",
+  "type": "camp",
+  "name": "만성리 검은모래해변",
+  "region": "전남",
+  "city": "여수시",
+  "address": "전남 여수시 만성리길 15-1 일대",
+  "lat": 34.7771528453,
+  "lng": 127.7447914615,
+  "approx": true,
+  "tags": [
+   "검은 모래",
+   "여수 밤바다",
+   "해안길"
+  ],
+  "desc": "낮에는 검은 모래가, 저녁에는 바다 건너 불빛이 눈에 들어와요. 여수에서 겨울 바다를 만난 차박 후기가 있어요.",
+  "price": "",
+  "hours": "",
+  "source": "https://kor.clubrichtour.co.kr/bbs/board.php?bo_table=datagokr_Kor&wr_id=3249",
+  "opened": "",
+  "openSource": "",
+  "chabak": {
+   "kind": "해변",
+   "links": [
+    {
+     "label": "네이버 블로그",
+     "href": "https://blog.naver.com/cksdid008/224222039713"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=dVsd2J8VrBA"
+    }
+   ],
+   "tip": "해변 진입로가 좁은 구간이 있어요. 공영주차장은 주차만 하고 야영은 지정된 장소를 이용하세요."
+  }
+ },
+ {
+  "id": "car024",
+  "type": "camp",
+  "name": "호미곶해맞이광장 주차장",
+  "region": "경북",
+  "city": "포항시",
+  "address": "경북 포항시 남구 호미곶면 대보리 292-5 일대",
+  "lat": 36.076333,
+  "lng": 129.566333,
+  "approx": true,
+  "tags": [
+   "해돋이",
+   "상생의 손",
+   "등대"
+  ],
+  "desc": "바닷속 손 조형물 너머로 해가 뜨는 풍경을 볼 수 있어요. 주차장에서 광장으로 걸어가 일출을 본 여행기예요.",
+  "price": "",
+  "hours": "",
+  "source": "https://megojigo.com/evcharging/2536",
+  "opened": "",
+  "openSource": "",
+  "chabak": {
+   "kind": "주차장",
+   "links": [
+    {
+     "label": "네이버 블로그",
+     "href": "https://blog.naver.com/sungdaeri_/224493146153"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=KHUwbDT7Pp4"
+    }
+   ],
+   "tip": "공영주차장에서는 야영·취사·불 피우기가 금지돼요. 영상은 과거에 촬영했어요. 해맞이 행사 기간에는 차량 통제 공지를 확인하세요."
+  }
+ },
+ {
+  "id": "car027",
+  "type": "camp",
+  "name": "실미유원지",
+  "region": "인천",
+  "city": "영종구",
+  "address": "인천 영종구 큰무리로 99",
+  "lat": 37.4026186905,
+  "lng": 126.4038974458,
+  "approx": true,
+  "tags": [
+   "무의도",
+   "서해 갯벌",
+   "해송"
+  ],
+  "desc": "물이 빠지면 실미도로 이어지는 갯벌이 드러나요. 바닷가 소나무 그늘에서 하루를 보낸 차박 후기가 있어요.",
+  "price": "",
+  "hours": "",
+  "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=dc4004d0-bf94-4917-b411-f98b98987ca1",
+  "opened": "",
+  "openSource": "",
+  "aliases": [
+   "실미도유원지",
+   "실미해수욕장",
+   "무의도"
+  ],
+  "chabak": {
+   "kind": "유원지",
+   "links": [
+    {
+     "label": "네이버 블로그",
+     "href": "https://blog.naver.com/so9122/223882029430"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=Yntk6K-nL0E"
+    }
+   ],
+   "tip": "입구에서 차량 이용료와 숙박료, 자리 배정 방식을 확인하세요. 갯벌을 걸을 때는 물때를 확인하세요."
+  }
+ },
+ {
+  "id": "car028",
+  "type": "camp",
+  "name": "수주팔봉 야영지",
+  "region": "충북",
+  "city": "충주시",
+  "address": "충북 충주시 대소원면 문주리 산 1-1 일대",
+  "lat": 36.89832,
+  "lng": 127.92392,
+  "approx": true,
+  "tags": [
+   "달천",
+   "기암절벽",
+   "팔봉교"
+  ],
+  "desc": "달천 건너편으로 수주팔봉의 바위 절벽이 한눈에 들어와요. 강변 야영지를 찾은 여행기와 개방 후 모습을 담았어요.",
+  "price": "",
+  "hours": "",
+  "source": "https://tour.chungbuk.go.kr/www/selectTourCntnts.do?key=60&searchMainSe=ATTR&tourNo=1289",
+  "opened": "",
+  "openSource": "",
+  "coordSource": "https://camiut.com/p/free-%EC%88%98%EC%A3%BC%ED%8C%94%EB%B4%89%EC%BA%A0%ED%95%91%EC%9E%A5/",
+  "aliases": [
+   "팔봉교 아래"
+  ],
+  "chabak": {
+   "kind": "강변",
+   "links": [
+    {
+     "label": "네이버 블로그",
+     "href": "https://blog.naver.com/juneyoup1/222694990696"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=57TqPP-AMzU"
+    }
+   ],
+   "tip": "전망대와 야영지 입구가 달라요. 팔봉교 아래에 개방한 구간과 당일 차량 진입 제한을 먼저 확인하세요."
+  }
+ },
+ {
+  "id": "car029",
+  "type": "camp",
+  "name": "압록유원지",
+  "region": "전남",
+  "city": "곡성군",
+  "address": "전남 곡성군 죽곡면 섬진강로 1012",
+  "lat": 35.19196269,
+  "lng": 127.3775123,
+  "approx": true,
+  "tags": [
+   "섬진강",
+   "보성강",
+   "철교"
+  ],
+  "desc": "섬진강과 보성강이 만나는 넓은 강변이에요. 반월교와 철교를 배경으로 물가에서 보낸 하루를 볼 수 있어요.",
+  "price": "",
+  "hours": "",
+  "source": "https://www.gokseong.go.kr/tour/experience/leports?idx=56&mode=view",
+  "opened": "",
+  "openSource": "",
+  "chabak": {
+   "kind": "강변",
+   "links": [
+    {
+     "label": "네이버 블로그",
+     "href": "https://blog.naver.com/hangaxx/222641132115"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=sqBSxu8BxcA"
+    }
+   ],
+   "tip": "강변 출입과 야영 가능 여부는 당일 안내를 확인하세요. 비가 오거나 강물이 불면 둔치로 내려가지 마세요."
+  }
+ },
+ {
+  "id": "car031",
+  "type": "camp",
+  "name": "장사해수욕장 야영장",
+  "region": "경북",
+  "city": "영덕군",
+  "address": "경북 영덕군 남정면 동해대로 3592",
+  "lat": 36.282449737847,
+  "lng": 129.375152121322,
+  "approx": true,
+  "tags": [
+   "동해 일출",
+   "송림",
+   "7번 국도"
+  ],
+  "desc": "영덕 해안도로를 따라가면 송림 옆으로 긴 백사장이 나와요. 동해 일출과 야영장 편의시설을 담은 후기를 볼 수 있어요.",
+  "price": "",
+  "hours": "",
+  "source": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=102239",
+  "opened": "",
+  "openSource": "",
+  "chabak": {
+   "kind": "야영장",
+   "links": [
+    {
+     "label": "네이버 블로그",
+     "href": "https://blog.naver.com/jinna21125/223986407941"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=8eabWtfJZYM"
+    }
+   ],
+   "tip": "해변 야영장 운영 기간과 차량을 배정받을 수 있는 구역을 먼저 확인하세요."
+  }
+ },
+ {
+  "id": "car032",
+  "type": "camp",
+  "name": "대신 오토캠핑장(이포보)",
+  "region": "경기",
+  "city": "여주시",
+  "address": "경기 여주시 대신면 여양로 1935-177",
+  "lat": 37.3856138535273,
+  "lng": 127.548958309908,
+  "approx": false,
+  "tags": [
+   "남한강",
+   "오토캠핑",
+   "당남리섬"
+  ],
+  "desc": "이포보 오토캠핑장으로 알려진 남한강변 캠핑장이에요. 넓은 자리와 당남리섬 산책을 소개한 후기가 있어요.",
+  "price": "오토 구역 1박 50,000원 (5인 기준)",
+  "hours": "14시 입실 · 다음 날 12시 퇴실 · 화요일 정기 휴장",
+  "source": "https://yeojuuc.or.kr/sub1/camp/ipobo.do",
+  "opened": "",
+  "openSource": "",
+  "coordSource": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=2563",
+  "aliases": [
+   "이포보오토캠핑장",
+   "대신캠핑장",
+   "이포보 좌안"
+  ],
+  "chabak": {
+   "kind": "캠핑장",
+   "links": [
+    {
+     "label": "네이버 블로그",
+     "href": "https://blog.naver.com/greattae/223798830557"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=NP4Xdj5fjDQ"
+    }
+   ],
+   "tip": "차량이 들어가는 오토 구역을 선택하세요. 웰빙 구역은 차량 출입이 제한돼요. 강변 노지와는 별도로 운영해요."
+  }
+ },
+ {
+  "id": "car035",
+  "type": "camp",
+  "name": "원산도 비치캠핑장",
+  "region": "충남",
+  "city": "보령시",
+  "address": "충남 보령시 오천면 원산도4길 59",
+  "lat": 36.3650274,
+  "lng": 126.4343379,
+  "approx": false,
+  "tags": [
+   "섬",
+   "보령해저터널",
+   "서해 낙조"
+  ],
+  "desc": "보령해저터널을 지나 원산도 바다를 마주하는 캠핑장이에요. 바다와 가까운 자리와 캠핑장 배치를 영상으로 살펴볼 수 있어요.",
+  "price": "",
+  "hours": "",
+  "source": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=100295",
+  "opened": "",
+  "openSource": "",
+  "aliases": [
+   "원산도해수욕장"
+  ],
+  "chabak": {
+   "kind": "캠핑장",
+   "links": [
+    {
+     "label": "보령시 블로그",
+     "href": "https://blog.naver.com/boryeongsi/224375330098"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=hp7YCOcjdkg"
+    }
+   ],
+   "tip": "예약할 때 차를 세울 위치와 차박이 가능한 자리를 확인하세요. 해변의 공터와 구분해 주세요."
+  }
+ },
+ {
+  "id": "car036",
+  "type": "camp",
+  "name": "구시포 노을캠핑장",
+  "region": "전북",
+  "city": "고창군",
+  "address": "전북 고창군 상하면 구시포안길 38",
+  "lat": 35.4421056,
+  "lng": 126.4347866,
+  "approx": false,
+  "tags": [
+   "서해 일몰",
+   "해송",
+   "가막도"
+  ],
+  "desc": "해송 사이로 바닷가가 보이는 구시포의 캠핑장이에요. 가족과 차박하며 서해 노을을 본 후기가 있어요.",
+  "price": "",
+  "hours": "",
+  "source": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=373",
+  "opened": "",
+  "openSource": "",
+  "aliases": [
+   "구시포해수욕장"
+  ],
+  "chabak": {
+   "kind": "캠핑장",
+   "links": [
+    {
+     "label": "네이버 블로그",
+     "href": "https://blog.naver.com/ckgb1130/224484129071"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=zcHdLuPheIo"
+    }
+   ],
+   "tip": "캠핑장 경계와 차박 가능한 자리를 예약처에 확인하세요. 해변 방파제와는 별개의 장소예요."
+  }
+ },
+ {
+  "id": "car038",
+  "type": "camp",
+  "name": "맹방비치캠핑장",
+  "region": "강원",
+  "city": "삼척시",
+  "address": "강원 삼척시 근덕면 맹방해변로 140",
+  "lat": 37.387153,
+  "lng": 129.233671,
+  "approx": true,
+  "tags": [
+   "해송 숲",
+   "오토캠핑",
+   "해변 산책"
+  ],
+  "desc": "삼척 맹방해수욕장 앞 소나무 숲에 자리해요. 캠핑장에서 백사장으로 걸어 나가는 길을 영상으로 볼 수 있어요.",
+  "price": "",
+  "hours": "",
+  "source": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=7753",
+  "opened": "",
+  "openSource": "",
+  "aliases": [
+   "맹방해수욕장"
+  ],
+  "chabak": {
+   "kind": "캠핑장",
+   "links": [
+    {
+     "label": "네이버 블로그",
+     "href": "https://blog.naver.com/mju78/222883537192"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=v-Zgv6SgXDw"
+    }
+   ],
+   "tip": "일반 데크와 오토캠핑 자리의 주차 방식이 달라요. 예약 전에 차박 가능한 구역과 화기 제한을 확인하세요."
+  }
+ },
+ {
+  "id": "car039",
+  "type": "camp",
+  "name": "명사십리 오토캠핑장",
+  "region": "전남",
+  "city": "완도군",
+  "address": "전남 완도군 신지면 해양치유길 54",
+  "lat": 34.330061093794,
+  "lng": 126.812352263664,
+  "approx": false,
+  "tags": [
+   "신지도",
+   "해송",
+   "모래사장"
+  ],
+  "desc": "신지 명사십리해변의 긴 백사장과 해송 숲을 함께 볼 수 있어요. 캠핑장 배치와 해변 풍경을 영상으로 담았어요.",
+  "price": "",
+  "hours": "",
+  "source": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=7187",
+  "opened": "",
+  "openSource": "",
+  "aliases": [
+   "신지 명사십리해수욕장"
+  ],
+  "chabak": {
+   "kind": "캠핑장",
+   "links": [
+    {
+     "label": "네이버 블로그",
+     "href": "https://blog.naver.com/rlapakjy/223383776133"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=Q0m7h9rxd8c"
+    }
+   ],
+   "tip": "야영장 안에서 차박이 가능한 자리를 문의하세요. 모래사장으로 바로 차를 몰고 갈 수 있는 곳은 아니에요."
+  }
+ },
+ {
+  "id": "car040",
+  "type": "camp",
+  "name": "월포해수욕장 번영회 야영장",
+  "region": "경북",
+  "city": "포항시",
+  "address": "경북 포항시 북구 청하면 용두리 405-22",
+  "lat": 36.1990166979792,
+  "lng": 129.371475764999,
+  "approx": true,
+  "tags": [
+   "동해 일출",
+   "모래사장",
+   "낚시"
+  ],
+  "desc": "포항 북쪽 월포해변에 있는 야영장이에요. 바다에서 해가 뜨는 모습과 바닷가 낚시를 담은 차박 여행기가 있어요.",
+  "price": "",
+  "hours": "",
+  "source": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=102280",
+  "opened": "",
+  "openSource": "",
+  "aliases": [
+   "월포해수욕장 노지"
+  ],
+  "chabak": {
+   "kind": "야영장",
+   "links": [
+    {
+     "label": "네이버 블로그",
+     "href": "https://blog.naver.com/pomi1229/223078006082"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=lDyLmwje0UI"
+    }
+   ],
+   "tip": "번영회에 개장 기간과 차량 진입 구역을 먼저 확인하세요. 예전 영상 속 노지와 현재 배정 구역은 다를 수 있어요."
+  }
  }
 ];
 const towns = [["종로구", 37.5993, 126.9656], ["중구", 37.558, 126.993], ["용산구", 37.5314, 126.9803], ["성동구", 37.5516, 127.042], ["광진구", 37.5476, 127.0893], ["동대문구", 37.5847, 127.0519], ["중랑구", 37.5947, 127.0932], ["성북구", 37.6072, 127.0271], ["강북구", 37.647, 127.0049], ["도봉구", 37.666, 127.0328], ["노원구", 37.6549, 127.0733], ["은평구", 37.6174, 126.9264], ["서대문구", 37.5826, 126.9331], ["마포구", 37.5622, 126.898], ["양천구", 37.5271, 126.8623], ["강서구", 37.5658, 126.8191], ["구로구", 37.4956, 126.854], ["금천구", 37.4599, 126.8998], ["영등포구", 37.5207, 126.9147], ["동작구", 37.4965, 126.9483], ["관악구", 37.4653, 126.9509], ["서초구", 37.4772, 127.0135], ["강남구", 37.4949, 127.0639], ["송파구", 37.5046, 127.1062], ["강동구", 37.549, 127.1472], ["중구", 35.1061, 129.0309], ["서구", 35.0966, 129.0189], ["동구", 35.1265, 129.0451], ["영도구", 35.0767, 129.0642], ["부산진구", 35.168, 129.0468], ["동래구", 35.2057, 129.0799], ["남구", 35.1263, 129.0897], ["북구", 35.2318, 129.0211], ["해운대구", 35.2013, 129.1419], ["사하구", 35.0846, 128.9758], ["금정구", 35.2586, 129.0898], ["강서구", 35.1575, 128.9179], ["연제구", 35.1791, 129.0855], ["수영구", 35.1607, 129.1136], ["사상구", 35.1596, 128.9863], ["기장군", 35.2856, 129.1927], ["중구", 35.8671, 128.5952], ["동구", 35.9335, 128.6827], ["서구", 35.875, 128.5483], ["남구", 35.8339, 128.5812], ["북구", 35.9307, 128.5802], ["수성구", 35.8336, 128.6612], ["달서구", 35.8213, 128.527], ["달성군", 35.7134, 128.4824], ["중구", 37.4778, 126.4706], ["동구", 37.4821, 126.636], ["남구", 37.4565, 126.6647], ["연수구", 37.3884, 126.643], ["남동구", 37.4306, 126.7384], ["부평구", 37.4937, 126.7171], ["계양구", 37.5588, 126.7361], ["서구", 37.5554, 126.6568], ["강화군", 37.7052, 126.4396], ["옹진군", 37.9502, 124.6727], ["동구", 35.1187, 126.9615], ["서구", 35.1348, 126.8544], ["남구", 35.1016, 126.8801], ["북구", 35.1895, 126.9102], ["광산구", 35.1645, 126.7393], ["동구", 36.3175, 127.4678], ["중구", 36.2778, 127.4021], ["서구", 36.2773, 127.3409], ["유성구", 36.3825, 127.3453], ["대덕구", 36.4092, 127.4427], ["중구", 35.5718, 129.3048], ["남구", 35.5069, 129.3393], ["동구", 35.5216, 129.4242], ["북구", 35.5978, 129.3979], ["울주군", 35.5266, 129.1645], ["세종시", 36.5705, 127.2698], ["수원시장안구", 37.3182, 127.0032], ["수원시권선구", 37.264, 126.9655], ["수원시팔달구", 37.2751, 127.0167], ["수원시영통구", 37.2764, 127.0562], ["성남시수정구", 37.4357, 127.1045], ["성남시중원구", 37.4402, 127.1701], ["성남시분당구", 37.3744, 127.0944], ["의정부시", 37.7332, 127.0664], ["안양시만안구", 37.4045, 126.9028], ["안양시동안구", 37.4013, 126.9549], ["부천시", 37.5064, 126.7823], ["광명시", 37.4481, 126.8675], ["평택시", 37.0228, 127.0041], ["동두천시", 37.9207, 127.067], ["안산시상록구", 37.3222, 126.8579], ["안산시단원구", 37.2528, 126.6], ["고양시덕양구", 37.6602, 126.9004], ["고양시일산동구", 37.681, 126.806], ["고양시일산서구", 37.6766, 126.7248], ["과천시", 37.4342, 127.0042], ["구리시", 37.6012, 127.1327], ["남양주시", 37.6431, 127.2579], ["오산시", 37.163, 127.0513], ["시흥시", 37.3905, 126.8059], ["군포시", 37.343, 126.9214], ["의왕시", 37.3587, 126.9892], ["하남시", 37.5298, 127.2119], ["용인시처인구", 37.2219, 127.24], ["용인시기흥구", 37.2701, 127.1187], ["용인시수지구", 37.3322, 127.0886], ["파주시", 37.8496, 126.808], ["이천시", 37.2018, 127.4516], ["안성시", 37.0245, 127.3061], ["김포시", 37.6846, 126.6018], ["화성시", 37.1537, 126.9142], ["광주시", 37.4007, 127.2919], ["양주시", 37.8053, 127.0146], ["포천시", 37.9685, 127.2375], ["여주시", 37.2882, 127.6443], ["연천군", 38.106, 127.0218], ["가평군", 37.8117, 127.4076], ["양평군", 37.5192, 127.5815], ["춘천시", 37.8807, 127.7882], ["원주시", 37.3248, 127.8999], ["강릉시", 37.7102, 128.8832], ["동해시", 37.5156, 129.0449], ["태백시", 37.2039, 128.9582], ["속초시", 38.1756, 128.5163], ["삼척시", 37.2577, 129.1727], ["홍천군", 37.749, 128.1853], ["횡성군", 37.4896, 128.1002], ["영월군", 37.2184, 128.4566], ["평창군", 37.5443, 128.4413], ["정선군", 37.3707, 128.7038], ["철원군", 38.2189, 127.3507], ["화천군", 38.1403, 127.6856], ["양구군", 38.1659, 127.9887], ["인제군", 38.1015, 128.2532], ["고성군", 38.4012, 128.3566], ["양양군", 38.0118, 128.6214], ["충주시", 37.006, 127.8693], ["제천시", 37.0353, 128.1547], ["청주시상당구", 36.5682, 127.5395], ["청주시서원구", 36.5479, 127.4161], ["청주시흥덕구", 36.6434, 127.3786], ["청주시청원구", 36.7126, 127.5094], ["보은군", 36.4919, 127.7276], ["옥천군", 36.308, 127.6528], ["영동군", 36.1631, 127.7957], ["진천군", 36.8805, 127.4407], ["괴산군", 36.7743, 127.8365], ["음성군", 36.9945, 127.5518], ["단양군", 36.9801, 128.3864], ["증평군", 36.7815, 127.5926], ["천안시동남구", 36.7562, 127.2265], ["천안시서북구", 36.8783, 127.1695], ["공주시", 36.478, 127.0428], ["보령시", 36.3481, 126.6264], ["아산시", 36.7952, 126.9774], ["서산시", 36.8106, 126.4852], ["논산시", 36.2021, 127.1577], ["계룡시", 36.2912, 127.2248], ["당진시", 36.9069, 126.6465], ["금산군", 36.1259, 127.4685], ["부여군", 36.2292, 126.872], ["서천군", 36.0961, 126.7349], ["청양군", 36.4432, 126.8477], ["홍성군", 36.5664, 126.6081], ["예산군", 36.6653, 126.8506], ["태안군", 36.782, 126.242], ["전주시완산구", 35.7859, 127.1335], ["전주시덕진구", 35.8525, 127.1252], ["군산시", 35.9335, 126.7463], ["익산시", 36.0195, 127.0051], ["정읍시", 35.61, 126.9075], ["남원시", 35.4309, 127.4803], ["김제시", 35.7919, 126.9097], ["완주군", 35.8747, 127.2453], ["진안군", 35.8244, 127.4574], ["무주군", 35.9281, 127.7168], ["장수군", 35.6536, 127.5499], ["임실군", 35.6187, 127.261], ["순창군", 35.4278, 127.1719], ["고창군", 35.4378, 126.5909], ["부안군", 35.6912, 126.7035], ["목포시", 34.8117, 126.4118], ["여수시", 34.7624, 127.6708], ["순천시", 35.0109, 127.3711], ["나주시", 34.9919, 126.7429], ["광양시", 35.0333, 127.6644], ["담양군", 35.2912, 126.9756], ["곡성군", 35.203, 127.2848], ["구례군", 35.2303, 127.502], ["고흥군", 34.6349, 127.3305], ["보성군", 34.8115, 127.1664], ["화순군", 35.0192, 127.0306], ["장흥군", 34.65, 126.9577], ["강진군", 34.6171, 126.7705], ["해남군", 34.5275, 126.5657], ["영암군", 34.8022, 126.6647], ["무안군", 34.9643, 126.465], ["함평군", 35.1043, 126.5492], ["영광군", 35.2988, 126.4924], ["장성군", 35.3392, 126.7696], ["완도군", 34.3457, 126.6921], ["진도군", 34.469, 126.2561], ["신안군", 35.0623, 126.231], ["포항시남구", 35.9624, 129.4315], ["포항시북구", 36.1737, 129.1931], ["경주시", 35.8599, 129.2078], ["김천시", 36.0438, 128.049], ["안동시", 36.5601, 128.7267], ["구미시", 36.2107, 128.3645], ["영주시", 36.881, 128.5349], ["영천시", 36.0076, 128.9154], ["상주시", 36.4465, 128.097], ["문경시", 36.6929, 128.1336], ["경산시", 35.8474, 128.8041], ["군위군", 36.1671, 128.7247], ["의성군", 36.3619, 128.5934], ["청송군", 36.3792, 129.0974], ["영양군", 36.6844, 129.136], ["영덕군", 36.471, 129.2938], ["청도군", 35.7066, 128.8844], ["고령군", 35.7319, 128.3099], ["성주군", 35.9161, 128.2262], ["칠곡군", 36.0055, 128.4646], ["예천군", 36.6518, 128.4723], ["봉화군", 36.924, 128.9016], ["울진군", 36.8955, 129.2846], ["울릉군", 37.5013, 130.859], ["진주시", 35.2003, 128.1273], ["통영시", 34.9028, 128.362], ["사천시", 35.0381, 128.1091], ["김해시", 35.2727, 128.8618], ["밀양시", 35.4935, 128.7671], ["거제시", 34.8712, 128.5898], ["양산시", 35.4031, 129.0505], ["창원시의창구", 35.3051, 128.635], ["창원시성산구", 35.1989, 128.6705], ["창원시마산합포구", 35.1379, 128.4663], ["창원시마산회원구", 35.2271, 128.5445], ["창원시진해구", 35.1205, 128.7688], ["의령군", 35.3853, 128.2757], ["함안군", 35.2827, 128.4414], ["창녕군", 35.5256, 128.4723], ["고성군", 35.0106, 128.3211], ["남해군", 34.8245, 127.881], ["하동군", 35.1284, 127.7934], ["산청군", 35.3983, 127.9077], ["함양군", 35.5437, 127.721], ["거창군", 35.7125, 127.9258], ["합천군", 35.6001, 128.1679], ["제주시", 33.4196, 126.4815], ["서귀포시", 33.3384, 126.5963]];
+
+// Separate stops at the same destination. Never replace the nearby campground's pin.
+const chabakExtras = [
+ {
+  "id": "car011",
+  "type": "camp",
+  "name": "망상해수욕장 해안도로 주차장",
+  "region": "강원",
+  "city": "동해시",
+  "address": "강원 동해시 동해대로 6270-10 일대",
+  "lat": 37.59224924,
+  "lng": 129.0896915,
+  "approx": true,
+  "tags": [
+   "망상해변",
+   "해송",
+   "해안도로"
+  ],
+  "desc": "넓은 백사장 뒤로 소나무 숲이 이어져요. 해안도로에 차를 세우고 바닷가를 걸은 여행기를 볼 수 있어요.",
+  "price": "",
+  "hours": "",
+  "source": "https://www.data.go.kr/data/15029894/fileData.do",
+  "opened": "",
+  "openSource": "",
+  "aliases": [
+   "망상해변"
+  ],
+  "chabak": {
+   "kind": "주차장",
+   "links": [
+    {
+     "label": "네이버 블로그",
+     "href": "https://blog.naver.com/kokori902/224336542603"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=H7_ra8yRNpQ"
+    }
+   ],
+   "tip": "핀은 해변 입구 일대예요. 공영주차장에서는 야영·취사·불 피우기가 금지돼요. 숙박은 별도로 예약하는 리조트 야영 구역을 확인하세요.",
+   "related": "ac889"
+  }
+ },
+ {
+  "id": "car014",
+  "type": "camp",
+  "name": "무창포해수욕장 공영주차장",
+  "region": "충남",
+  "city": "보령시",
+  "address": "충남 보령시 웅천읍 관당리 806-1 일대",
+  "lat": 36.242481,
+  "lng": 126.536719,
+  "approx": true,
+  "tags": [
+   "서해",
+   "바닷길",
+   "갯벌"
+  ],
+  "desc": "물때가 맞으면 바닷길이 드러나는 해변이에요. 무창포의 주차장과 해변 산책로를 함께 둘러본 기록이에요.",
+  "price": "",
+  "hours": "",
+  "source": "https://megojigo.com/evcharging/2793",
+  "opened": "",
+  "openSource": "",
+  "aliases": [
+   "무창포 제3공영주차장"
+  ],
+  "chabak": {
+   "kind": "주차장",
+   "links": [
+    {
+     "label": "네이버 블로그",
+     "href": "https://blog.naver.com/db_chaback/224480580503"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=19ZA3F26rj4"
+    }
+   ],
+   "tip": "제3공영주차장을 기준으로 표시했어요. 공영주차장에서는 야영·취사·불 피우기가 금지돼요. 영상 속 이용 방식은 현재 규정과 다를 수 있어요."
+  }
+ },
+ {
+  "id": "car022",
+  "type": "camp",
+  "name": "오류고아라해변",
+  "region": "경북",
+  "city": "경주시",
+  "address": "경북 경주시 감포읍 오류리 오류고아라해변 일대",
+  "lat": 35.82081,
+  "lng": 129.50979,
+  "approx": true,
+  "tags": [
+   "감포",
+   "일출",
+   "해안 자전거길"
+  ],
+  "desc": "감포의 백사장과 솔밭이 동해안 자전거길로 이어져요. 바다 위로 떠오르는 해를 담은 여행기예요.",
+  "price": "",
+  "hours": "",
+  "source": "https://camiut.com/p/free-%EC%98%A4%EB%A5%98%EA%B3%A0%EC%95%84%EB%9D%BC%ED%95%B4%EB%B3%80/",
+  "opened": "",
+  "openSource": "",
+  "aliases": [
+   "오류해수욕장",
+   "감포 오류해변"
+  ],
+  "chabak": {
+   "kind": "해변",
+   "links": [
+    {
+     "label": "네이버 블로그",
+     "href": "https://blog.naver.com/iammakingfoodmap/224462031712"
+    },
+    {
+     "label": "유튜브",
+     "href": "https://www.youtube.com/watch?v=eAimpoFgF1Y"
+    }
+   ],
+   "tip": "해변을 기준으로 표시했어요. 오류캠핑장의 카라반 구역과 달라요. 해변에서는 지정된 곳에서만 야영할 수 있어요.",
+   "related": "s34"
+  }
+ }
+];

@@ -3,26 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="전국 사우나·찜질방과 목욕·스파 시설 347곳, 캠핑장 251곳을 온기맵에서 찾아보세요. 첫날은 캠핑, 다음 날은 사우나로 이어지는 1박 2일 코스 60개를 지역과 거리로 고르고 네이버 지도로 길을 찾을 수 있어요.">
+<meta name="description" content="전국 사우나·찜질방과 목욕·스파 시설 347곳, 캠핑장과 차박 명소 269곳을 온기맵에서 찾아보세요. 차박 성지 35곳의 사진과 방문 후기, 이용 팁도 모았어요. 첫날은 캠핑, 다음 날은 사우나로 이어지는 1박 2일 코스 60개를 지역과 거리로 고르고 네이버 지도로 길을 찾을 수 있어요.">
 <meta name="theme-color" content="#fbf6ed">
 <title>온기 ONGI | 온기맵 · 전국 사우나와 캠핑장</title>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7683658895505283" crossorigin="anonymous"></script>
+<link rel="alternate" type="application/rss+xml" title="온기맵 차박 성지와 추천 코스" href="rss.xml">
 <link rel="icon" href="assets/ongi.svg">
 <link rel="preload" href="assets/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/ongi-myeongjo.woff" as="font" type="font/woff" crossorigin>
 <link rel="preconnect" href="https://oapi.map.naver.com">
-<link rel="stylesheet" href="style.css?v=toolbar-131">
+<link rel="stylesheet" href="style.css?v=responsive-1224">
 <link rel="stylesheet" href="business.css?v=124">
 <script id="naver-sdk" async src="https://oapi.map.naver.com/openapi/v3/maps.js?ncpKeyId=o897qrm6cn"></script>
-<script defer src="icons.js"></script>
-<script defer src="data.js?v=map-places-123"></script>
-<script defer src="photos.js?v=spa200"></script>
-<script defer src="guide.js?v=nearby-128"></script>
+<script defer src="icons.js?v=map-photos-1224"></script>
+<script defer src="data.js?v=map-photos-1224"></script>
+<script defer src="photos.js?v=map-photos-1224"></script>
+<script defer src="guide.js?v=map-photos-1224"></script>
 <script defer src="courses.js?v=trips60"></script>
 <script defer src="naver-links.js?v=2"></script>
 <script defer src="map.js?v=naver1"></script>
-<script defer src="naver-map.js?v=nearby-128"></script>
-<script defer src="app.js?v=toolbar-131"></script>
+<script defer src="naver-map.js?v=map-photos-1224"></script>
+<script defer src="app.js?v=share-1224"></script>
 <script defer src="contact.js?v=124"></script>
 <script defer src="sponsor.js?v=top-132"></script>
 </head>
@@ -30,7 +31,13 @@
 <div class="shell">
   <template id="header-banner">
     <div class="sponsor" role="complementary" aria-label="광고">
-      <ins class="adsbygoogle OngiTop" style="display:block" data-ad-client="ca-pub-7683658895505283" data-ad-slot=""></ins>
+      <!-- 온기맵 상단 배너 -->
+      <ins class="adsbygoogle OngiTop"
+           style="display:block"
+           data-ad-client="ca-pub-7683658895505283"
+           data-ad-slot="9713743332"
+           data-ad-format="auto"
+           data-full-width-responsive="true"></ins>
     </div>
   </template>
   <header>
@@ -76,7 +83,7 @@
       </div>
     </section>
     <aside id="pane" aria-label="추천 코스 및 장소 정보">
-      <button data-action="expand" id="grab" aria-label="아래 창 펼치기"><span></span></button>
+      <button data-action="expand" id="grab" aria-controls="pane-content" aria-label="아래 창 펼치기"><span></span></button>
       <div id="pane-content"></div>
       <footer class="site-footer" aria-label="온기맵 서비스 정보">
         <a href="about.html">온기맵 소개</a>

@@ -1,5 +1,6 @@
 'use strict';
 const svgPaths = {
+ car:'<path d="m4.3 10 1.9-5a2 2 0 0 1 1.9-1.3h7.8a2 2 0 0 1 1.9 1.3l1.9 5M3 8H1.7M21 8h1.3M3.5 17.5v1.8a1 1 0 0 0 1 1h1.4a1 1 0 0 0 1-1v-1.5m10.2 0v1.5a1 1 0 0 0 1 1h1.4a1 1 0 0 0 1-1v-1.8"/><rect x="2.5" y="10" width="19" height="7.6" rx="2.4"/><path d="M6 13.7h1.7m8.6 0H18"/>',
  external:'<path d="M13 4h7v7m-1.2-5.8L10 14m8 0v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/>',
  search:'<circle cx="10.6" cy="10.6" r="7.2"/><path d="m16 16 5 5"/>',
  grid:'<g stroke="none" fill="currentColor"><rect x="2.4" y="2.4" width="8.3" height="8.3" rx="2.1"/><rect x="13.3" y="2.4" width="8.3" height="8.3" rx="2.1"/><rect x="2.4" y="13.3" width="8.3" height="8.3" rx="2.1"/><rect x="13.3" y="13.3" width="8.3" height="8.3" rx="2.1"/></g>',

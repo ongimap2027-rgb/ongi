@@ -33,9 +33,8 @@ h1,h2,h3,p{margin:0}
 h2,h3{letter-spacing:-.045em}
 svg{vertical-align:middle;flex-shrink:0}
 .shell{width:100%;height:100vh;height:100dvh;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0)}
-.sponsor{flex:none;display:flex;justify-content:center;background:#f9f2e8}
-.OngiTop{width:320px;height:50px}
-@media(min-width:540px){.OngiTop{width:468px;height:60px}}
+.sponsor{flex:none;width:100%;min-width:0;background:#f9f2e8}
+.OngiTop{width:100%}
 ins.OngiTop[data-ad-status="unfilled"]{display:none!important}
 header{position:relative;display:flex;flex:none;align-items:center;background:var(--paper);height:var(--header);padding:0 clamp(22px,2.4vw,50px);border-bottom:1px solid #e9ddcd;z-index:10}
 .brand{display:flex;align-items:center;flex:none;gap:10px;color:var(--bark);font-family:var(--serif);font-size:1.85rem;font-weight:700;letter-spacing:.02em;line-height:1.15}
@@ -158,7 +157,6 @@ em{color:#91451e;font-style:normal;font-size:.77rem;letter-spacing:-.015em;font-
 .nearby-status span{font-weight:560}
 .nearby-status button{color:var(--clay);min-height:34px;flex:none;font-weight:630}
 .nearby-status button:hover{text-decoration:underline}
-.nearest-place{display:none}
 .intro{padding:13px 15px;border-radius:12px;background:var(--oat);color:#6c4628}
 .saved-note,.info-copy{padding-bottom:16px}
 .empty{display:flex;flex-direction:column;align-items:center;padding:74px 0;gap:14px;text-align:center}
@@ -255,7 +253,7 @@ dialog::backdrop{background:#28170f70;backdrop-filter:blur(2px)}
  .controls{right:14px}
 }
 @media(max-width:800px){
- :root{--rail:100%;--peek:clamp(134px,20dvh,190px);--gutter:21px;--header:107px}
+ :root{--rail:100%;--peek:calc(35px + max(30px, 1.8rem) + env(safe-area-inset-bottom, 0px));--gutter:21px;--header:107px}
  header{display:grid;grid-template-columns:auto 1fr auto;grid-template-rows:62px 45px;padding:0 17px;gap:0 14px}
  .brand{font-size:1.4rem;gap:5px}
  .brand img{height:37px;width:37px}
@@ -273,18 +271,13 @@ dialog::backdrop{background:#28170f70;backdrop-filter:blur(2px)}
  #pane.expanded{height:min(82%,740px)}
  #grab{display:flex;width:100%;height:23px;flex:none;align-items:center;justify-content:center;touch-action:none}
  #grab span{width:41px;height:4px;display:block;border-radius:3px;background:#d9c8b3}
- #pane:not(.expanded) .scroller{overflow:hidden}
- #pane:not(.expanded) .course-tabs{display:none}
- #pane.near-list:not(.expanded) .scroller,
- #pane:not(.expanded) .nearby.ready .nearby-status{display:none}
- #pane.near-list:not(.expanded) .panel-head{padding-bottom:4px}
- #pane.near-list:not(.expanded) .nearby{display:flex;flex:1;align-items:center;margin:0 var(--gutter);padding-bottom:5px}
+ /* Collapsed height = handle, heading row and bottom clearance. */
+ #pane:not(.expanded) .scroller,
+ #pane:not(.expanded) .nearby{display:none}
+ #pane:not(.expanded) .panel-head{padding-bottom:0}
+ #pane:not(.expanded) .heading{min-height:30px}
+ #pane:not(.expanded) .detail-bar{padding-bottom:0}
  .nearby-status{width:100%}
- #pane:not(.expanded) .nearest-place{display:flex;align-items:center;gap:12px;width:100%;min-height:42px;text-align:left}
- .nearest-info{display:flex;flex:1;min-width:0;flex-direction:column;gap:1px}
- .nearest-info small{color:var(--clay);font-size:.82rem;font-weight:550}
- .nearest-info strong{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--ink);font-size:1.05rem}
- .nearest-place>.ico{transform:rotate(180deg)}
  .course-tabs{max-width:440px}
  .course-tabs button{min-height:42px}
  .panel-head,.detail-bar{touch-action:none;cursor:pointer}
@@ -336,14 +329,11 @@ dialog::backdrop{background:#28170f70;backdrop-filter:blur(2px)}
  .stops{font-size:.81rem}
 }
 @media(max-height:635px) and (max-width:800px){
- :root{--peek:76px;--header:93px}
+ :root{--header:93px}
  header{grid-template-rows:54px 39px}
  .controls{bottom:39px}
  .controls .zoom{display:none}
  #pane.expanded{height:min(87%,calc(100% - 60px))}
- #pane.near-list:not(.expanded) .panel-head{display:none}
- #pane.near-list:not(.expanded) .nearby{padding-bottom:3px}
- #pane.near-list:not(.expanded) .nearest-info{line-height:1.22}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
@@ -530,4 +520,43 @@ figcaption a,.photo-sources summary{text-decoration:underline;text-underline-off
 }
 @media(max-height:430px) and (max-width:800px){
  #pane:not(.expanded) #pane-content{overflow:hidden}
+}
+
+/* 차박 성지 */
+.kind.car,.pin-body.car{background:#87502e}
+.kind .ico-car{color:#fff5e3}
+.car-label{background:#f6e9d5;color:#7c441d}
+.camp-collections{margin:0 0 8px;padding:0 13px;border-radius:12px;background:#f5eadb}
+.camp-collections .collection-bar{background:none;padding:9px 0;border-radius:0;min-height:46px;margin:0;gap:5px}
+.camp-collections .collection-bar+.collection-bar{border-top:1px solid #e2d2bc}
+.camp-collections .collection-bar span{font-size:.97rem;gap:8px}
+.camp-collections .collection-bar span svg{color:var(--clay);width:19px}
+.car-tabs{display:grid;grid-template-columns:.78fr 1.1fr 1.05fr;padding:4px;gap:3px;border-radius:12px;background:#f2e6d5}
+.car-tabs button{border-radius:9px;color:var(--walnut);font-size:.89rem;min-height:39px;letter-spacing:-.03em;font-weight:630;padding:5px 2px}
+.car-tabs b{font-variant-numeric:tabular-nums;margin-left:2px}
+.car-tabs button[aria-pressed=true]{background:var(--walnut);color:var(--paper);box-shadow:0 1px 3px #47281313}
+.car-tabs button:not([aria-pressed=true]):not(:disabled):hover{background:var(--paper)}
+.car-head{border-bottom:1px solid var(--line);padding-bottom:10px}
+.car-head p{font-size:.875rem;line-height:1.55;color:var(--gray);margin:12px 1px 3px}
+.car-head .all-camps{font-size:.88rem;font-weight:650;color:var(--clay);min-height:34px;display:flex;align-items:center;gap:6px}
+.all-camps:hover,.car-pair:hover strong{text-decoration:underline}
+.car-review .camp-summary{margin:13px 0 12px;padding:14px 16px}
+.car-review .camp-summary strong{display:flex;align-items:center;gap:6px;font-size:.92rem;margin-bottom:5px}
+.car-review .review-links{margin:12px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.car-review .review-links a{display:flex;background:var(--paper);border:1px solid var(--line);min-height:41px;justify-content:center;padding:7px 4px;gap:6px}
+.car-review .review-links a:hover,.car-pair:hover{border-color:var(--copper)}
+.car-tip{font-size:.905rem;color:#604d40;line-height:1.66;margin:13px 0 16px}
+.car-tip strong{font-size:.88rem;color:var(--clay);margin-right:5px}
+.car-tip a{margin:5px 0 0;width:fit-content;min-height:30px}
+.car-pair{display:flex;align-items:center;gap:10px;padding:12px 13px;text-align:left;border:1px solid var(--line);border-radius:11px;width:100%;margin:12px 0;color:var(--walnut)}
+.car-pair span{flex:1;min-width:0}
+.car-pair small,.car-pair strong{display:block}
+.car-pair small{color:var(--gray);font-size:.81rem;margin-bottom:3px}
+.car-pair strong{font-weight:660}
+@media(max-width:365px){
+ .car-tabs button{font-size:.82rem}
+ .camp-collections{padding:0 9px}
+ .camp-collections .collection-bar span{font-size:.9rem;gap:5px}
+ .car-review .camp-summary{padding:12px}
+ .car-review .review-links a{font-size:.85rem;gap:4px}
 }

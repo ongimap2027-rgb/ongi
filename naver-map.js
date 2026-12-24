@@ -74,7 +74,7 @@ function createNaverMap(select,notify){
      required.add(key);
      if(markers.has(key))continue;
      const label=esc(p.name);
-     const content='<button type="button" class="poi naver-poi" data-open="'+p.id+'" aria-label="'+label+' · '+(p.type==='camp'?'캠핑장':'사우나')+'">'+pinTemplate(p.type,on)+'<span class="map-tip'+(on?' selected':'')+'">'+label+'</span></button>';
+     const content='<button type="button" class="poi naver-poi" data-open="'+p.id+'" aria-label="'+label+' · '+(p.chabak?'차박 성지':p.type==='camp'?'캠핑장':'사우나')+'">'+pinTemplate(p.chabak?'car':p.type,on)+'<span class="map-tip'+(on?' selected':'')+'">'+label+'</span></button>';
      const marker=new N.Marker({position:latLng(p),map,title:p.name,zIndex:on?100:2,
        icon:{content,size:new N.Size(40,46),anchor:new N.Point(20+offset,45)}});
      const listener=N.Event.addListener(marker,'click',()=>select(p.id));
