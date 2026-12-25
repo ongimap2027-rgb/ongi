@@ -23770,24 +23770,6 @@ const places = [
   "source": ""
  },
  {
-  "id": "n2",
-  "type": "sauna",
-  "name": "쏠비치 진도",
-  "region": "전남",
-  "city": "진도군",
-  "address": "전남 진도군 의신면 송군길 30-40 쏠비치진도 2층 (의신면 초사리)",
-  "lat": 34.41918,
-  "lng": 126.29235,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
   "id": "n3",
   "type": "sauna",
   "name": "본여성전용사우나",
@@ -24246,24 +24228,6 @@ const places = [
   "address": "인천 옹진군 영흥면 선재로306번길 21-34 (영흥면 선재리)",
   "lat": 37.253293,
   "lng": 126.464205,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
-  "id": "n29",
-  "type": "sauna",
-  "name": "신북온심재",
-  "region": "경기",
-  "city": "포천시",
-  "address": "경기 포천시 신북면 청신로 571 (신북면 덕둔리)",
-  "lat": 37.951017,
-  "lng": 127.171291,
   "approx": true,
   "tags": [
    "고독한사우너 지도"
@@ -24994,24 +24958,6 @@ const places = [
   "source": ""
  },
  {
-  "id": "n70",
-  "type": "sauna",
-  "name": "실로암사우나목욕탕",
-  "region": "서울",
-  "city": "광진구",
-  "address": "서울 광진구 용마산로 171 (중곡동)",
-  "lat": 37.569048,
-  "lng": 127.085538,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
   "id": "n71",
   "type": "sauna",
   "name": "원탕신천탕",
@@ -25074,24 +25020,6 @@ const places = [
   "address": "경북 울진군 북면 덕구온천로 921 (북면 덕구리)",
   "lat": 37.097891,
   "lng": 129.355556,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
-  "id": "n75",
-  "type": "sauna",
-  "name": "STX리조트",
-  "region": "경북",
-  "city": "문경시",
-  "address": "경북 문경시 농암면 청화로 509 (농암면 내서리)",
-  "lat": 36.584656,
-  "lng": 128.002921,
   "approx": true,
   "tags": [
    "고독한사우너 지도"
@@ -25182,24 +25110,6 @@ const places = [
   "address": "서울 종로구 북촌로1길 24-2 1층 (안국동)",
   "lat": 37.577397,
   "lng": 126.984871,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
-  "id": "n81",
-  "type": "sauna",
-  "name": "안토 서울",
-  "region": "서울",
-  "city": "강북구",
-  "address": "서울 강북구 삼양로 689 (우이동)",
-  "lat": 37.622759,
-  "lng": 127.01998,
   "approx": true,
   "tags": [
    "고독한사우너 지도"
@@ -25308,42 +25218,6 @@ const places = [
   "address": "경기 구리시 안골로 79 (수택동)",
   "lat": 37.597319,
   "lng": 127.137204,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
-  "id": "n88",
-  "type": "sauna",
-  "name": "석정휴스파",
-  "region": "전북",
-  "city": "고창군",
-  "address": "전북특별자치도 고창군 고창읍 석정2로 173 (고창읍 석정리)",
-  "lat": 35.433918,
-  "lng": 126.703743,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
-  "id": "n89",
-  "type": "sauna",
-  "name": "테르메덴",
-  "region": "경기",
-  "city": "이천시",
-  "address": "경기 이천시 모가면 사실로 984 (모가면 신갈리)",
-  "lat": 37.189411,
-  "lng": 127.440562,
   "approx": true,
   "tags": [
    "고독한사우너 지도"
@@ -25588,24 +25462,6 @@ const places = [
   "source": ""
  },
  {
-  "id": "n103",
-  "type": "sauna",
-  "name": "용담해수사우나",
-  "region": "제주",
-  "city": "제주시",
-  "address": "제주 제주시 서해안로 236 (용담삼동)",
-  "lat": 33.508458,
-  "lng": 126.471312,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
   "id": "n104",
   "type": "sauna",
   "name": "사우나앤스파",
@@ -25714,24 +25570,6 @@ const places = [
   "source": ""
  },
  {
-  "id": "n110",
-  "type": "sauna",
-  "name": "제주화인호텔 사우나",
-  "region": "제주",
-  "city": "제주시",
-  "address": "제주 제주시 탑동로 66 (삼도이동)",
-  "lat": 33.515233,
-  "lng": 126.517009,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
   "id": "n111",
   "type": "sauna",
   "name": "수안보사우나",
@@ -25740,24 +25578,6 @@ const places = [
   "address": "충북 충주시 수안보면 온천중앙길 7 (수안보면 온천리)",
   "lat": 36.84594,
   "lng": 127.99216,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
-  "id": "n112",
-  "type": "sauna",
-  "name": "포레스트리솜 스파",
-  "region": "충북",
-  "city": "제천시",
-  "address": "충북 제천시 백운면 금봉로 365 (백운면 평동리)",
-  "lat": 37.143511,
-  "lng": 128.030068,
   "approx": true,
   "tags": [
    "고독한사우너 지도"
@@ -25894,24 +25714,6 @@ const places = [
   "source": ""
  },
  {
-  "id": "n120",
-  "type": "sauna",
-  "name": "스파라쿠아",
-  "region": "서울",
-  "city": "중구",
-  "address": "서울 중구 청계천로 400 롯데캐슬베네치아 지하2층 (황학동)",
-  "lat": 37.567571,
-  "lng": 126.986493,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
   "id": "n121",
   "type": "sauna",
   "name": "파라다이스호텔부산 씨메르",
@@ -25920,42 +25722,6 @@ const places = [
   "address": "부산 해운대구 해운대해변로 296 파라다이스호텔 본관 4층 (중동)",
   "lat": 35.158496,
   "lng": 129.156368,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
-  "id": "n122",
-  "type": "sauna",
-  "name": "청주온천스파",
-  "region": "충북",
-  "city": "청주시",
-  "address": "충북 청주시 서원구 청남로2005번길 100 (분평동)",
-  "lat": 36.610432,
-  "lng": 127.482098,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
-  "id": "n123",
-  "type": "sauna",
-  "name": "율암온천",
-  "region": "경기",
-  "city": "화성시",
-  "address": "경기 화성시 팔탄면 온천로 434-14 (팔탄면 율암리)",
-  "lat": 37.154489,
-  "lng": 126.898378,
   "approx": true,
   "tags": [
    "고독한사우너 지도"
@@ -26002,24 +25768,6 @@ const places = [
   "source": ""
  },
  {
-  "id": "n126",
-  "type": "sauna",
-  "name": "용암온천탕",
-  "region": "경북",
-  "city": "청도군",
-  "address": "경북 청도군 화양읍 온천길 23 (화양읍 삼신리)",
-  "lat": 35.66089,
-  "lng": 128.71693,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
   "id": "n127",
   "type": "sauna",
   "name": "온양관광호텔",
@@ -26038,24 +25786,6 @@ const places = [
   "source": ""
  },
  {
-  "id": "n128",
-  "type": "sauna",
-  "name": "오색탄산온천",
-  "region": "강원",
-  "city": "양양군",
-  "address": "강원특별자치도 양양군 서면 대청봉길 34 지하2층 (서면 오색리)",
-  "lat": 38.078821,
-  "lng": 128.449025,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
   "id": "n129",
   "type": "sauna",
   "name": "안동학가산온천",
@@ -26064,42 +25794,6 @@ const places = [
   "address": "경북 안동시 서후면 학가산온천길 14 (서후면 명리)",
   "lat": 36.596917,
   "lng": 128.651546,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
-  "id": "n130",
-  "type": "sauna",
-  "name": "아라고나이트 고온천",
-  "region": "제주",
-  "city": "서귀포시",
-  "address": "제주특별자치도 서귀포시 안덕면 산록남로762번길 71 디아넥스 1층 (안덕면 상천리)",
-  "lat": 33.27688,
-  "lng": 126.34925,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
-  "id": "n131",
-  "type": "sauna",
-  "name": "신북리조트 스프링폴",
-  "region": "경기",
-  "city": "포천시",
-  "address": "경기 포천시 신북면 청신로 571 (신북면 덕둔리)",
-  "lat": 37.951017,
-  "lng": 127.171291,
   "approx": true,
   "tags": [
    "고독한사우너 지도"
@@ -26308,24 +26002,6 @@ const places = [
   "source": ""
  },
  {
-  "id": "n143",
-  "type": "sauna",
-  "name": "면역공방 설해원",
-  "region": "강원",
-  "city": "양양군",
-  "address": "강원특별자치도 양양군 손양면 공항로 230 지하1층 설해온천 스파레벨 (손양면 동호리)",
-  "lat": 38.060553,
-  "lng": 128.654967,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
   "id": "n144",
   "type": "sauna",
   "name": "메이필드호텔 서울",
@@ -26344,24 +26020,6 @@ const places = [
   "source": ""
  },
  {
-  "id": "n145",
-  "type": "sauna",
-  "name": "덕구온천스파월드",
-  "region": "경북",
-  "city": "울진군",
-  "address": "경북 울진군 북면 덕구온천로 924 (북면 덕구리)",
-  "lat": 37.097891,
-  "lng": 129.355556,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
   "id": "n146",
   "type": "sauna",
   "name": "더케이지리산가족호텔",
@@ -26370,24 +26028,6 @@ const places = [
   "address": "전남 구례군 산동면 지리산온천로 317 (산동면 대평리)",
   "lat": 35.309909,
   "lng": 127.433655,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
-  "id": "n147",
-  "type": "sauna",
-  "name": "담양온천",
-  "region": "전남",
-  "city": "담양군",
-  "address": "전남 담양군 금성면 금성산성길 202 (금성면 원율리)",
-  "lat": 35.362772,
-  "lng": 127.02489,
   "approx": true,
   "tags": [
    "고독한사우너 지도"
@@ -26424,24 +26064,6 @@ const places = [
   "address": "서울 성북구 고려대로13길 10-3 1층 (안암동2가)",
   "lat": 37.587305,
   "lng": 127.023912,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
-  "id": "n150",
-  "type": "sauna",
-  "name": "입실온천",
-  "region": "경북",
-  "city": "경주시",
-  "address": "경북 경주시 외동읍 외남로 1773-196 (외동읍 입실리)",
-  "lat": 35.721854,
-  "lng": 129.35647,
   "approx": true,
   "tags": [
    "고독한사우너 지도"
@@ -26650,42 +26272,6 @@ const places = [
   "source": ""
  },
  {
-  "id": "n162",
-  "type": "sauna",
-  "name": "한화리조트 산정호수안시 온천사우나",
-  "region": "경기",
-  "city": "포천시",
-  "address": "경기 포천시 영북면 산정호수로 402 지하1층 (영북면 산정리)",
-  "lat": 38.065386,
-  "lng": 127.314271,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
-  "id": "n163",
-  "type": "sauna",
-  "name": "신북리조트 웰빙찜질방",
-  "region": "경기",
-  "city": "포천시",
-  "address": "경기 포천시 신북면 청신로 571 (신북면 덕둔리)",
-  "lat": 37.951017,
-  "lng": 127.171291,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
   "id": "n164",
   "type": "sauna",
   "name": "파주가야랜드",
@@ -26784,24 +26370,6 @@ const places = [
   "address": "충북 진천군 진천읍 포석길 17 (진천읍 벽암리)",
   "lat": 36.857318,
   "lng": 127.437595,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
-  "id": "n170",
-  "type": "sauna",
-  "name": "스파랜드 센텀",
-  "region": "부산",
-  "city": "해운대구",
-  "address": "부산 해운대구 센텀남대로 35 1-2층 (우동)",
-  "lat": 35.168761,
-  "lng": 129.129643,
   "approx": true,
   "tags": [
    "고독한사우너 지도"
@@ -26938,24 +26506,6 @@ const places = [
   "source": ""
  },
  {
-  "id": "n178",
-  "type": "sauna",
-  "name": "탑스텐호텔",
-  "region": "강원",
-  "city": "강릉시",
-  "address": "강원 강릉시 옥계면 헌화로 455-34 (옥계면 금진리)",
-  "lat": 37.623693,
-  "lng": 129.035238,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
   "id": "n179",
   "type": "sauna",
   "name": "워터캐슬 하남미사점",
@@ -26964,24 +26514,6 @@ const places = [
   "address": "경기 하남시 미사대로 410 오벨리스크 지하1층 (망월동)",
   "lat": 37.578201,
   "lng": 127.176591,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
-  "id": "n180",
-  "type": "sauna",
-  "name": "청도군불로",
-  "region": "경북",
-  "city": "청도군",
-  "address": "경북 청도군 각북면 낙산1길 51 (각북면 남산리)",
-  "lat": 35.69357,
-  "lng": 128.59016,
   "approx": true,
   "tags": [
    "고독한사우너 지도"
@@ -27083,24 +26615,6 @@ const places = [
   "source": ""
  },
  {
-  "id": "n186",
-  "type": "sauna",
-  "name": "삼호궁전보석사우나",
-  "region": "서울",
-  "city": "서초구",
-  "address": "서울 서초구 논현로 87 삼호물산빌딩 B동 지하1-지하2층 (양재동)",
-  "lat": 37.477556,
-  "lng": 127.044242,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
   "id": "n187",
   "type": "sauna",
   "name": "주신사우나",
@@ -27145,24 +26659,6 @@ const places = [
   "address": "경기 화성시 향남읍 향남로 430-16 (향남읍 행정리)",
   "lat": 37.120141,
   "lng": 126.918565,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
-  "id": "n190",
-  "type": "sauna",
-  "name": "아일랜드캐슬 호텔",
-  "region": "경기",
-  "city": "의정부시",
-  "address": "경기 의정부시 장곡로 22 A동 223호 (장암동)",
-  "lat": 37.751483,
-  "lng": 127.074007,
   "approx": true,
   "tags": [
    "고독한사우너 지도"
@@ -27317,24 +26813,6 @@ const places = [
   "source": ""
  },
  {
-  "id": "n199",
-  "type": "sauna",
-  "name": "효소명가",
-  "region": "경기",
-  "city": "부천시",
-  "address": "경기 부천시 원미구 상동로 90 메가플러스빌딩 A동 4층 404호 (상동)",
-  "lat": 37.511514,
-  "lng": 126.754318,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
   "id": "n200",
   "type": "sauna",
   "name": "백운사우나",
@@ -27415,24 +26893,6 @@ const places = [
   "address": "서울 송파구 양재대로 1164 홍익빌딩 지하1층 (오금동)",
   "lat": 37.511049,
   "lng": 127.128258,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
-  "id": "n205",
-  "type": "sauna",
-  "name": "도두해수사우나",
-  "region": "제주",
-  "city": "제주시",
-  "address": "제주특별자치도 제주시 서해안로 236 (도두일동)",
-  "lat": 33.508458,
-  "lng": 126.471312,
   "approx": true,
   "tags": [
    "고독한사우너 지도"
@@ -27623,24 +27083,6 @@ const places = [
   "source": ""
  },
  {
-  "id": "n216",
-  "type": "sauna",
-  "name": "클럽케이서울 찜질방사우나",
-  "region": "서울",
-  "city": "강남구",
-  "address": "서울 강남구 선릉로 524 선릉대림아크로텔 지하1층 (삼성동)",
-  "lat": 37.506658,
-  "lng": 127.048178,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
   "id": "n217",
   "type": "sauna",
   "name": "신항물조은온천",
@@ -27649,24 +27091,6 @@ const places = [
   "address": "경남 창원시 진해구 신항동로 121 4층 (용원동)",
   "lat": 35.088903,
   "lng": 128.802893,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
-  "id": "n218",
-  "type": "sauna",
-  "name": "할매탕",
-  "region": "부산",
-  "city": "해운대구",
-  "address": "부산 해운대구 중동2로10번길 7 3,4층 (중동)",
-  "lat": 35.163333,
-  "lng": 129.165674,
   "approx": true,
   "tags": [
    "고독한사우너 지도"
@@ -27821,24 +27245,6 @@ const places = [
   "source": ""
  },
  {
-  "id": "n227",
-  "type": "sauna",
-  "name": "힐링수사우나&찜질방",
-  "region": "경기",
-  "city": "성남시",
-  "address": "경기 성남시 분당구 내정로113번길 4 지하 1층 (정자동)",
-  "lat": 37.370654,
-  "lng": 127.114806,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
   "id": "n228",
   "type": "sauna",
   "name": "다산킹찜질방",
@@ -27901,42 +27307,6 @@ const places = [
   "address": "서울 강남구 선릉로130길 20 삼성래미안 상가 지하1층 (삼성동)",
   "lat": 37.516105,
   "lng": 127.043461,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
-  "id": "n232",
-  "type": "sauna",
-  "name": "스파렉스 동묘점",
-  "region": "서울",
-  "city": "종로구",
-  "address": "서울 종로구 지봉로 19 12-13층 (창신동)",
-  "lat": 37.575705,
-  "lng": 127.015624,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
-  "id": "n233",
-  "type": "sauna",
-  "name": "초곡광천수목욕탕",
-  "region": "경북",
-  "city": "포항시",
-  "address": "경북 포항시 북구 흥해읍 초곡지구로71번길 14-5 (흥해읍 초곡리)",
-  "lat": 36.095183,
-  "lng": 129.341312,
   "approx": true,
   "tags": [
    "고독한사우너 지도"
@@ -28010,60 +27380,6 @@ const places = [
   "address": "서울 노원구 노원로 247 지하3층 (하계동)",
   "lat": 37.639475,
   "lng": 127.073489,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
-  "id": "n238",
-  "type": "sauna",
-  "name": "능암온천",
-  "region": "충북",
-  "city": "충주시",
-  "address": "충북 충주시 앙성면 새바지길 37 (앙성면 능암리)",
-  "lat": 37.12518,
-  "lng": 127.758266,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
-  "id": "n239",
-  "type": "sauna",
-  "name": "목동파라곤스파",
-  "region": "서울",
-  "city": "양천구",
-  "address": "서울 양천구 목동서로 155 105동 지하6층 (목동)",
-  "lat": 37.529435,
-  "lng": 126.875235,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
-  "id": "n240",
-  "type": "sauna",
-  "name": "부스트이뮤니티",
-  "region": "경기",
-  "city": "가평군",
-  "address": "경기 가평군 청평면 신청평로 102 (청평면 대성리)",
-  "lat": 37.722233,
-  "lng": 127.404087,
   "approx": true,
   "tags": [
    "고독한사우너 지도"
@@ -28190,42 +27506,6 @@ const places = [
   "address": "서울 서초구 청계산로9길 1-7 지하1층 (신원동)",
   "lat": 37.451356,
   "lng": 127.058199,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
-  "id": "n248",
-  "type": "sauna",
-  "name": "호텔앤드",
-  "region": "경기",
-  "city": "수원시",
-  "address": "경기 수원시 권선구 구운로85번길 38-1 (구운동)",
-  "lat": 37.280981,
-  "lng": 126.97108,
-  "approx": true,
-  "tags": [
-   "고독한사우너 지도"
-  ],
-  "desc": "",
-  "price": "",
-  "hours": "",
-  "source": ""
- },
- {
-  "id": "n249",
-  "type": "sauna",
-  "name": "송해온",
-  "region": "인천",
-  "city": "연수구",
-  "address": "인천 연수구 인천타워대로197번길 16 리치센트럴 지하1층 B102호 (송도동)",
-  "lat": 37.38515,
-  "lng": 126.645743,
   "approx": true,
   "tags": [
    "고독한사우너 지도"
