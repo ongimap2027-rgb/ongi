@@ -569,3 +569,9 @@ figcaption a,.photo-sources summary{text-decoration:underline;text-underline-off
 .winter-note{margin:0 0 18px;color:var(--walnut);border-left:3px solid var(--copper);padding:9px 12px;background:#f9f1e4;line-height:1.65;font-size:.9rem}
 .trip-options{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
 .trip-options button{font-size:.9rem;min-height:38px}
+.guide-button,.guide-bar{display:inline-flex;align-items:center;color:var(--clay);font-weight:640;text-decoration:none}
+.guide-button{min-height:36px;font-size:.86rem;white-space:nowrap;margin-right:4px}
+.guide-bar{display:flex;gap:7px;min-height:40px;margin:0 0 14px;font-size:.93rem;border-bottom:1px solid var(--line)}
+.guide-bar .ico-right{margin-left:auto}
+.guide-bar:hover,.guide-button:hover{text-decoration:underline}
+@media(max-width:360px){.detail-bar .back{font-size:.85rem;max-width:115px}.guide-button{margin:0;font-size:.8rem}}

@@ -171,6 +171,7 @@ function pairedPlace(origin,pair,showCamp){
 }
 function collectionBar(data){
  if(state.theme===chabakTheme)return carCollectionBar();
+ if(state.theme==='무료 캠핑')return '<p class="winter-note">'+freeCampNotice+'</p>';
  if(bathList(state.theme))return bathListBar(data);
  if(state.theme===saunaReviews)return `<div class="collection-bar"><span>${icon('sauna',18)}${state.area} · 후기와 이용 팁</span><button data-action="all-saunas">전체 사우나 ${icon('right',14)}</button></div>`;
  if(state.category==='sauna'&&!state.q&&state.theme==='모든 테마'&&state.area==='전국'&&state.view!=='new')return `<button class="collection-bar enter" data-action="spa200"><span>${icon('sauna',18)} ${saunaReviews}</span>살펴보기 ${icon('right',14)}</button>`;

@@ -4,5 +4,20 @@
   "assets": {
     "directory": "."
   },
-  "previews": {}
+  "previews": {},
+  "build": {
+    "command": "node scripts/build.cjs",
+    "watch_dir": [
+      "scripts",
+      "data.js",
+      "index.html",
+      "courses.js",
+      "photos.js",
+      "themes.js",
+      "free-camping.js",
+      "icons.js",
+      "naver-links.js",
+      "map.js"
+    ]
+  }
 }

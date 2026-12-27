@@ -1,8 +1,8 @@
 'use strict';
-// Only the map page owns this slot. Changing courses never requests another ad.
+// One top banner per document. Changing courses on the map never requests another ad.
 (()=>{
  const template=document.getElementById('header-banner');
- if(!template||location.protocol!=='https:'||window.innerWidth<320)return;
+ if(!template||window.top!==window.self||location.hostname.endsWith(".workers.dev")||location.protocol!=='https:'||window.innerWidth<320)return;
  const banner=template.content.firstElementChild;
  const ad=banner.querySelector('ins.adsbygoogle');
  const {adClient,adSlot}=ad.dataset;

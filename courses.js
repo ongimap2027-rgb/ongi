@@ -80,21 +80,21 @@ for(let i=0;i<Math.max(newTrips.length,classicTrips.length);i++){
 // 코스에서만 사용하는 첫날 지점. 일반 캠핑장 수와 차박 허용 장소 수에는 더하지 않는다.
 const courseStops = [
  {
-  id:'stop-ungcheon',name:'웅천친수공원 야영장',region:'전남',city:'여수시',address:'전남 여수시 예울마루로 37-26',
+  id:'stop-ungcheon',reviews:[{label:'방문 기록',href:'https://m.blog.naver.com/seastar1215/224260675517'}],name:'웅천친수공원 야영장',region:'전남',city:'여수시',address:'전남 여수시 예울마루로 37-26',
   lat:34.74200,lng:127.67640,tags:['해변 산책','일반 야영장'],
   desc:'웅천해변과 송림 사이에 데크와 일반 야영 구역이 있어요. 여수시와 고캠핑의 운영 계절 안내가 달라요. 겨울에는 관리소에 개장 여부를 확인하고, 주차장과 야영 구역을 구분해 주세요.',
   source:'https://yeosu.go.kr/tour/leisure/experience/camping?idx=875&mode=view',
   coordSource:'https://campgogo.kr/캠핑장/전라남/여수시/gc-2459'
  },
  {
-  id:'stop-waon',name:'와온해변·와온항',region:'전남',city:'순천시',address:'전남 순천시 해룡면 상내리 와온해변 일대',
+  id:'stop-waon',reviews:[{label:'방문 기록',href:'https://j-windy.tistory.com/1162'}],name:'와온해변·와온항',region:'전남',city:'순천시',address:'전남 순천시 해룡면 상내리 와온해변 일대',
   lat:34.8464,lng:127.52538,tags:['갯벌','일몰','해변 산책'],
   desc:'와온마을 앞 갯벌 너머로 솔섬이 보이는 일몰 산책 지점이에요. 해변과 항구는 관람 동선에만 넣었어요. 숙박할 곳은 따로 정해 주세요.',
   source:'https://www.badaon.or.kr/seantour_map/travel/destination/detail.do?destId=FCID112246&lang=ko',
   coordSource:'https://commons.wikimedia.org/wiki/Category:Waon_Beach'
  },
  {
-  id:'stop-giseong',name:'기성망양해수욕장 야영장',region:'경북',city:'울진군',address:'경북 울진군 기성면 망양1길 7 일대',
+  id:'stop-giseong',reviews:[{label:'방문 기록',href:'https://m.blog.naver.com/4bubuss/222688304393'}],name:'기성망양해수욕장 야영장',region:'경북',city:'울진군',address:'경북 울진군 기성면 망양1길 7 일대',
   lat:36.8428545,lng:129.4337538,tags:['동해','해변 산책','계절 운영'],
   desc:'기성면 망양리의 해변이에요. 근남면 망양정해수욕장과 구분하세요. 야영장 운영 계절은 여름으로 안내돼 겨울 일정은 해변 산책으로 잡았어요.',
   source:'https://www.campingdatainfo.com/camp_main/camp_view?cId=7711',
