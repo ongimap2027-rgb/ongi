@@ -312,4 +312,3 @@ if(preview) write('layout-check.html',`<!doctype html><html lang="ko"><meta char
 ${['/course/rspa047-car032/','/camping/theme/free/','/sauna/spa047/'].map((url,i)=>'<iframe width="'+[360,320,390][i]+'" src="'+url+'" title="화면 '+(i+1)+'"></iframe>').join('')}</html>`);
 console.log({places:places.length, courses:routes.length, winter:routes.filter(r=>r.winter).length,
   themes:published.length, generated:pages.size, excluded:places.filter(p=>!inSearch(p)).length, sitemap:listed.size, feed:feed.length});
-
