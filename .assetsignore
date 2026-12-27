@@ -1,3 +1,6 @@
 .git
 wrangler.jsonc
 .assetsignore
+scripts
+.gitignore
+.wrangler

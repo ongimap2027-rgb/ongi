@@ -171,6 +171,7 @@ function pairedPlace(origin,pair,showCamp){
 }
 function collectionBar(data){
  if(state.theme===chabakTheme)return carCollectionBar();
+ if(state.theme==='무료 캠핑')return '<p class="winter-note">'+freeCampNotice+'</p>';
  if(bathList(state.theme))return bathListBar(data);
  if(state.theme===saunaReviews)return `<div class="collection-bar"><span>${icon('sauna',18)}${state.area} · 후기와 이용 팁</span><button data-action="all-saunas">전체 사우나 ${icon('right',14)}</button></div>`;
  if(state.category==='sauna'&&!state.q&&state.theme==='모든 테마'&&state.area==='전국'&&state.view!=='new')return `<button class="collection-bar enter" data-action="spa200"><span>${icon('sauna',18)} ${saunaReviews}</span>살펴보기 ${icon('right',14)}</button>`;
@@ -179,6 +180,7 @@ function collectionBar(data){
  if(state.theme===campReviews)return `<div class="collection-bar"><span>${icon('camp',18)}${state.area} · 후기와 이용 팁</span><button data-action="all-camps">전체 캠핑장 ${icon('right',14)}</button>${note}</div>`;
  if(state.category==='camp'&&!state.q&&state.theme==='모든 테마'&&state.area==='전국')return `<div class="camp-collections">
    <button class="collection-bar enter" data-action="chabak"><span>${icon('car',19)} ${chabakTheme} ${chabakPlaces.length}곳</span>살펴보기 ${icon('right',14)}</button>
+   <button class="collection-bar enter" data-action="free-camping"><span>${icon('camp',18)} 무료 캠핑 ${places.filter(p=>p.freeCamp).length}곳</span>살펴보기 ${icon('right',14)}</button>
    <button class="collection-bar enter" data-action="auto200"><span>${icon('camp',18)} ${campReviews}</span>살펴보기 ${icon('right',14)}</button>
   </div>`;
  return '';
