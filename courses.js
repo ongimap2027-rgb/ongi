@@ -76,3 +76,105 @@ for(let i=0;i<Math.max(newTrips.length,classicTrips.length);i++){
  if(newTrips[i])routes.push(trip(newTrips[i],true));
  if(classicTrips[i])routes.push(trip(classicTrips[i],false));
 }
+
+// 코스에서만 사용하는 첫날 지점. 일반 캠핑장 수와 차박 허용 장소 수에는 더하지 않는다.
+const courseStops = [
+ {
+  id:'stop-ungcheon',name:'웅천친수공원 야영장',region:'전남',city:'여수시',address:'전남 여수시 예울마루로 37-26',
+  lat:34.74200,lng:127.67640,tags:['해변 산책','일반 야영장'],
+  desc:'웅천해변과 송림 사이에 데크와 일반 야영 구역이 있어요. 여수시와 고캠핑의 운영 계절 안내가 달라요. 겨울에는 관리소에 개장 여부를 확인하고, 주차장과 야영 구역을 구분해 주세요.',
+  source:'https://yeosu.go.kr/tour/leisure/experience/camping?idx=875&mode=view',
+  coordSource:'https://campgogo.kr/캠핑장/전라남/여수시/gc-2459'
+ },
+ {
+  id:'stop-waon',name:'와온해변·와온항',region:'전남',city:'순천시',address:'전남 순천시 해룡면 상내리 와온해변 일대',
+  lat:34.8464,lng:127.52538,tags:['갯벌','일몰','해변 산책'],
+  desc:'와온마을 앞 갯벌 너머로 솔섬이 보이는 일몰 산책 지점이에요. 해변과 항구는 관람 동선에만 넣었어요. 숙박할 곳은 따로 정해 주세요.',
+  source:'https://www.badaon.or.kr/seantour_map/travel/destination/detail.do?destId=FCID112246&lang=ko',
+  coordSource:'https://commons.wikimedia.org/wiki/Category:Waon_Beach'
+ },
+ {
+  id:'stop-giseong',name:'기성망양해수욕장 야영장',region:'경북',city:'울진군',address:'경북 울진군 기성면 망양1길 7 일대',
+  lat:36.8428545,lng:129.4337538,tags:['동해','해변 산책','계절 운영'],
+  desc:'기성면 망양리의 해변이에요. 근남면 망양정해수욕장과 구분하세요. 야영장 운영 계절은 여름으로 안내돼 겨울 일정은 해변 산책으로 잡았어요.',
+  source:'https://www.campingdatainfo.com/camp_main/camp_view?cId=7711',
+  coordSource:'https://kor.clubrichtour.co.kr/bbs/board.php?bo_table=datagokr_GC&wr_id=2293'
+ }
+].map(p=>({...p,type:'camp',approx:true,courseOnly:true,price:'',hours:''}));
+
+// 둘째 날 시설 ID를 먼저 두는 기존 저장 키를 유지한다. 산책 지점은 숙박 장소와 구분한다.
+const winterTrips = [
+ {
+  a:'car032',b:'spa047',area:'경기 여주',title:'이포보 강변에서 가남 온천까지',
+  first:'이포보의 차량 진입이 가능한 오토 구역을 예약하세요. 오후에는 남한강 물길을 따라 당남리섬 쪽으로 걸어 보세요.',
+  second:'짐을 싣고 가남읍으로 내려가 여주신해온천사우나에 들러요. 노천탕 운영 여부는 출발 전에 확인하세요.',
+  guide:['https://yeojuuc.or.kr/sub1/camp/ipobo.do','이포보 캠핑장 이용 안내']
+ },
+ {
+  a:'ac7254',b:'spa031',area:'경기 파주',title:'임진각의 겨울 들판과 탄현 참숯가마',
+  first:'임진각 평화누리의 넓은 잔디밭을 걸은 뒤 오토캠핑존에서 묵어요. 평화주차장과 캠핑장 입구가 달라요.',
+  second:'철수 후 탄현면 홍삼스파로 향하세요. 참숯가마를 이용할 계획이면 불을 때는 시간과 찜질복 대여를 확인해 두세요.'
+ },
+ {
+  a:'ac8020',b:'spa100',area:'충북 제천',title:'청풍호 물빛을 보고 제천 시내에서 찜질',
+  first:'청풍호반오토캠핑장에 해 지기 전에 도착해 호숫가 풍경을 감상하세요. 차종에 맞는 자리와 동절기 급수 여부를 확인해 두세요.',
+  second:'호수에서 제천 시내로 올라와 킹스파찜질방에서 쉬어요. 아이와 함께라면 놀이 시설 이용 시간을 따로 확인하세요.'
+ },
+ {
+  a:'car012',b:'spa075',area:'강원 영월',title:'동강대교 아래 산책과 영월읍 아침 목욕',visit:true,
+  first:'동강둔치공원에서 강을 따라 걸어요. 수위와 행사에 따라 출입이 달라지므로 현장 안내를 따르고 숙박은 별도로 준비하세요.',
+  second:'다음 날엔 같은 영월읍의 레스트스파에 들러 보세요. 강변에서 가까워 보여도 차량 출입구와 실제 이동 경로를 먼저 살펴보세요.'
+ },
+ {
+  a:'acx44',b:'spa073',area:'강원 양양',title:'죽도해변 파도와 현남면의 장작 한증막',
+  first:'죽도해변을 걷고 죽도야영장에서 파도 소리를 들으며 하루를 마쳐요. 차박할 때는 예약 화면에서 차박 가능 표시가 있는 자리를 고르세요.',
+  second:'이튿날 원시불한증막으로 이동해요. 고온과 저온 한증막 중 원하는 방의 운영 시간을 확인하고 일정을 잡으세요.',
+  guide:['https://www.jukdo.or.kr/','죽도야영장 구역별 예약 안내']
+ },
+ {
+  a:'car010',b:'spa062',area:'강원 강릉',title:'사천진 바위 해변과 강릉의 두 가지 찜질',visit:true,
+  first:'사천진해변에서 바위와 항구를 둘러봐요. 남쪽으로 내려가면 사근진해변과 안목해변도 들를 수 있어요. 잠자리는 허가된 야영장이나 숙소로 따로 잡으세요.',
+  second:'강릉역 쪽이라면 궁전보석사우나, 성산면 방향으로 돌아간다면 대관령 24시 솔가마를 골라 보세요.',
+  alternatives:['spa063'],coast:['사근진해변','안목해변']
+ },
+ {
+  a:'stop-ungcheon',b:'jw07',area:'전남 여수',title:'웅천 해변 산책과 국동항 해수 사우나',visit:true,
+  first:'웅천친수공원의 송림을 지나 모래사장을 걸어요. 겨울 야영은 관리소에 확인하고, 휴장일에는 인근 숙소를 이용하세요. 이곳은 일반 야영장이에요.',
+  second:'국동항 쪽으로 이동해 엑스포해수피아에서 몸을 녹이세요. 아침 식사도 계획했다면 구내식당 이용 시간을 확인하세요.',
+  guide:['https://gocamping.or.kr/bsite/camp/info/read.do?c_no=2459','고캠핑 시설·운영 계절 안내']
+ },
+ {
+  a:'stop-waon',b:'spa113',area:'전남 순천',title:'와온의 갯벌 노을과 해룡면 참숯굴',visit:true,
+  first:'해가 지기 전에 와온해변에 도착해 와온항 쪽으로 걸어 보세요. 물때에 따라 달라지는 갯벌을 감상하고 예약해 둔 숙소로 이동해요.',
+  second:'해룡면 장수촌참숯굴에서 온도가 다른 숯가마를 살펴보세요. 식사까지 하려면 식당 영업시간도 함께 확인해 두세요.'
+ },
+ {
+  a:'car024',b:'spa177',area:'경북 포항',title:'호미곶 해맞이와 바다가 보이는 황토불가마',visit:true,
+  first:'호미곶해맞이광장에 가기 전 인근 숙소와 해맞이 교통 통제를 확인하세요. 광장 주차장은 주차만 하고 차박·텐트 설치·취사는 하지 마세요.',
+  second:'아침에는 상생의 손 너머로 해가 떠오르는 모습을 지켜보세요. 이후 호미로를 따라 동해면 용광로황토불가마로 이동해요.'
+ },
+ {
+  a:'car022',b:'spa174',area:'경북 경주',title:'감포 앞바다에서 양남 해수온천까지',visit:true,
+  first:'감포항 방파제 일대와 오류고아라해변을 둘러봐요. 해변과 오류캠핑장은 별도 지점이에요. 숙박은 미리 예약한 곳을 이용하세요.',
+  second:'감포에서 해안을 따라 양남면으로 내려가 양남해수온천랜드24에서 바다를 보며 쉬어 가세요.',
+  coast:['감포항 방파제'],overnight:'s34'
+ },
+ {
+  a:'s29',b:'spa170',area:'경남 거제',title:'학동 몽돌 소리를 듣고 옥포에서 쉬는 아침',
+  first:'학동자동차야영장 구역을 예약하고 몽돌해변까지 걸어요. 차에서 잘 계획이라면 국립공원 예약 안내에서 차종과 허용 구역을 대조해 주세요.',
+  second:'옥포로 향하면 옥포24시사우나에, 거제대교 방향으로 돌아간다면 오량황토찜질방에 들러 보세요.',
+  guide:['https://res.knps.or.kr/contents/usagePolicy.do','국립공원 야영장 이용 안내'],alternatives:['spa169']
+ },
+ {
+  a:'stop-giseong',b:'s17',area:'경북 울진',title:'기성망양 겨울 바다와 덕구온천 스파월드',visit:true,
+  first:'기성망양해수욕장 오토캠핑장 일대에서 겨울 바다를 만나요. 야영장은 여름 운영 안내가 있어 겨울에는 다른 숙소를 예약하세요.',
+  second:'다음 날 북면 덕구온천 스파월드로 올라가요. 대온천장과 이용권 및 입장 시간이 달라요. 스파월드는 당일 이용 일정으로 잡으세요.',
+  secondName:'덕구온천 스파월드',guide:['https://www.dukgu.com/spa/','덕구온천 스파월드 운영 안내']
+ }
+];
+for(const w of winterTrips){
+ const r=trip([w.a,w.b,w.area,w.title,w.first+' '+w.second,w.guide],true);
+ routes.push({...r,...w,winter:true});
+}
+const tripStops=r=>[r.a,r.b,...(r.alternatives||[]),...(r.overnight?[r.overnight]:[])];
+const winterNote='해변·둔치·주차장은 산책 지점이에요. 숙박은 예약한 숙소나 야영장에서 하고, 차박은 허용된 구역을 확인해 주세요.';

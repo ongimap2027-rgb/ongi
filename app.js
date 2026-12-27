@@ -14,7 +14,7 @@ const chabakGroups=[
  {key:'extra',label:'별도 지점',link:'chabak-extra',accept:p=>chabakExtras.includes(p)}
 ];
 const selectedCarGroup=()=>chabakGroups.find(g=>g.key===state.carGroup)||chabakGroups[0];
-const rows=new Map([...catalog,...routes].map(p=>[p.id,p]));
+const rows=new Map([...catalog,...courseStops,...routes].map(p=>[p.id,p]));
 const get=id=>rows.get(id);
 const typeWord={sauna:'사우나',camp:'캠핑장',all:'전체'};
 const regions=['전국','서울','경기','인천','강원','충북','충남','대전','세종','전북','전남','광주','경북','경남','대구','울산','부산','제주'];
@@ -49,10 +49,11 @@ const dist=(a,b)=>km(a,b)<.05?'같은 단지':'직선 '+kmText(km(a,b));
 const tripLength=r=>km(get(r.a),get(r.b));
 const courseGroups=[
  {key:'all',label:'전체',list:routes},
+ {key:'winter',label:'겨울 차박',list:routes.filter(r=>r.winter)},
  {key:'newcourses',label:'새 코스',list:routes.filter(r=>r.recent)},
  {key:'shortcourses',label:'직선 5km 이내',list:routes.filter(r=>tripLength(r)<=5).sort((p,q)=>tripLength(p)-tripLength(q))}
 ];
-for(const g of courseGroups)g.stops=new Set(g.list.flatMap(r=>[r.a,r.b]));
+for(const g of courseGroups)g.stops=new Set(g.list.flatMap(tripStops));
 const currentGroup=()=>courseGroups.find(g=>g.key===state.courseView);
 let saved=new Set(),stored=true;
 try{saved=new Set(JSON.parse(localStorage.getItem('ongi-favorites-v1')||'[]').filter(id=>get(id)))}catch{stored=false}
@@ -120,8 +121,9 @@ function currentRows(){
 function matchingPlaces(){
  const section=bathList(state.theme);
  const includeExtra=state.view==='saved'||(state.q&&!['캠핑','캠핑장','야영장'].includes(state.q.trim()));
- const entries=state.theme===chabakTheme?chabakPlaces:includeExtra?catalog:places;
- return entries.filter(p=>(state.category==='all'||p.type===state.category)&&(state.area==='전국'||p.region===state.area)&&(section?p.bathLists?.includes(section.key):state.theme===saunaReviews?!!p.spa:state.theme===campReviews?!!p.auto:state.theme==='찜질방 50선'?p.collection==='jjim50':!themes[state.theme]||themes[state.theme].test(topic(p)))&&(!state.q||matches(p,state.q))&&(state.view!=='new'||newSpot(p))&&(state.view!=='saved'||saved.has(p.id)||routes.some(r=>saved.has(r.id)&&(r.a===p.id||r.b===p.id))));
+ const viewingTrips=state.courseView!=='all';
+ const entries=state.theme===chabakTheme?chabakPlaces:includeExtra||viewingTrips?[...catalog,...courseStops]:places;
+ return entries.filter(p=>(state.category==='all'||p.type===state.category)&&(state.area==='전국'||p.region===state.area)&&(section?p.bathLists?.includes(section.key):state.theme===saunaReviews?!!p.spa:state.theme===campReviews?!!p.auto:state.theme==='찜질방 50선'?p.collection==='jjim50':!themes[state.theme]||themes[state.theme].test(topic(p)))&&(!state.q||matches(p,state.q))&&(state.view!=='new'||newSpot(p))&&(state.view!=='saved'||saved.has(p.id)||routes.some(r=>saved.has(r.id)&&tripStops(r).includes(p.id))));
 }
 function saveButton(id,style=''){
  let mark=saved.has(id);return `<button class="save ${style}${mark?' marked':''}" aria-label="${esc(get(id).title||get(id).name)} ${mark?'저장 취소':'저장'}" aria-pressed="${mark}" data-save="${id}">${icon('bookmark',20)}</button>`;
@@ -151,7 +153,7 @@ function routeCard(r){
     <button class="course-hit" data-open="${r.id}">
       ${photo(r)}
       <span class="course-title">${esc(r.title)}</span>
-      <span class="stops">${icon(a.type,18)}<span>${esc(shortNames[a.id]||a.name)}</span><span class="toward">${icon('right',13)}</span>${icon(b.type,18)}<span>${esc(shortNames[b.id]||b.name)}</span></span>
+      <span class="stops">${icon(a.type,18)}<span>${esc(shortNames[a.id]||a.name)}</span><span class="toward">${icon('right',13)}</span>${icon(b.type,18)}<span>${esc(r.secondName||shortNames[b.id]||b.name)}</span></span>
     </button>${saveButton(r.id,'float')}
   </article>`
 }
@@ -185,7 +187,8 @@ function displayCourses(data){
  const tabs=`<div class="course-tabs" role="group" aria-label="추천 코스 모아보기">${groups.map(g=>
    `<button data-courses="${g.key}" aria-pressed="${g.key===state.courseView}" ${g.list.length?'':'disabled'}>${g.label} <b>${g.list.length}</b></button>`
  ).join('')}</div>`;
- return head+scrollBody(tabs+collectionBar(data)+list.map(r=>routeCard(r)).join('')+`<p class="end-note">사진을 누르면 코스와 사진 출처를 볼 수 있어요.</p>`);
+ const note=state.courseView==='winter'?'<p class="winter-note">'+winterNote+'</p>':'';
+ return head+scrollBody(tabs+note+collectionBar(data)+list.map(r=>routeCard(r)).join('')+`<p class="end-note">사진을 누르면 코스와 사진 출처를 볼 수 있어요.</p>`);
 }
 function showCourses(key){
  if(!courseGroups.some(g=>g.key===key))return;
@@ -217,20 +220,28 @@ function displayList(data){
 function bar(label,id){
  return `<div class="detail-bar"><button data-action="back" class="back">${icon('left',18)}${label}</button><div>${saveButton(id)}<button class="close" aria-label="상세 닫기" data-action="dismiss">${icon('x',20)}</button></div></div>`
 }
+function tripOptions(r){
+ const other=(r.alternatives||[]).map(id=>`<button class="secondary" data-open="${id}">다른 사우나 · ${esc(get(id).name)} ${icon('right',14)}</button>`);
+ if(r.overnight)other.push(`<button class="secondary" data-open="${r.overnight}">숙박 시설 · ${esc(get(r.overnight).name)} ${icon('right',14)}</button>`);
+ for(const name of r.coast||[])other.push(sourceLink(naverPlaceLink({region:r.area,name}),name+' 위치'));
+ return other.length?`<div class="trip-options">${other.join('')}</div>`:'';
+}
 function courseDetail(r,prev){
  const a=get(r.a),b=get(r.b);
  const samePin=eq(a,b);
  return bar(prev,r.id)+scrollBody(`<div class="detail route-detail">${photo(r,true)}
     <h2>${esc(r.title)}</h2>
-    <div class="distance">${icon('route',17)}${dist(a,b)} <span>·</span> 캠핑 후 사우나 · 1박 2일</div>
+    <div class="distance">${icon('route',17)}${dist(a,b)} <span>·</span> ${r.visit?'산책 후 사우나':r.winter?'겨울 캠핑 후 사우나':'캠핑 후 사우나'} · 1박 2일</div>
     <p class="description">${esc(r.desc)}</p>
+    ${r.visit?'<p class="winter-note">첫날은 방문 지점이에요. 숙박 장소는 따로 정해 주세요.</p>':''}
     <section class="itinerary" aria-label="방문 순서">
     ${[a,b].map((p,i)=>`<button class="step" data-open="${p.id}">
       <span class="kind ${p.type}">${icon(p.type,23)}</span>
-      <span><small>${i?'둘째 날 · 철수 후 사우나':'첫째 날 · 캠핑장 1박'}</small><strong>${esc(p.name)}</strong><span class="step-address">${esc(p.address)}</span></span>
+      <span><small>${i?'둘째 날 · 사우나':r.visit?'첫째 날 · 산책':'첫째 날 · 캠핑장 1박'}</small><strong>${esc(i&&r.secondName||p.name)}</strong><span class="step-address">${esc(p.address)}</span></span>
       ${icon('right',18)}
     </button>`).join('')}
     </section>
+    ${tripOptions(r)}
     ${r.guide?`<div class="trip-guide">${sourceLink(...r.guide)}</div>`:''}
     ${samePin?`<p class="on-site">두 곳이 같은 단지에 있어요. 네이버 길찾기는 첫날 도착할 캠핑장까지 안내해요.</p>`:''}
     ${samePin?naverActions(null,a):naverActions(a,b)}
@@ -243,10 +254,10 @@ function detailRow(ic,label,value,addon=''){
 }
 function placeDetail(p,prev){
  const near=p.inactive?[]:places.filter(o=>!o.inactive&&o.type!==p.type&&(!o.chabak||!['해변','주차장','강변'].includes(o.chabak.kind))&&!/투숙객 전용|회원만 이용|숙박 전용|운영이 중단/.test(topic(o))).map(o=>({p:o,d:km(p,o)})).sort((a,b)=>a.d-b.d).slice(0,3);
- const course=routes.find(r=>r.a===p.id||r.b===p.id);
+ const course=routes.find(r=>tripStops(r).includes(p.id));
  const otherStop=chabakExtras.find(x=>x.chabak.related===p.id);
  return bar(prev,p.id)+scrollBody(`<div class="detail place-detail">
-  <div class="where ${p.type}">${icon(p.chabak?'car':p.type,20)}${p.chabak?chabakTheme:typeWord[p.type]}<span>·</span>${esc(areaText(p))}</div>
+  <div class="where ${p.type}">${icon(p.chabak?'car':p.type,20)}${p.courseOnly?'코스 방문지':p.chabak?chabakTheme:typeWord[p.type]}<span>·</span>${esc(areaText(p))}</div>
   <h2>${esc(p.name)}</h2>
   ${p.inactive?`<section class="inactive-note"><strong>${esc(p.inactive.label)}</strong><p>${esc(p.inactive.note)}</p>${p.inactive.source?sourceLink(p.inactive.source,'운영 상태 확인'):''}</section>`:''}
   <div class="tags">${p.opened?`<em>${esc(p.opened)} ${p.renew||'개장'}</em>`:''}${p.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div>
@@ -255,11 +266,11 @@ function placeDetail(p,prev){
   ${otherStop?pairedPlace(p,otherStop,false):''}
   <section class="facts">
   ${detailRow('pin','주소',p.address,`<button class="copyaddr" aria-label="주소 복사" data-action="copy">${icon('copy',18)}</button>`)}
-  ${p.inactive||p.chabak&&!p.auto&&!p.price&&!p.hours?'':`${detailRow('price','참고 요금',p.price||'시설 안내에서 최신 요금을 확인해 주세요.')}
+  ${p.courseOnly||p.inactive||p.chabak&&!p.auto&&!p.price&&!p.hours?'':`${detailRow('price','참고 요금',p.price||'시설 안내에서 최신 요금을 확인해 주세요.')}
   ${detailRow('clock',p.type==='camp'?'입실·퇴실':'운영 시간',p.hours||'방문일의 이용 시간을 시설에 문의해 주세요.')}`}
   </section>
   <div class="links">
-  ${!p.inactive?sourceLink(p.source,p.chabak&&!p.auto?'장소 정보':'시설 정보 출처'):''}
+  ${!p.inactive&&p.source?sourceLink(p.source,p.chabak&&!p.auto?'장소 정보':'시설 정보 출처'):''}
   ${p.coordSource?sourceLink(p.coordSource,'위치 출처'):''}
   ${p.spa?.geoSource?sourceLink(p.spa.geoSource,'위치 출처'):''}
   ${p.auto?.reference&&p.auto.reference!==p.inactive?.source?sourceLink(p.auto.reference,'고캠핑 정보'):''}
@@ -304,7 +315,7 @@ const collectionTitles={
  'baths':'전국 사우나 모음','seoul-bundang':'서울·분당 사우나 모음',
  'spa200':saunaReviews,'auto200':campReviews,'jjim50':'찜질방 50선',
  'chabak':'차박 성지','chabak-main':'차박 성지 기본 목록','chabak-extra':'차박 성지 별도 지점',
- 'newcourses':'새 추천 코스','shortcourses':'직선 5km 이내 추천 코스'
+ 'winter':'겨울 차박과 사우나 코스','newcourses':'새 추천 코스','shortcourses':'직선 5km 이내 추천 코스'
 };
 const collectionDescriptions={
  'baths':'전국의 사우나와 목욕 시설을 지역별로 살펴보고 위치와 이용 정보를 확인하세요.',
@@ -312,9 +323,10 @@ const collectionDescriptions={
  'spa200':'전국 사우나 200곳의 방문 후기를 모았습니다. 목욕탕과 찜질방의 특징을 읽고 가고 싶은 곳을 지도에서 찾아보세요.',
  'auto200':'오토캠핑장 방문 후기를 읽고 사이트 종류와 편의시설을 비교해 보세요. 지역별 위치와 길찾기도 확인할 수 있습니다.',
  'jjim50':'전국 찜질방 50곳을 지도에서 살펴보고 이용 시간과 시설별 특징을 확인하세요.',
- 'chabak':'전국 차박 명소 35곳의 위치와 방문 후기를 모았습니다. 방문 전 현장의 차박 허용 여부를 확인하세요.',
+ 'chabak':'차박 성지 테마에서 전국의 캠핑장과 여행 지점을 살펴보세요. 방문 전 이용 조건을 확인하세요.',
  'chabak-main':'차박 성지 기본 목록에서 지역별 캠핑장과 명소의 위치, 방문 후기와 이용 팁을 살펴보세요.',
  'chabak-extra':'같은 관광지 안에서도 차박 위치가 다른 별도 지점을 지도에서 확인하고 방문 후기를 살펴보세요.',
+ 'winter':winterNote,
  'newcourses':'온기맵에 새로 추가된 1박 2일 여행 코스입니다. 캠핑장과 다음 날 들를 사우나를 함께 찾아보세요.',
  'shortcourses':'캠핑장과 사우나 사이의 직선거리가 5km 이내인 여행 코스를 모았습니다. 출발 전에 실제 이동 경로를 확인하세요.'
 };
@@ -461,7 +473,7 @@ function info(showMapStatus=false){
     </div>
     <p>장소가 모여 있으면 대표 핀만 보여요. 지도를 확대하거나 장소 목록에서 각 시설을 확인하세요.</p>
     <h3>장소와 코스 선정 기준</h3><p>2026년 12월 24일 기준으로 시설 홈페이지, 한국관광공사 고캠핑, 관광 정보와 언론 보도를 참고했어요. 신상 사우나는 2025~2026년 개장·재개장·리뉴얼 정보가 있는 곳이에요. </p>
-    <p>추천 코스 ${routes.length}개는 첫날 캠핑하고 다음 날 사우나에 들르는 1박 2일 일정이에요.</p>
+    <p>추천 코스 ${routes.length}개는 첫날 캠핑이나 산책을 즐기고 다음 날 사우나에 들르는 1박 2일 일정이에요. ${winterNote}</p>
     <h3>사우나 모음</h3><p>사우나와 목욕탕, 세신샵, 헤드스파를 지역별로 정리했어요. 두 목록에 같은 시설이 포함될 수 있어요.</p>
     <h3>${saunaReviews}</h3><p>전국 17개 시도 사우나와 찜질방의 시설 특징과 방문 후기를 모았어요.</p>
     <h3>${campReviews}</h3><p>전국 캠핑장 ${campReviewCount}곳의 후기와 시설 정보를 모았어요.</p>
@@ -612,7 +624,7 @@ function openSharedView(){
  if(list)return showBathList(list);
  const carGroup=chabakGroups.find(g=>g.link===target);
  if(carGroup)return showChabak(carGroup);
- if(target==='newcourses'||target==='shortcourses'){
+ if(courseGroups.some(g=>g.key===target&&g.key!=='all')){
    showCourses(target);
  }else if(target==='spa200'||target==='jjim200'||target==='sauna200'){
    state.view='list';state.theme=saunaReviews;state.category='sauna';render('home');expand(true);
