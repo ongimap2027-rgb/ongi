@@ -8,4 +8,4 @@ for (const file of ['data','free-camping','photos','courses','themes','map','nav
  const filename=path.join(root,file+'.js');
  vm.runInContext(fs.readFileSync(filename,'utf8'),context,{filename});
 }
-module.exports=vm.runInContext('({places,chabakExtras,photos,routes,courseStops,guideThemes,guideTags,themedPlaces,guideLink,guideGroup,tripUrl,mapLink,tripStops,km,kmText,naverDrive,naverPlaceLink,icon,areaOnly, nearbyCandidate, winterNote,freeCampNotice})',context);
+module.exports=vm.runInContext('({places,chabakExtras,photos,routes,courseStops,guideThemes,guideTags,themedPlaces,guideLink,guideGroup,tripUrl,mapLink,tripStops,eq,km,kmText,naverDrive,naverPlaceLink,icon,areaOnly, nearbyCandidate, winterNote,freeCampNotice})',context);

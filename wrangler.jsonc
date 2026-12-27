@@ -6,7 +6,7 @@
   },
   "previews": {},
   "build": {
-    "command": "node scripts/build.cjs",
+    "command": "node scripts/build.cjs && node scripts/check-pages.cjs",
     "watch_dir": [
       "scripts",
       "data.js",

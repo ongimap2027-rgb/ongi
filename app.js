@@ -42,9 +42,10 @@ function inTheme(p,label){
 const topic=p=>[p.name,...guideTags(p),p.desc].join(' ');
 const compact=q=>q.toLowerCase().replace(/[\s·&()\-]/g,'').replace(/찝질/g,'찜질');
 const fullRegion={충북:'충청북도',충남:'충청남도',전북:'전라북도 전북특별자치도',전남:'전라남도',경북:'경상북도',경남:'경상남도',강원:'강원도 강원특별자치도',경기:'경기도',제주:'제주도 제주특별자치도'};
-const reviewCategory=theme=>(bathList(theme)||theme===saunaReviews)?'sauna':[campReviews,chabakTheme].includes(theme)?'camp':null;
+const reviewCategory=theme=>theme==='무료 캠핑'?'camp':(bathList(theme)||theme===saunaReviews)?'sauna':[campReviews,chabakTheme].includes(theme)?'camp':null;
 function matches(p,q){
  const d=p.auto;
+ if(['무료캠핑','무료캠핑장','무료야영장'].includes(compact(q)))return !!p.freeCamp;
  if(['차박',compact(chabakTheme),compact(chabakTheme)+chabakPlaces.length+'곳'].includes(compact(q)))return !!p.chabak;
  const camping=d?[campReviews,'오토캠핑 '+campReviewCount,'오토캠핑 200',d.name,d.area,d.registryName,d.address,d.mapAddress,d.who,d.scene,d.facilities,d.summary].join(' '):'';
  const b=p.spa;
@@ -134,7 +135,6 @@ function currentRows(){
  return data.filter(p=>ids.has(p.id));
 }
 function matchingPlaces(){
-
  const includeExtra=state.view==='saved'||(state.q&&!['캠핑','캠핑장','야영장'].includes(state.q.trim()));
  const viewingTrips=state.courseView!=='all';
  const entries=state.theme===chabakTheme?chabakPlaces:includeExtra||viewingTrips?[...catalog,...courseStops]:places;
@@ -339,7 +339,7 @@ const collectionTitles={
  'baths':'전국 사우나 모음','seoul-bundang':'서울·분당 사우나 모음',
  'spa200':saunaReviews,'auto200':campReviews,'jjim50':'찜질방 50선',
  'chabak':'차박 성지','chabak-main':'차박 성지 기본 목록','chabak-extra':'차박 성지 별도 지점',
- 'winter':'겨울 차박과 사우나 코스','newcourses':'새 추천 코스','shortcourses':'직선 5km 이내 추천 코스'
+ 'winter':'겨울 차박과 사우나 코스','sauna':'전국 사우나','camping':'전국 캠핑장','newcourses':'새 추천 코스','shortcourses':'직선 5km 이내 추천 코스'
 };
 const collectionDescriptions={
  'baths':'전국의 사우나와 목욕 시설을 지역별로 살펴보고 위치와 이용 정보를 확인하세요.',
@@ -358,7 +358,7 @@ function syncTitle(key){
  const item=get(state.focus);
  const themed=guideThemes.find(t=>t.type+'-'+t.slug===key);
  const canonical=$('link[rel="canonical"]');
- if(canonical)canonical.href=new URL(item?tripUrl(item):themed?themed.url:key==='winter'?'/course/theme/winter/':key==='chabak'?'/camping/theme/car-camping/':'/','https://ongimap.com').href;
+ if(canonical)canonical.href=new URL(item?tripUrl(item):themed?themed.url:key==='winter'?'/course/theme/winter/':key==='chabak'?'/camping/theme/car-camping/':key==='sauna'||key==='camping'?'/'+key+'/':'/','https://ongimap.com').href;
  const label=item?.title?item.area+' · '+item.title:item?.name?item.name+' · '+item.region+' '+item.city:themed?.label||collectionTitles[key];
  document.title=label?label+' | 온기맵':pageTitle;
  const description=item?.desc||collectionDescriptions[key]||initialDescription;
@@ -383,7 +383,8 @@ const themeKey=label=>{
 };
 let lastDetail='';
 function syncDetailURL(){
- const next=detailKey(state.focus)||(state.courseView!=='all'?state.courseView:bathList(state.theme)?.link||(state.theme==='찜질방 50선'?'jjim50':state.theme===saunaReviews?'spa200':state.theme===chabakTheme?selectedCarGroup().link:state.theme===campReviews?'auto200':themeKey(state.theme)));
+ const categoryKey=state.view==='list'&&!state.q&&state.area==='전국'&&state.category!=='all'?(state.category==='camp'?'camping':'sauna'):'';
+ const next=detailKey(state.focus)||(state.courseView!=='all'?state.courseView:bathList(state.theme)?.link||(state.theme==='찜질방 50선'?'jjim50':state.theme===saunaReviews?'spa200':state.theme===chabakTheme?selectedCarGroup().link:state.theme===campReviews?'auto200':themeKey(state.theme)))||categoryKey;
  if(next===lastDetail)return;
  lastDetail=next;
  syncTitle(next);
@@ -445,7 +446,7 @@ function changeType(category){
  const keepNew=state.view==='new'&&!state.focus&&category==='sauna';
  if(category==='camp'&&state.theme===chabakTheme)state.theme='모든 테마';
  state.category=category; state.focus=null;state.offset=0;state.courseView='all';
- if(category==='all'&&reviewCategory(state.theme))state.theme='모든 테마';
+ if(category==='all'&&themeType(state.theme))state.theme='모든 테마';
  if(category!=='all'&&themeType(state.theme)&&themeType(state.theme)!==category)state.theme='모든 테마';
  const unfiltered=state.area==='전국'&&state.theme==='모든 테마'&&!state.q;
  state.view=category==='all'&&unfiltered?'home':'list';
@@ -582,9 +583,10 @@ document.addEventListener('click',e=>{
    if(d.action==='spa200')state.theme=saunaReviews;
    render('home');expand(true);break;
   case 'chabak':showChabak();break;
-  case 'auto200':case 'all-camps':
+  case 'auto200':case 'free-camping':case 'all-camps':
    clean();state.category='camp';state.view='list';
    if(d.action==='auto200')state.theme=campReviews;
+   if(d.action==='free-camping')state.theme='무료 캠핑';
    render('home');expand(true);break;
   case 'reset-filter':draft={area:'전국',theme:'모든 테마'};updateOptions();break;
   case 'apply':
@@ -620,7 +622,7 @@ elPane.addEventListener('toggle',e=>{
 let dragY=null,dragged=false;
 elPane.addEventListener('pointerdown',e=>{
  dragged=false;
- if(!mobile()||!e.target.closest('#grab,.panel-head,.detail-bar'))return;
+ if(!mobile()||e.target.closest('a')||!e.target.closest('#grab,.panel-head,.detail-bar'))return;
  dragY=e.clientY;
  // Capture the drag even if the pointer leaves the narrow handle.
  e.target.closest('button,.panel-head,.detail-bar')?.setPointerCapture?.(e.pointerId);
@@ -630,7 +632,7 @@ elPane.addEventListener('pointermove',e=>{
  dragged=true;expand(e.clientY<dragY);dragY=null;
 });
 elPane.addEventListener('click',e=>{
- if(dragged){e.stopPropagation();dragged=false;return}
+ if(dragged){e.preventDefault();e.stopPropagation();dragged=false;return}
  if(!e.target.closest('button,a')&&e.target.closest('.panel-head,.detail-bar'))expand(!isOpen());
 },true);
 window.addEventListener('pointerup',()=>{dragY=null});
@@ -648,6 +650,10 @@ function openSharedView(){
  const params=new URLSearchParams(location.search);
  const target=params.get('show');
  if(!target)return;
+ if(target==='camping'||target==='sauna'){
+   state.view='list';state.category=target==='camping'?'camp':'sauna';
+   render('home');expand(true);return;
+ }
  const themed=guideThemes.find(t=>target===t.type+'-'+t.slug);
  if(themed){
    if(themed.label===chabakTheme)return showChabak();

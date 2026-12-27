@@ -5,7 +5,7 @@ const path = require('node:path');
 const assert = require('node:assert/strict');
 const {
   places, chabakExtras, photos, routes, courseStops, guideThemes, guideTags, themedPlaces,
-  guideLink, guideGroup, tripUrl, mapLink, tripStops, km, kmText, naverDrive, naverPlaceLink,
+  guideLink, guideGroup, tripUrl, mapLink, tripStops, eq, km, kmText, naverDrive, naverPlaceLink,
   icon, areaOnly, nearbyCandidate, winterNote, freeCampNotice
 } = require('./catalog.cjs');
 
@@ -125,9 +125,9 @@ function renderPlace(p) {
   const trips = routes.filter(r=>tripStops(r).includes(p.id));
   const text = p.desc || p.address;
   const directions = areaOnly(p) ? '<div class="actions">'+out(naverPlaceLink(p),'네이버 장소 검색','button solid')+mapButton(mapLink(p.id))+'</div>' : actions(p,p);
-  const facts = details([['주소',p.address],['운영 시간',p.hours],['참고 요금',p.price]]);
+  const facts = details([['주소',p.address],[p.type==='camp'?'입실·퇴실':'운영 시간',p.hours],['참고 요금',p.price]]);
   const chipsHtml = chips(tags.map(t=>link(t.url,t.label,'tag')).concat(
-    guideTags(p).filter(x=>!tags.some(t=>t.label===x)).slice(0,3).map(x=>`<span>${e(x)}</span>`)));
+    guideTags(p).filter(x=>!x.split(/\s+/).every(word=>tags.some(t=>t.label===word))).slice(0,3).map(x=>`<span>${e(x)}</span>`)));
   return `<div class="intro ${photo?'paired':''}"><div>
     <div class="eyebrow">${icon(svg(p),22)} ${e(area(p))} · ${p.chabak?.kind==='주차장'?'주차 전용':kind(p)}</div>
     <h1>${e(p.name)}</h1>${chipsHtml}<p class="lead">${e(text)}</p>${directions}
@@ -151,8 +151,8 @@ function day(r,p,num) {
   return `<section class="day ${photo?'paired':''}" id="day-${num}">
     <div><div class="eyebrow">${icon(first&&r.visit?'pin':p.type,20)} DAY 0${num} · ${label}</div>
     <h2>${e(title)}</h2><p class="address">${e(p.address)}</p>
-    <p>${e(specific||p.desc||area(p))}</p>
-    ${chips([detailsLink,out(naverPlaceLink(p),'네이버 지도','tag'),...(first?coast:[])])}
+    <p>${e(specific||p.desc||area(p))}</p>${p.courseOnly?info(p.desc):''}
+    ${chips([detailsLink,p.courseOnly?'':out(naverPlaceLink(p),'네이버 지도','tag'),...(first?coast:[])])}
     ${p.courseOnly?sources(p):''}</div>${photo}</section>`;
 }
 function renderCourse(r) {
@@ -165,7 +165,7 @@ function renderCourse(r) {
     <h1>${e(r.title)}</h1>
     <p class="lead">${e(a.name)} → ${e(r.secondName||b.name)}</p>
     ${r.winter?link('/course/theme/winter/','겨울 차박과 사우나','tag'):'<p>'+e(r.desc)+'</p>'}
-    ${actions(r,b,a)}</div>
+    ${eq(a,b)?actions(r,a)+info('두 곳이 같은 단지에 있어요. 길찾기는 첫날 도착하는 캠핑장으로 안내해요.'):actions(r,b,a)}</div>
     ${r.visit?'<aside>첫날은 산책이나 관광 일정이에요. 숙박은 따로 예약해 주세요.</aside>':''}
     ${day(r,a,1)}${day(r,b,2)}
     ${section('일정에 맞게 고르세요',cards(options))}
@@ -183,7 +183,7 @@ const schema = p => p.title?{'@type':'TouristTrip',name:p.title,
     '@type':'ListItem',position:i+1,item:placeSchema(get(id))
   }))}}:placeSchema(p);
 const pages = new Set(), listed = new Set(['/','/about.html','/privacy.html','/terms.html']);
-const preview = process.env.WORKERS_CI_BRANCH && process.env.WORKERS_CI_BRANCH!=='main';
+const preview = Boolean(process.env.WORKERS_CI_BRANCH && process.env.WORKERS_CI_BRANCH!=='main');
 function page({url,group,title,subtitle,description,body,data,shot,searchable=true,showAd=false}) {
   assert(!pages.has(url) && /^\/(camping|course|sauna)\/([a-zA-Z0-9_-]+\/)*$/.test(url),url);
   pages.add(url);
@@ -224,7 +224,7 @@ ${searchable && !preview?'':'<meta name="robots" content="noindex,follow">'}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="${img}">
 <script type="application/ld+json">${JSON.stringify(graph).replaceAll('<','\\u003c')}</script>
-<script src="/pages.js?v=guide2" defer></script>
+<script src="/pages.js?v=guide3" defer></script>
 ${ad?adScript+'<script defer src="/sponsor.js?v=guide2"></script>':''}
 </head>
 <body>
@@ -271,11 +271,11 @@ function directory(group,theme) {
     const region=p.region||p.area.split(' ')[0];
     const extra=chabakExtras.includes(p);
     const sub=area(p)+(p.title?' · '+(p.visit?'산책 후 사우나':'캠핑 후 사우나'):p.chabak?.kind==='주차장'?' · 주차 전용':extra?' · 별도 지점':'');
-    const more=p.title?[get(p.a).name,get(p.b).name,p.secondName]:[p.address,...(p.aliases||[])];
+    const more=p.title?[...tripStops(p).map(id=>get(id).name),p.secondName,...(p.coast||[])]:[p.address,...(p.aliases||[])];
     return `<li${extra?' id="'+p.id+'"':''} data-region="${e(region)}" data-words="${e(more.join(' '))}">${card(p,sub,extra?mapLink(p.id):guideLink(p))}</li>`;
   });
   const groups = [link('/'+group+'/','전체','tag'+(!theme?' selected':'')),...categories.map(t=>link(t.url,t.label,'tag'+(t===theme?' selected':'')))];
-  const mapURL = theme?mapLink(theme===winter?'winter':theme.type+'-'+theme.slug):'/';
+  const mapURL = theme?mapLink(theme===winter?'winter':theme.type+'-'+theme.slug):group==='course'?'/':mapLink(group);
   const body=`<div class="intro"><div class="eyebrow">ONGI · ${titles[group]} ${total}</div>
     <h1>${e(title)}</h1><p>${e(desc)}</p>${chips(groups)}</div>
     <div class="filters"><select id="area" aria-label="지역"><option value="">전국</option>${regions.map(r=>'<option>'+e(r)+'</option>').join('')}</select>

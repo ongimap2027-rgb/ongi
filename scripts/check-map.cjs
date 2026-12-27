@@ -86,6 +86,30 @@ for(const width of [390,1440]){
     changeType('camp');assert.ok(currentRows().every(p=>p.type==='camp'));
     changeType('sauna');assert.ok(currentRows().every(p=>p.type==='sauna'));
   `);
+  const camps=load(width,'?show=camping');
+  camps(`
+    assert.equal(state.category,'camp');
+    assert.equal(currentRows().length,places.filter(p=>p.type==='camp').length);
+    assert.ok(content.innerHTML.includes('data-action="free-camping"'));
+    assert.equal(currentRows().filter(p=>matches(p,'무료 캠핑')).length,5);
+    assert.ok(!inTheme(get('fc-sinchon'),'차박 성지'));
+    assert.ok(inTheme(get('fc-sinchon'),'무료 캠핑'));
+    for(const t of guideThemes){
+      const rows=catalog.filter(p=>inTheme(p,t.label));
+      assert.ok(rows.length>0 && rows.every(p=>p.type===t.type),t.label);
+    }
+    for(const p of catalog) {
+      assert.equal(!!p.freeCamp,inTheme(p,'무료 캠핑'),p.name);
+      assert.ok(!guideTags(p).join(' ').includes('고독한사우너'));
+      assert.ok(!tripUrl(p).includes('undefined'));
+      if(p.freeCamp) assert.ok(p.freeCamp.source.startsWith('https://korean.visitkorea.or.kr/'));
+    }
+  `);
+  const free=load(width,'?show=camp-free');
+  assert.equal(free("currentRows().length"),5);
+  assert.equal(free("state.category"),'camp');
+  assert.ok(free("content.innerHTML.includes('/camping/theme/free/')"));
+  assert.equal(load(width,'?show=sauna-open-air')("currentRows().every(p=>p.type==='sauna')"),true);
   const savedLink=load(width,'?show=rspa047-car032',['rspa047-car032']);
   assert.equal(savedLink("saved.has(state.focus) && state.focus"),'rspa047-car032');
   assert.equal(load(width,'?show=place-spa200')('state.focus'),'spa200');
