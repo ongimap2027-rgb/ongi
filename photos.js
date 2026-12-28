@@ -7906,5 +7906,212 @@ const photos = {
   "fallback": "https://ldb-phinf.pstatic.net/20260718_113/1784358506728EOhM9_JPEG/%C6%F7%C5%BB%BB%E7%C0%CC%C6%AE_%B8%DE%C0%CE%BB%E7%C1%F8.jpg",
   "width": 640,
   "height": 380
+ },
+ "n18": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA2MTlfNyAg%2FMDAxNzgxODQ2Mjk2MDYw.Hawq7cYSwcpk_z2e4dO08thwThECbQyka6wZLsmXXtIg.PIhszvWfgWqVqdy8myf1ccmzfrCJ7PfVlUgD3c6ShhQg.JPEG%2FKakaoTalk_20260619_140511533_03.jpg%233000x4000&type=f250_208",
+  "record": "https://blog.naver.com/nuzzle66/224320970138",
+  "credit": "네이버 블로그 · nuzzle66",
+  "caption": "르네상스 휘트니스클럽 건물 입구",
+  "external": true,
+  "width": 250,
+  "height": 208
+ },
+ "n229": {
+  "naver": "https://m.place.naver.com/place/33931077/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20240908_48%2F17257721375132heVK_JPEG%2F1000013919.jpg",
+  "record": "https://m.place.naver.com/place/33931077/photo",
+  "credit": "네이버 플레이스",
+  "caption": "노블레스스파24시 실내 간판",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20240908_48/17257721375132heVK_JPEG/1000013919.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n230": {
+  "naver": "https://m.place.naver.com/place/1010688427/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20250220_26%2F1740019416006ch5Nc_PNG%2F%25C1%25A6%25B8%25F1_%25BE%25F8%25C0%25BD.png",
+  "record": "https://m.place.naver.com/place/1010688427/photo",
+  "credit": "네이버 플레이스",
+  "caption": "오라카이대학로호텔 호텔 전경",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20250220_26/1740019416006ch5Nc_PNG/%C1%A6%B8%F1_%BE%F8%C0%BD.png",
+  "width": 640,
+  "height": 380
+ },
+ "n231": {
+  "naver": "https://m.place.naver.com/place/1048488274/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20220828_211%2F16616196507039zUBb_JPEG%2F1661394674677-10.jpg",
+  "record": "https://m.place.naver.com/place/1048488274/photo",
+  "credit": "네이버 플레이스",
+  "caption": "보리여성불한증막 입구 표지",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20220828_211/16616196507039zUBb_JPEG/1661394674677-10.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n235": {
+  "naver": "https://m.place.naver.com/place/1014295813/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20261004_14%2F1791093558509Uoq4O_JPEG%2F%25C3%25A4%25C5%25C3.jpg",
+  "record": "https://m.place.naver.com/place/1014295813/photo",
+  "credit": "네이버 플레이스",
+  "caption": "핀란드숲속 경기광주점 야외 휴식 공간",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20261004_14/1791093558509Uoq4O_JPEG/%C3%A4%C5%C3.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n236": {
+  "naver": "https://m.place.naver.com/place/1432696933/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20240911_280%2F1726028802408TgK2r_JPEG%2FDSC08364.jpg",
+  "record": "https://m.place.naver.com/place/1432696933/photo",
+  "credit": "네이버 플레이스",
+  "caption": "프리마스파 야외 사우나와 정원",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20240911_280/1726028802408TgK2r_JPEG/DSC08364.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n242": {
+  "naver": "https://m.place.naver.com/place/19567134/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fnaverbooking-phinf.pstatic.net%2F20240826_264%2F1724634876062xYjHz_JPEG%2Fbanner_X.jpg",
+  "record": "https://m.place.naver.com/place/19567134/photo",
+  "credit": "네이버 플레이스",
+  "caption": "더케이경주호텔 스파월드 온천과 호텔 전경",
+  "external": true,
+  "fallback": "https://naverbooking-phinf.pstatic.net/20240826_264/1724634876062xYjHz_JPEG/banner_X.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n243": {
+  "naver": "https://m.place.naver.com/place/1539658316/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20220210_73%2F1644467887485IwDXE_JPEG%2FKakaoTalk_20210316_124512659.jpg",
+  "record": "https://m.place.naver.com/place/1539658316/photo",
+  "credit": "네이버 플레이스",
+  "caption": "호텔아리나 밀양온천 실내 온천탕",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20220210_73/1644467887485IwDXE_JPEG/KakaoTalk_20210316_124512659.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n244": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA2MTBfMjkg%2FMDAxNzgxMDg1MjU4NjAw.R3KKyRwVHzPLT2ZJmEZ3Q7r2IzoQ_97LK4tH3hPk3iwg.W95w-A6URWuxFTZar3K5XGfGIjbxixYJTDIVm-ETUZog.JPEG%2F%25B0%25A1%25B0%25D4%25B0%25A3%25C6%25C7%25C1%25A6%25C0%25DB_%25281%2529.jpg%231440x1080&type=f250_208",
+  "record": "https://blog.naver.com/designlayered__/224312032725",
+  "credit": "네이버 블로그 · designlayered__",
+  "caption": "에어스포렉스 건물 간판",
+  "external": true,
+  "width": 250,
+  "height": 208
+ },
+ "n250": {
+  "naver": "https://m.place.naver.com/place/1274112741/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20241108_295%2F1731033044184Ukdh7_JPEG%2FDSC06006-1.jpg",
+  "record": "https://m.place.naver.com/place/1274112741/photo",
+  "credit": "네이버 플레이스",
+  "caption": "네이처포레스트 라운지&카페 건물 전경",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20241108_295/1731033044184Ukdh7_JPEG/DSC06006-1.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n251": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMzBfODYg%2FMDAxNzk2MDIxNzQ2OTE5.csGa_ehOPbRcE_rNhkniB1QcfVeU0wOIGDUI17-B3mog.wdZmG3KHt1vlG50IvEql_SOaxvHngxruJtSHcCl0Bvgg.JPEG%2F02_%25C5%25BB%25C0%25C7%25BD%25C7.jpg%234284x5712&type=f250_208",
+  "record": "https://blog.naver.com/fktmxm480/224498386289",
+  "credit": "네이버 블로그 · fktmxm480",
+  "caption": "뉴거평힐링24시찜질방 실내 사물함과 출입구",
+  "external": true,
+  "width": 250,
+  "height": 208
+ },
+ "n252": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMjNfMTc4%2FMDAxNzk4MDExMjc5MTc1.-DvpQUh7t7ByhA03u0CaOIXgWJr2OPZlxn9QdLP29k8g.fSLQchriwwcojWBgc_zG8jNT80EfKHd1czu4qO7Sziwg.JPEG%2Foutput%25A3%25DF2591763629.jpg%231536x2048&type=f250_208",
+  "record": "https://blog.naver.com/kim_mymy/224528126604",
+  "credit": "네이버 블로그 · kim_mymy",
+  "caption": "스파아일랜드 공용 휴게실",
+  "external": true,
+  "width": 250,
+  "height": 208
+ },
+ "n253": {
+  "naver": "https://m.place.naver.com/place/12961938/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20180306_8%2F1520304113919Mzq1q_JPEG%2FDdvOn3pNBkMpXYdB7mJqxXdJ.jpg",
+  "record": "https://m.place.naver.com/place/12961938/photo",
+  "credit": "네이버 플레이스",
+  "caption": "올림피아사우나 사우나가 있는 건물",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20180306_8/1520304113919Mzq1q_JPEG/DdvOn3pNBkMpXYdB7mJqxXdJ.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n280": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMDhfMzAw%2FMDAxNzk2Njk2Mjc0ODE1.IWy87ID1Ok4RmnYqibnCSDdHIgQ3XC9MIbsYvv54f-cg.EsmR9GpY-1X4nL38hOQyWUGlQNvJo7KmJ9Z8PeI3kFsg.JPEG%2Foutput%25A3%25DF2919814275.jpg%23900x900&type=f250_208",
+  "record": "https://blog.naver.com/jade_kkk/224531285520",
+  "credit": "네이버 블로그 · jade_kkk",
+  "caption": "세신샵 뽀얀 세신샵 내부",
+  "external": true,
+  "width": 250,
+  "height": 208
+ },
+ "n288": {
+  "gallery": "https://www.daangn.com/kr/local-profile/%EB%A7%88%EC%9D%B4%EB%B8%8C%EB%A0%88%EC%8A%A4%EC%82%AC%EC%9A%B0%EB%82%98-knwoxiyt4t3e/",
+  "galleryLabel": "당근 업체 사진",
+  "naver": "https://m.place.naver.com/place/2022676951/photo",
+  "record": "https://www.daangn.com/kr/local-profile/%EB%A7%88%EC%9D%B4%EB%B8%8C%EB%A0%88%EC%8A%A4%EC%82%AC%EC%9A%B0%EB%82%98-knwoxiyt4t3e/",
+  "caption": "마이브레스사우나의 개별 욕조",
+  "credit": "마이브레스사우나 · 당근",
+  "width": 959,
+  "height": 1440,
+  "external": true,
+  "file": "https://img.kr.gcp-karroter.net/business-profile/business-profile/105155874/1771401874133/RklMRV9LSVRfOTc1OTM1MDU5MTIyNzQzNw==.jpeg?q=95&s=1440x1440&t=inside&service=business-profile"
+ },
+ "n290": {
+  "naver": "https://m.place.naver.com/place/220567133/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20240608_223%2F1717806779174UmtKL_PNG%2F48.png",
+  "record": "https://m.place.naver.com/place/220567133/photo",
+  "credit": "네이버 플레이스",
+  "caption": "포천 신북온천 실내 스파",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20240608_223/1717806779174UmtKL_PNG/48.png",
+  "width": 640,
+  "height": 380
+ },
+ "n291": {
+  "file": "https://www.airforcehotel.co.kr/images/web/sporex/spa_03.jpg",
+  "caption": "공군호텔 에어스포렉스의 편백나무 건식 사우나",
+  "credit": "공군호텔",
+  "width": 1150,
+  "height": 690,
+  "external": true,
+  "record": "https://www.airforcehotel.co.kr/airsporex/spa.do"
+ },
+ "n292": {
+  "file": "https://spacebon.com/web/upload/renew/sauna.jpg",
+  "caption": "스페이스본 사우나의 실내 욕탕",
+  "credit": "스페이스본 피트니스 & 사우나",
+  "width": 1920,
+  "height": 1280,
+  "external": true,
+  "record": "https://spacebon.com/"
+ },
+ "n295": {
+  "file": "assets/places/gs024.jpg",
+  "source": "https://tong.visitkorea.or.kr/cms/resource/59/4152659_image2_1.jpg",
+  "caption": "피트니스 BM 사우나가 있는 코리아나호텔의 정문",
+  "credit": "한국관광공사",
+  "width": 940,
+  "height": 627,
+  "license": "공공누리 제1유형",
+  "licenseUrl": "https://www.kogl.or.kr/info/license.do",
+  "record": "https://www.ktriptips.com/kor/stay/142731"
+ },
+ "n296": {
+  "naver": "https://m.place.naver.com/place/13490959/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20150901_300%2F1441045549749bXxgs_JPEG%2F13490959_0.jpg",
+  "record": "https://m.place.naver.com/place/13490959/photo",
+  "credit": "네이버 플레이스",
+  "caption": "백암온천 온천 관광특구 내 숙박시설",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20150901_300/1441045549749bXxgs_JPEG/13490959_0.jpg",
+  "width": 640,
+  "height": 380
  }
 };

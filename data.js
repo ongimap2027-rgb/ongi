@@ -24045,10 +24045,10 @@ const places = [
   "name": "르네상스 휘트니스클럽",
   "region": "서울",
   "city": "송파구",
-  "address": "서울 송파구 올림픽로 240 롯데월드타워동 지하1층 (신천동)",
-  "lat": 37.511499,
-  "lng": 127.098239,
-  "approx": true,
+  "address": "서울특별시 송파구 오금로 307",
+  "lat": 37.5034616,
+  "lng": 127.1266652,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -27269,9 +27269,9 @@ const places = [
   "region": "경기",
   "city": "남양주시",
   "address": "경기 남양주시 순화궁로 116 별내노블레스빌딩 지하1층 (별내동)",
-  "lat": 37.643056,
-  "lng": 127.12118,
-  "approx": true,
+  "lat": 37.6431964,
+  "lng": 127.1210916,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -27287,9 +27287,9 @@ const places = [
   "region": "서울",
   "city": "종로구",
   "address": "서울 종로구 율곡로 180 (원남동)",
-  "lat": 37.577018,
-  "lng": 126.99135,
-  "approx": true,
+  "lat": 37.5756006,
+  "lng": 126.9987478,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -27305,9 +27305,9 @@ const places = [
   "region": "서울",
   "city": "강남구",
   "address": "서울 강남구 선릉로130길 20 삼성래미안 상가 지하1층 (삼성동)",
-  "lat": 37.516105,
-  "lng": 127.043461,
-  "approx": true,
+  "lat": 37.516578,
+  "lng": 127.04281,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -27342,9 +27342,9 @@ const places = [
   "region": "경기",
   "city": "광주시",
   "address": "경기 광주시 순암로 542 (삼동)",
-  "lat": 37.411188,
-  "lng": 127.198982,
-  "approx": true,
+  "lat": 37.411992,
+  "lng": 127.1955429,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -27360,9 +27360,9 @@ const places = [
   "region": "서울",
   "city": "강남구",
   "address": "서울 강남구 도산대로102길 10 (청담동)",
-  "lat": 37.523919,
-  "lng": 127.05282,
-  "approx": true,
+  "lat": 37.523927,
+  "lng": 127.0529789,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -27414,9 +27414,9 @@ const places = [
   "region": "경북",
   "city": "경주시",
   "address": "경북 경주시 엑스포로 45 (신평동)",
-  "lat": 35.84001,
-  "lng": 129.288254,
-  "approx": true,
+  "lat": 35.8386135,
+  "lng": 129.2920168,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -27431,10 +27431,10 @@ const places = [
   "name": "호텔아리나 밀양온천",
   "region": "경남",
   "city": "밀양시",
-  "address": "경남 밀양시 삼문강변로 82 2층 (삼문동)",
-  "lat": 35.478932,
-  "lng": 128.753826,
-  "approx": true,
+  "address": "경상남도 밀양시 삼문강변로 82 호텔아리나 2층",
+  "lat": 35.4789655,
+  "lng": 128.7538183,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -27450,9 +27450,9 @@ const places = [
   "region": "서울",
   "city": "영등포구",
   "address": "서울 영등포구 여의대방로 249 우주마루 (신길동)",
-  "lat": 37.517523,
-  "lng": 126.92914,
-  "approx": true,
+  "lat": 37.5089419,
+  "lng": 126.9229838,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -27522,9 +27522,9 @@ const places = [
   "region": "인천",
   "city": "중구",
   "address": "인천 중구 운중로 54 1층 (운남동)",
-  "lat": 37.473539,
-  "lng": 126.621408,
-  "approx": true,
+  "lat": 37.4927262,
+  "lng": 126.5390382,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -27540,9 +27540,9 @@ const places = [
   "region": "서울",
   "city": "강남구",
   "address": "서울 강남구 봉은사로 129-1 751빌딩 지하1층 B101호 (논현동)",
-  "lat": 37.50602,
-  "lng": 127.027942,
-  "approx": true,
+  "lat": 37.5061115,
+  "lng": 127.0281769,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -27558,9 +27558,9 @@ const places = [
   "region": "경기",
   "city": "고양시",
   "address": "경기 고양시 일산서구 중앙로 1371 뉴서울프라자 지하1층 (주엽동)",
-  "lat": 37.666798,
-  "lng": 126.76608,
-  "approx": true,
+  "lat": 37.6673162,
+  "lng": 126.7657141,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -27576,9 +27576,9 @@ const places = [
   "region": "서울",
   "city": "강남구",
   "address": "서울 강남구 논현로79길 72 스칼라티움 지하2층 (역삼동)",
-  "lat": 37.49757,
-  "lng": 127.036778,
-  "approx": true,
+  "lat": 37.4959639,
+  "lng": 127.032932,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -28086,11 +28086,11 @@ const places = [
   "type": "sauna",
   "name": "세신샵 뽀얀",
   "region": "서울",
-  "city": "",
-  "address": "서울특별시",
-  "lat": 37.554555,
-  "lng": 126.970779,
-  "approx": true,
+  "city": "동대문구",
+  "address": "서울특별시 동대문구 이문로 58 2층 202호",
+  "lat": 37.5923877,
+  "lng": 127.0578033,
+  "approx": false,
   "tags": [
    "고독한사우너 기록",
    "별점 3"
@@ -28238,11 +28238,11 @@ const places = [
   "type": "sauna",
   "name": "천안 마이브래스 사우나",
   "region": "충남",
-  "city": "",
-  "address": "충청남도 천안",
-  "lat": 36.81028,
-  "lng": 127.14684,
-  "approx": true,
+  "city": "천안시",
+  "address": "충청남도 천안시 서북구 불당25로 192 2층 201호",
+  "lat": 36.8182903,
+  "lng": 127.1089566,
+  "approx": false,
   "tags": [
    "고독한사우너 기록",
    "별점 3"
@@ -28276,11 +28276,11 @@ const places = [
   "type": "sauna",
   "name": "포천 신북온천",
   "region": "경기",
-  "city": "",
-  "address": "경기도 포천",
-  "lat": 37.97343,
-  "lng": 127.102459,
-  "approx": true,
+  "city": "포천시",
+  "address": "경기 포천시 신북면 청신로 571",
+  "lat": 37.9741059,
+  "lng": 127.1042486,
+  "approx": false,
   "tags": [
    "고독한사우너 기록",
    "별점 3"
@@ -28295,11 +28295,11 @@ const places = [
   "type": "sauna",
   "name": "공군회관",
   "region": "서울",
-  "city": "",
-  "address": "서울특별시",
-  "lat": 37.554555,
-  "lng": 126.970779,
-  "approx": true,
+  "city": "영등포구",
+  "address": "서울 영등포구 여의대방로 259 공군호텔 2층",
+  "lat": 37.510246,
+  "lng": 126.924133,
+  "approx": false,
   "tags": [
    "고독한사우너 기록",
    "별점 2"
@@ -28314,11 +28314,11 @@ const places = [
   "type": "sauna",
   "name": "스페이스본",
   "region": "서울",
-  "city": "",
-  "address": "서울특별시",
-  "lat": 37.554555,
-  "lng": 126.970779,
-  "approx": true,
+  "city": "종로구",
+  "address": "서울특별시 종로구 사직로8길 4 광화문스페이스본 상가 지하2층",
+  "lat": 37.5746029,
+  "lng": 126.9698564,
+  "approx": false,
   "tags": [
    "고독한사우너 기록",
    "별점 2"
@@ -28371,11 +28371,11 @@ const places = [
   "type": "sauna",
   "name": "코리아나호텔",
   "region": "서울",
-  "city": "",
-  "address": "서울특별시",
-  "lat": 35.216306,
-  "lng": 126.846224,
-  "approx": true,
+  "city": "중구",
+  "address": "서울 중구 세종대로 135 코리아나호텔",
+  "lat": 37.5683348,
+  "lng": 126.9765839,
+  "approx": false,
   "tags": [
    "고독한사우너 기록",
    "별점 1"
@@ -28391,10 +28391,10 @@ const places = [
   "name": "백암온천",
   "region": "경북",
   "city": "울진군",
-  "address": "경북 울진군 온정면 (상세주소 확인 필요)",
-  "lat": 36.71693,
-  "lng": 129.345069,
-  "approx": true,
+  "address": "경북 울진군 온정면 온천로 5",
+  "lat": 36.721078,
+  "lng": 129.3428801,
+  "approx": false,
   "tags": [
    "온천"
   ],
