@@ -8113,5 +8113,201 @@ const photos = {
   "fallback": "https://ldb-phinf.pstatic.net/20150901_300/1441045549749bXxgs_JPEG/13490959_0.jpg",
   "width": 640,
   "height": 380
+ },
+ "fc-namnoil": {
+  "file": "https://mblogthumb-phinf.pstatic.net/MjAyMzA4MzBfNDYg/MDAxNjkzMzg1MDgyNDg2.tl1SSjl0iAXBK_Eo4VgHUuTL5jNidwWTIXu08jECY9kg.MfhQ_Bo9lLpcHng4fWKBShjg_RsjtCOlpGTzSadCPBsg.JPEG.spzhxhvldk/IMG_8073.jpg?type=w800",
+  "record": "https://m.blog.naver.com/spzhxhvldk/223197939673",
+  "credit": "네이버 블로그 · spzhxhvldk",
+  "caption": "남노일강변유원지 홍천강 자갈밭과 강변",
+  "external": true,
+  "width": 650,
+  "height": 650
+ },
+ "fc-gaeya": {
+  "file": "https://mblogthumb-phinf.pstatic.net/MjAyNjA0MjdfMjE1/MDAxNzc3Mjk4MjI3ODM5.1y8voIp-DFvT8_mXGj5_BW0aG2P59EZT1PlzTe0Rc-Eg.JfPlP5zj81RecWBFyXI25lRJEcy9BdIRV9o-M9tqLewg.JPEG/SJH_1927.JPG?type=w800",
+  "record": "https://m.blog.naver.com/rianse/224275212247",
+  "credit": "네이버 블로그 · rianse",
+  "caption": "개야강변 야영장 해 질 무렵 강변의 캠핑 풍경",
+  "external": true,
+  "width": 800,
+  "height": 534
+ },
+ "fc-danyang": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MjlfNTQg%2FMDAxNzkwNjY5NzcxNDg2.DdJ8svMFMBuuTEbW9YslRC0DURcaFN1xDnrv4lHgBPAg.GU9mgmKjoIniWrNH_zn1izF9Npmgxg_pqwcL3rb7QVQg.PNG%2Fgdfgfdg.png%231448x1086&type=f250_208",
+  "record": "https://blog.naver.com/bet2ch/224426140418",
+  "credit": "네이버 블로그 · bet2ch",
+  "caption": "단양생태체육공원 강변 야경",
+  "external": true,
+  "width": 250,
+  "height": 208
+ },
+ "fc-sinchon": {
+  "file": "https://mblogthumb-phinf.pstatic.net/MjAyNDA4MjVfMTQ3/MDAxNzI0NTEyNjI2NDc5.nXmLEdkizo4w4QwsXihJnEuBXsb35TuiZc-U6hW5NbUg.07ymq9VXn1BAdMlJ6qd_nB-ckwADdzps4bJRhVlxhx0g.JPEG/SE-92a69869-6228-11ef-aecb-672cf1021084.jpg?type=w800",
+  "record": "https://m.blog.naver.com/happycloud24/223559848787",
+  "credit": "네이버 블로그 · happycloud24",
+  "caption": "신촌숲 나무 그늘 아래 야영 풍경",
+  "external": true,
+  "width": 800,
+  "height": 600
+ },
+ "n7": {
+  "naver": "https://m.place.naver.com/place/35485540/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20191018_130%2F1571326177727TWIGI_JPEG%2F5BSR0DYrssOzzdxEbzDb3Z10.jpg",
+  "record": "https://m.place.naver.com/place/35485540/photo",
+  "credit": "네이버 플레이스",
+  "caption": "맑은샘사우나 사우나 간판이 보이는 건물",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20191018_130/1571326177727TWIGI_JPEG/5BSR0DYrssOzzdxEbzDb3Z10.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n74": {
+  "naver": "https://m.place.naver.com/place/1702753792/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20171201_224%2F1512071640204dGdWE_JPEG%2F006_-___s_s.jpg",
+  "record": "https://m.place.naver.com/place/1702753792/photo",
+  "credit": "네이버 플레이스",
+  "caption": "덕구온천리조트 온천 콘도 전경",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20171201_224/1512071640204dGdWE_JPEG/006_-___s_s.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n79": {
+  "naver": "https://m.place.naver.com/place/1983138327/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20261119_68%2F1795039592267E6nhS_JPEG%2FKakaoTalk_20261119_070244125_22.jpg",
+  "record": "https://m.place.naver.com/place/1983138327/photo",
+  "credit": "네이버 플레이스",
+  "caption": "하녹타케 야외 욕조",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20261119_68/1795039592267E6nhS_JPEG/KakaoTalk_20261119_070244125_22.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n121": {
+  "naver": "https://m.place.naver.com/place/11576700/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20181224_70%2F1545625673184Fc2Sx_JPEG%2FsRDdK_ScDinmJS2-oGXI8wUj.jpg",
+  "record": "https://m.place.naver.com/place/11576700/photo",
+  "credit": "네이버 플레이스",
+  "caption": "파라다이스호텔부산 씨메르 시설이 있는 파라다이스 호텔 부산 야경",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20181224_70/1545625673184Fc2Sx_JPEG/sRDdK_ScDinmJS2-oGXI8wUj.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n129": {
+  "naver": "https://m.place.naver.com/place/13033744/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20260810_183%2F1786333604400PN0zC_JPEG%2F%25BF%25C2%25C3%25B5_%25C0%25FC%25B0%25E61212.jpg",
+  "record": "https://m.place.naver.com/place/13033744/photo",
+  "credit": "네이버 플레이스",
+  "caption": "안동학가산온천 온천 야경",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20260810_183/1786333604400PN0zC_JPEG/%BF%C2%C3%B5_%C0%FC%B0%E61212.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n137": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTEyMTlfMjEz%2FMDAxNzY2MTU1MjM0MTg1.pXtZxzWT6y2eheGqvdqmLg6AcdML6b5RMg2zev6TFxkg.L7H6jDibWD_J5_Fatcjt3egXJYr_KQeTfrVCbHrWHc8g.JPEG%2FIMG%25A3%25DF6589.jpg%23900x1200&type=f250_208",
+  "record": "https://blog.naver.com/october2nd_/224312838913",
+  "credit": "네이버 블로그 · october2nd_",
+  "caption": "세신샵 나만의 휴일 세신 공간",
+  "external": true,
+  "width": 250,
+  "height": 208
+ },
+ "n185": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA0MTlfMjAw%2FMDAxNzc2NTczNzk4OTU5.ALIE66HXGaSHsQ6IMERUJ2kJvzM6lRITcKY97r5NZVYg.Sp5aSj8YanZ7_bsdrNKszwYPpTFGVR81lyxSeCQ52oAg.JPEG%2F900_20260418_081059.jpg%23900x675&type=f250_208",
+  "record": "https://blog.naver.com/soul9722/224260154847",
+  "credit": "네이버 블로그 · soul9722",
+  "caption": "화순목욕탕 목욕탕 출입구",
+  "external": true,
+  "width": 250,
+  "height": 208
+ },
+ "n194": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA3MTRfMTcw%2FMDAxNzgzOTU2MzU3MjU2.KUTm-FXIzDsR-uAFiq1ENPHqVLSVOWYBljfYtEf5iR0g.Aj_wm_VgjPzk6F_K1hpkGO0LYSonvdFQUd4UyTNbm7Eg.JPEG%2FIMG%25A3%25DF0112.jpg%23900x1200&type=f250_208",
+  "record": "https://blog.naver.com/2yebbie/224412556424",
+  "credit": "네이버 블로그 · 2yebbie",
+  "caption": "루하스사우나 찜질 공간",
+  "external": true,
+  "width": 250,
+  "height": 208
+ },
+ "n196": {
+  "naver": "https://m.place.naver.com/place/865588141/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20170317_4%2F1489714033182WLM2D_JPEG%2F186267505732019_0.jpeg",
+  "record": "https://m.place.naver.com/place/865588141/photo",
+  "credit": "네이버 플레이스",
+  "caption": "친정숲불한증막 실내 로비",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20170317_4/1489714033182WLM2D_JPEG/186267505732019_0.jpeg",
+  "width": 640,
+  "height": 380
+ },
+ "n200": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMjdfMTQg%2FMDAxNzk4MzA3ODU2MTQ2.lLEsXVCXqD1qWZGS2_u346OG5eK_oXyP46vSXtUmzkgg.8phb-gIAg906fqZym0-_38ESdZoHCpLr7dppRto5V4Yg.PNG%2Fimage.png%23952x1269&type=f250_208",
+  "record": "https://blog.naver.com/kiana0/224532073510",
+  "credit": "네이버 블로그 · kiana0",
+  "caption": "백운사우나 신발 보관함",
+  "external": true,
+  "width": 250,
+  "height": 208
+ },
+ "n209": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMTNfMjY4%2FMDAxNzk0NTU1MDMwMjI0.aYrQooEzkiDCxxVc2gcTdJEWEQVPi8HrF_ESzKuFNNIg.6JuFV1fVJBJ0WsPvmosbyR-9vQKFsZ2rd1W0ORYQfx8g.JPEG%2FIMG%25A3%25DF2140.jpg%23900x676&type=f250_208",
+  "record": "https://blog.naver.com/miay0/224477986454",
+  "credit": "네이버 블로그 · miay0",
+  "caption": "혼모심 사우나헬스 사우나 건물 간판",
+  "external": true,
+  "width": 250,
+  "height": 208
+ },
+ "n214": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMjNfNzAg%2FMDAxNzk3OTkzNjgxNDIy.rd8Pue78X3cMxHG56RF0miG1QRn8hlizzFBXvBN6R7kg.9c0_BeALx80fPxgmDxq7huJP_FPlBIr9-DcV48BSYmwg.JPEG%2FIMG%25A3%25DF3843.jpg%23900x1200&type=f250_208",
+  "record": "https://blog.naver.com/redheart0906/224527745093",
+  "credit": "네이버 블로그 · redheart0906",
+  "caption": "신호해수온천 사우나가 있는 건물",
+  "external": true,
+  "width": 250,
+  "height": 208
+ },
+ "n220": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA4MDZfMSAg%2FMDAxNzg1OTYxMjAwNTA3.S-BoV7B0PVocnO9PvTuRCDndt6wLduS5ykSuXXvyJhwg.-YYYnRJUDKS8amhLib01sbSTxyYW_7NRK0lUFouP5rwg.JPEG%2F900_20260801_110652.jpg%23900x900&type=f250_208",
+  "record": "https://blog.naver.com/plum_log/224369536200",
+  "credit": "네이버 블로그 · plum_log",
+  "caption": "죽변해심원온천 온천 출입구",
+  "external": true,
+  "width": 250,
+  "height": 208
+ },
+ "n221": {
+  "naver": "https://m.place.naver.com/place/20430934/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20260818_40%2F1787042672817zdXkc_JPEG%2FDJI_0004.jpg",
+  "record": "https://m.place.naver.com/place/20430934/photo",
+  "credit": "네이버 플레이스",
+  "caption": "켄싱턴리조트 설악비치 해수사우나 설악비치 리조트와 바다",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20260818_40/1787042672817zdXkc_JPEG/DJI_0004.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n269": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTAxMDlfMjg5%2FMDAxNzM2NDI0NDAxNTU1.begXt9PwFn88lVcJmtHyYsltEI6PjLwSNBsL7Ds1N8kg.uzvInVT6D7upFVRHcbpM7r4t1vRLBMLn0Z8w3j16E8kg.JPEG%2F9.jpg%234032x3024&type=f250_208",
+  "record": "https://blog.naver.com/okgamulchi/223720578487",
+  "credit": "네이버 블로그 · okgamulchi",
+  "caption": "전농동 목련사우나 실내 욕탕",
+  "external": true,
+  "width": 250,
+  "height": 208
+ },
+ "n298": {
+  "naver": "https://m.place.naver.com/place/892658168/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20200114_140%2F1578976146607dAhFL_JPEG%2FWY0kHbgzOTjEuhW8qR74jdtH.jpeg.jpg",
+  "record": "https://m.place.naver.com/place/892658168/photo",
+  "credit": "네이버 플레이스",
+  "caption": "석모도미네랄온천 온천 입구 간판",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20200114_140/1578976146607dAhFL_JPEG/WY0kHbgzOTjEuhW8qR74jdtH.jpeg.jpg",
+  "width": 640,
+  "height": 380
  }
 };
