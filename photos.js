@@ -8515,5 +8515,217 @@ const photos = {
   "fallback": "https://ldb-phinf.pstatic.net/20260619_204/178184643003683vog_JPEG/%28%B1%E8%BA%B4%C1%D8%29DSC08643.jpg",
   "width": 640,
   "height": 380
+ },
+ "n3": {
+  "naver": "https://m.place.naver.com/place/18104847/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20221227_54%2F1672119581001GLQvI_JPEG%2F%25BD%25B0%25C5%25CD_%25B4%25EB%25C7%25A5%25BB%25E7%25C1%25F8.jpg",
+  "record": "https://m.place.naver.com/place/18104847/photo",
+  "credit": "네이버 플레이스",
+  "caption": "본여성전용사우나 실내 휴식 공간",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20221227_54/1672119581001GLQvI_JPEG/%BD%B0%C5%CD_%B4%EB%C7%A5%BB%E7%C1%F8.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n5": {
+  "naver": "https://m.place.naver.com/place/1500655703/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20220221_267%2F1645416169202dI86K_JPEG%2Fq20220221_114244.jpg",
+  "record": "https://m.place.naver.com/place/1500655703/photo",
+  "credit": "네이버 플레이스",
+  "caption": "제이씨유스파앤사우나 건물 전경",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20220221_267/1645416169202dI86K_JPEG/q20220221_114244.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n8": {
+  "naver": "https://m.place.naver.com/place/37529860/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20200202_30%2F1580654412803SFphU_JPEG%2FVshrmkgwLhu1oa5taAWHAstf.jpg",
+  "record": "https://m.place.naver.com/place/37529860/photo",
+  "credit": "네이버 플레이스",
+  "caption": "성안옥사우나 사우나가 있는 건물 외관",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20200202_30/1580654412803SFphU_JPEG/VshrmkgwLhu1oa5taAWHAstf.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n9": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA5MTFfMjQx%2FMDAxNzg5MTIxMzM5Nzgx.jh-RM9VeJxx3806PpZc34MW0D8j5fSpLASkp_huMcssg.ui-ie5cfUpjTW9KtHs2765nx7OPM6BD5Se2zsM4kUMUg.JPEG%2FKakaoTalk_20260911_164015099_08.jpg%232877x2158&type=f250_208",
+  "record": "https://blog.naver.com/first_lady-80/224409694625",
+  "credit": "네이버 블로그 · first_lady-80",
+  "caption": "현대월드대중사우나 안내 데스크",
+  "external": true,
+  "width": 250,
+  "height": 208
+ },
+ "n10": {
+  "naver": "https://m.place.naver.com/place/1913344374/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20200131_213%2F1580474247690XIJLu_JPEG%2FSiWS9U9mrYSmU0GeniCbS4_u.jpg",
+  "record": "https://m.place.naver.com/place/1913344374/photo",
+  "credit": "네이버 플레이스",
+  "caption": "싸파리사우나 실내 욕탕",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20200131_213/1580474247690XIJLu_JPEG/SiWS9U9mrYSmU0GeniCbS4_u.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n14": {
+  "naver": "https://m.place.naver.com/place/1319743061/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20250914_44%2F1757834029614n2w8e_PNG%2FChatGPT_Image_May_4%252C_2025%252C_09_28_24_AM.png",
+  "record": "https://m.place.naver.com/place/1319743061/photo",
+  "credit": "네이버 플레이스",
+  "caption": "청계산장글램핑 글램핑 텐트 내부",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20250914_44/1757834029614n2w8e_PNG/ChatGPT_Image_May_4%2C_2025%2C_09_28_24_AM.png",
+  "width": 640,
+  "height": 380
+ },
+ "n20": {
+  "naver": "https://m.place.naver.com/place/1693740054/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20190924_209%2F15693003932209cwhY_JPEG%2FwRZtbyt3nfhFqgpD4OoRlqxR.jpg",
+  "record": "https://m.place.naver.com/place/1693740054/photo",
+  "credit": "네이버 플레이스",
+  "caption": "아트리파라다이스 실내 골프 연습장",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20190924_209/15693003932209cwhY_JPEG/wRZtbyt3nfhFqgpD4OoRlqxR.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n31": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA4MTdfMjEw%2FMDAxNzU1NDAyMjQ3NDE5.lM3FFQWosEs8_JQEkShfuf3y_DhUDqI4AP5qvGk87TYg.MwQBw6DEE9uFehvLc7tRudGoKxW2O69H0WjvKPSIzdAg.PNG%2Fimage.png%23864x864&type=ff192_192",
+  "record": "https://blog.naver.com/moneyforcoffee/223973145961",
+  "credit": "네이버 블로그 · moneyforcoffee",
+  "caption": "대광옥사우나 목욕탕이 있는 건물 전경",
+  "external": true,
+  "width": 192,
+  "height": 192
+ },
+ "n32": {
+  "naver": "https://m.place.naver.com/place/18798113/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fnaverbooking-phinf.pstatic.net%2F20260309_262%2F17730405635595Qj6O_JPEG%2Fimage.jpg",
+  "record": "https://m.place.naver.com/place/18798113/photo",
+  "credit": "네이버 플레이스",
+  "caption": "성지연사우나 간판",
+  "external": true,
+  "fallback": "https://naverbooking-phinf.pstatic.net/20260309_262/17730405635595Qj6O_JPEG/image.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n33": {
+  "naver": "https://m.place.naver.com/place/1643139966/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20200131_67%2F1580441980387WBNDy_JPEG%2FEdIV29a0DtJpI3ivjtu1p6fc.jpg",
+  "record": "https://m.place.naver.com/place/1643139966/photo",
+  "credit": "네이버 플레이스",
+  "caption": "우원사우나 사우나 간판",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20200131_67/1580441980387WBNDy_JPEG/EdIV29a0DtJpI3ivjtu1p6fc.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n36": {
+  "naver": "https://m.place.naver.com/place/1713486460/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20231211_89%2F1702277069800upRaL_JPEG%2Fscaled_Screenshot_20231211_154400_Gallery.jpg",
+  "record": "https://m.place.naver.com/place/1713486460/photo",
+  "credit": "네이버 플레이스",
+  "caption": "세신샵수련 입구 표지",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20231211_89/1702277069800upRaL_JPEG/scaled_Screenshot_20231211_154400_Gallery.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n38": {
+  "naver": "https://m.place.naver.com/place/1051319431/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20261226_139%2F17982720248538EVn8_JPEG%2F01.jpg",
+  "record": "https://m.place.naver.com/place/1051319431/photo",
+  "credit": "네이버 플레이스",
+  "caption": "세신샵슬릭 세신 공간",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20261226_139/17982720248538EVn8_JPEG/01.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n50": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA2MzBfMjMg%2FMDAxNzUxMjM3ODIzNjk0.zK71JCKfyGhRJwEonuZtaHV5jZvmIYpoSwby0JOr4lEg.aK7Y4Zgg3wS14RPOAs-322EB0gX9iRkVlf2U0ZXjs6gg.JPEG%2F900%25A3%25DF20250629%25A3%25DF111743.jpg%23900x675&type=f250_208",
+  "record": "https://blog.naver.com/amusesy/223916791624",
+  "credit": "네이버 블로그 · amusesy",
+  "caption": "카페바뇨 옛 목욕탕을 개조한 카페 내부",
+  "external": true,
+  "width": 250,
+  "height": 208
+ },
+ "n52": {
+  "naver": "https://m.place.naver.com/place/1809557814/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20241221_52%2F17347488593321C22N_JPEG%2FKakaoTalk_20241014_113140684_02.jpg",
+  "record": "https://m.place.naver.com/place/1809557814/photo",
+  "credit": "네이버 플레이스",
+  "caption": "쇼드 강릉의 목조 사우나",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20241221_52/17347488593321C22N_JPEG/KakaoTalk_20241014_113140684_02.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n55": {
+  "naver": "https://m.place.naver.com/place/2028755900/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20250804_269%2F1754301513499gzzbL_JPEG%2FKakaoTalk_20250804_171328873.jpg",
+  "record": "https://m.place.naver.com/place/2028755900/photo",
+  "credit": "네이버 플레이스",
+  "caption": "라운지일렁 카페 내부",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20250804_269/1754301513499gzzbL_JPEG/KakaoTalk_20250804_171328873.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n56": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA0MTFfOTYg%2FMDAxNzc1OTA0Njk1Mzc4.lMAmEDGlGrUfdPHAujKeI1iOdwc5SH65I2EL-kp5jisg.AHzWxIks2hwTEdpKZeUieSQDeVwjfyhRsKQBYMLNJmUg.JPEG%2FIMG%25A3%25DF1279.jpg%23900x1200&type=f250_208",
+  "record": "https://blog.naver.com/uber_flow/224249023463",
+  "credit": "네이버 블로그 · uber_flow",
+  "caption": "부강탕 더플라잉팬 베이커리 카페 입구",
+  "external": true,
+  "width": 250,
+  "height": 208
+ },
+ "n57": {
+  "naver": "https://m.place.naver.com/place/1135498950/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20200318_185%2F1584535540672PtwXp_JPEG%2Fimage.jpg",
+  "record": "https://m.place.naver.com/place/1135498950/photo",
+  "credit": "네이버 플레이스",
+  "caption": "카페목간 옛 목욕탕을 개조한 카페 내부",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20200318_185/1584535540672PtwXp_JPEG/image.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n58": {
+  "naver": "https://m.place.naver.com/place/387404828/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20180308_101%2F1520488040338Bfpfe_PNG%2FVURRDRxrFw1tIa8TVFp8VJPe.png",
+  "record": "https://m.place.naver.com/place/387404828/photo",
+  "credit": "네이버 플레이스",
+  "caption": "동궁스파24시 사우나휘트니스 사우나가 있는 건물 전경",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20180308_101/1520488040338Bfpfe_PNG/VURRDRxrFw1tIa8TVFp8VJPe.png",
+  "width": 640,
+  "height": 380
+ },
+ "n60": {
+  "naver": "https://m.place.naver.com/place/34033453/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20250712_209%2F1752269893194gEqyb_JPEG%2FIMG_7811.jpg",
+  "record": "https://m.place.naver.com/place/34033453/photo",
+  "credit": "네이버 플레이스",
+  "caption": "24시사우나 네이버한방스파 찜질방 내부",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20250712_209/1752269893194gEqyb_JPEG/IMG_7811.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n61": {
+  "naver": "https://m.place.naver.com/place/1681757079/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20240425_174%2F1714014343206uvjWe_JPEG%2F20240419_050905850_iOS.jpg",
+  "record": "https://m.place.naver.com/place/1681757079/photo",
+  "credit": "네이버 플레이스",
+  "caption": "웰니스스파 찜질방 실내 온탕",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20240425_174/1714014343206uvjWe_JPEG/20240419_050905850_iOS.jpg",
+  "width": 640,
+  "height": 380
  }
 };
