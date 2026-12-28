@@ -23758,9 +23758,9 @@ const places = [
   "region": "서울",
   "city": "강남구",
   "address": "서울 강남구 봉은사로 150 (역삼동)",
-  "lat": 37.506361,
-  "lng": 127.031227,
-  "approx": true,
+  "lat": 37.5058727,
+  "lng": 127.0310561,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -23830,9 +23830,9 @@ const places = [
   "region": "경북",
   "city": "문경시",
   "address": "경북 문경시 문경읍 온천2길 24 (문경읍 하리)",
-  "lat": 36.736061,
-  "lng": 128.107448,
-  "approx": true,
+  "lat": 36.7300003,
+  "lng": 128.1091112,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -24100,9 +24100,9 @@ const places = [
   "region": "강원",
   "city": "속초시",
   "address": "강원 속초시 미시령로2983번길 111 1층 (장사동)",
-  "lat": 38.207709,
-  "lng": 128.527824,
-  "approx": true,
+  "lat": 38.2080178,
+  "lng": 128.527575,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -24136,9 +24136,9 @@ const places = [
   "region": "제주",
   "city": "서귀포시",
   "address": "제주 서귀포시 용흥로66번길 158-8 (강정동)",
-  "lat": 33.24695,
-  "lng": 126.48927,
-  "approx": true,
+  "lat": 33.2650251,
+  "lng": 126.4831666,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -24316,9 +24316,9 @@ const places = [
   "region": "서울",
   "city": "광진구",
   "address": "서울 광진구 능동로 90 지하1층 (자양동)",
-  "lat": 37.538387,
-  "lng": 127.070933,
-  "approx": true,
+  "lat": 37.5386303,
+  "lng": 127.0709719,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -24820,9 +24820,9 @@ const places = [
   "region": "경기",
   "city": "하남시",
   "address": "경기 하남시 초광로 169 (초이동)",
-  "lat": 37.542262,
-  "lng": 127.175598,
-  "approx": true,
+  "lat": 37.5354632,
+  "lng": 127.1750984,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -24838,9 +24838,9 @@ const places = [
   "region": "경기",
   "city": "오산시",
   "address": "경기 오산시 오산로198번길 32 영무파라드 지하1층 106호 (원동)",
-  "lat": 37.144761,
-  "lng": 127.072466,
-  "approx": true,
+  "lat": 37.1446048,
+  "lng": 127.0724826,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -24856,9 +24856,9 @@ const places = [
   "region": "충남",
   "city": "천안시",
   "address": "충남 천안시 서북구 성성5로 121 1층 (성성동)",
-  "lat": 36.843871,
-  "lng": 127.124657,
-  "approx": true,
+  "lat": 36.844277,
+  "lng": 127.1354653,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -24874,9 +24874,9 @@ const places = [
   "region": "경기",
   "city": "파주시",
   "address": "경기 파주시 가나무로 143 (금릉동)",
-  "lat": 37.754176,
-  "lng": 126.780614,
-  "approx": true,
+  "lat": 37.7545487,
+  "lng": 126.7813216,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -24892,9 +24892,9 @@ const places = [
   "region": "서울",
   "city": "송파구",
   "address": "서울 송파구 가락로 120 중동빌딩 지하1층 (석촌동)",
-  "lat": 37.504082,
-  "lng": 127.114151,
-  "approx": true,
+  "lat": 37.5015779,
+  "lng": 127.1092607,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -24910,9 +24910,9 @@ const places = [
   "region": "인천",
   "city": "미추홀구",
   "address": "인천 미추홀구 주안중로 25 지하1층 (주안동)",
-  "lat": 37.461137,
-  "lng": 126.682703,
-  "approx": true,
+  "lat": 37.4606203,
+  "lng": 126.6822959,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -24928,9 +24928,9 @@ const places = [
   "region": "서울",
   "city": "중랑구",
   "address": "서울 중랑구 용마산로 623 (신내동)",
-  "lat": 37.606663,
-  "lng": 127.100599,
-  "approx": true,
+  "lat": 37.6066493,
+  "lng": 127.1005709,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -24946,9 +24946,9 @@ const places = [
   "region": "서울",
   "city": "관악구",
   "address": "서울 관악구 쑥고개로 9 엘리젠트오피스텔 1층 비101~비201호 (신림동)",
-  "lat": 37.479784,
-  "lng": 126.945241,
-  "approx": true,
+  "lat": 37.4775574,
+  "lng": 126.9381247,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -24964,9 +24964,9 @@ const places = [
   "region": "충남",
   "city": "아산시",
   "address": "충남 아산시 온천대로 1469 (온천동)",
-  "lat": 36.784465,
-  "lng": 127.112899,
-  "approx": true,
+  "lat": 36.7821804,
+  "lng": 127.0012972,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -24980,11 +24980,11 @@ const places = [
   "type": "sauna",
   "name": "해수워터피아",
   "region": "인천",
-  "city": "서구",
-  "address": "인천 서구 봉수대로 257 (가좌동)",
-  "lat": 37.540563,
-  "lng": 126.663413,
-  "approx": true,
+  "city": "서해구",
+  "address": "인천광역시 서해구 봉수대로 257",
+  "lat": 37.4988215,
+  "lng": 126.6607648,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -25000,9 +25000,9 @@ const places = [
   "region": "서울",
   "city": "송파구",
   "address": "서울 송파구 백제고분로 293 제우빌딩 지하1층-지하4층, 1층 (석촌동)",
-  "lat": 37.502873,
-  "lng": 127.098979,
-  "approx": true,
+  "lat": 37.5028918,
+  "lng": 127.098896,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -25036,9 +25036,9 @@ const places = [
   "region": "강원",
   "city": "평창군",
   "address": "강원 평창군 봉평면 태기로 174 1층 (봉평면 면온리)",
-  "lat": 37.56346,
-  "lng": 128.349785,
-  "approx": true,
+  "lat": 37.5813901,
+  "lng": 128.3273098,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -25054,9 +25054,9 @@ const places = [
   "region": "경남",
   "city": "창녕군",
   "address": "경남 창녕군 부곡면 온천로 594 (부곡면 거문리)",
-  "lat": 35.425837,
-  "lng": 128.649923,
-  "approx": true,
+  "lat": 35.4364735,
+  "lng": 128.5878314,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -25072,9 +25072,9 @@ const places = [
   "region": "전남",
   "city": "화순군",
   "address": "전남 화순군 백아면 옥리길 14-21 (백아면 옥리)",
-  "lat": 35.16389,
-  "lng": 127.13141,
-  "approx": true,
+  "lat": 35.1637998,
+  "lng": 127.0843609,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -25108,9 +25108,9 @@ const places = [
   "region": "서울",
   "city": "종로구",
   "address": "서울 종로구 북촌로1길 24-2 1층 (안국동)",
-  "lat": 37.577397,
-  "lng": 126.984871,
-  "approx": true,
+  "lat": 37.5774552,
+  "lng": 126.9845209,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -25162,9 +25162,9 @@ const places = [
   "region": "서울",
   "city": "마포구",
   "address": "서울 마포구 홍익로5길 32 (서교동)",
-  "lat": 37.553593,
-  "lng": 126.920617,
-  "approx": true,
+  "lat": 37.553745,
+  "lng": 126.9206144,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -25180,9 +25180,9 @@ const places = [
   "region": "서울",
   "city": "중구",
   "address": "서울 중구 세종대로 58 (남대문로4가)",
-  "lat": 37.561377,
-  "lng": 126.97652,
-  "approx": true,
+  "lat": 37.5614903,
+  "lng": 126.9765187,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -25198,9 +25198,9 @@ const places = [
   "region": "경기",
   "city": "남양주시",
   "address": "경기 남양주시 오남읍 진건오남로 692 오남프라자 지하1층 (오남읍 오남리)",
-  "lat": 37.698125,
-  "lng": 127.20279,
-  "approx": true,
+  "lat": 37.6944832,
+  "lng": 127.2140156,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -25216,9 +25216,9 @@ const places = [
   "region": "경기",
   "city": "구리시",
   "address": "경기 구리시 안골로 79 (수택동)",
-  "lat": 37.597319,
-  "lng": 127.137204,
-  "approx": true,
+  "lat": 37.5975321,
+  "lng": 127.1400625,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -25234,9 +25234,9 @@ const places = [
   "region": "경기",
   "city": "안산시",
   "address": "경기 안산시 단원구 아랫솔길 67 1층 (대부남동)",
-  "lat": 37.209345,
-  "lng": 126.546341,
-  "approx": true,
+  "lat": 37.2093283,
+  "lng": 126.5463658,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -25684,9 +25684,9 @@ const places = [
   "region": "대전",
   "city": "유성구",
   "address": "대전 유성구 온천로 81 (봉명동)",
-  "lat": 36.354967,
-  "lng": 127.344751,
-  "approx": true,
+  "lat": 36.3557449,
+  "lng": 127.3484357,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -25738,9 +25738,9 @@ const places = [
   "region": "경기",
   "city": "화성시",
   "address": "경기 화성시 팔탄면 버들로1597번길 5 (팔탄면 월문리)",
-  "lat": 37.150485,
-  "lng": 126.885765,
-  "approx": true,
+  "lat": 37.1145339,
+  "lng": 126.8765974,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -25756,9 +25756,9 @@ const places = [
   "region": "전북",
   "city": "고창군",
   "address": "전북특별자치도 고창군 고창읍 석정2로 207-35 홀론센터 1-2층 (고창읍 석정리)",
-  "lat": 35.433918,
-  "lng": 126.703743,
-  "approx": true,
+  "lat": 35.4318973,
+  "lng": 126.7457352,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -25774,9 +25774,9 @@ const places = [
   "region": "충남",
   "city": "아산시",
   "address": "충남 아산시 온천대로 1459 (온천동)",
-  "lat": 36.74805,
-  "lng": 126.876775,
-  "approx": true,
+  "lat": 36.78347,
+  "lng": 126.9996927,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -25810,9 +25810,9 @@ const places = [
   "region": "전남",
   "city": "나주시",
   "address": "전남 나주시 교동2길 9 (교동)",
-  "lat": 35.034719,
-  "lng": 126.712322,
-  "approx": true,
+  "lat": 35.0335848,
+  "lng": 126.7123769,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -25828,9 +25828,9 @@ const places = [
   "region": "충북",
   "city": "충주시",
   "address": "충북 충주시 수안보면 탑골1길 36 (수안보면 온천리)",
-  "lat": 36.844308,
-  "lng": 127.980979,
-  "approx": true,
+  "lat": 36.8446827,
+  "lng": 127.9805827,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -25846,9 +25846,9 @@ const places = [
   "region": "경북",
   "city": "영주시",
   "address": "경북 영주시 풍기읍 죽령로 1400 (풍기읍 창락리)",
-  "lat": 36.873006,
-  "lng": 128.513396,
-  "approx": true,
+  "lat": 36.8884155,
+  "lng": 128.4791487,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -25864,9 +25864,9 @@ const places = [
   "region": "서울",
   "city": "서초구",
   "address": "서울 서초구 반포대로14길 53 2~12층 (서초동)",
-  "lat": 37.485836,
-  "lng": 127.013143,
-  "approx": true,
+  "lat": 37.4864207,
+  "lng": 127.0138012,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -25882,9 +25882,9 @@ const places = [
   "region": "강원",
   "city": "홍천군",
   "address": "강원특별자치도 홍천군 두촌면 광석로 898-160 (두촌면 괘석리)",
-  "lat": 37.883654,
-  "lng": 128.045851,
-  "approx": true,
+  "lat": 37.8859653,
+  "lng": 128.1186712,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -25918,9 +25918,9 @@ const places = [
   "region": "서울",
   "city": "강남구",
   "address": "서울 강남구 언주로 311 로즈1타워 지하1층 102호 (역삼동)",
-  "lat": 37.486963,
-  "lng": 127.050523,
-  "approx": true,
+  "lat": 37.4953023,
+  "lng": 127.0457716,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -25936,9 +25936,9 @@ const places = [
   "region": "전북",
   "city": "고창군",
   "address": "전북특별자치도 고창군 상하면 상하농원길 6-36 (상하면 용정리)",
-  "lat": 35.44301,
-  "lng": 126.48008,
-  "approx": true,
+  "lat": 35.4452148,
+  "lng": 126.4529023,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -25954,9 +25954,9 @@ const places = [
   "region": "제주",
   "city": "제주시",
   "address": "제주특별자치도 제주시 선사로 34 (삼양이동)",
-  "lat": 33.524487,
-  "lng": 126.586296,
-  "approx": true,
+  "lat": 33.5243691,
+  "lng": 126.5862878,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -25972,9 +25972,9 @@ const places = [
   "region": "경남",
   "city": "거창군",
   "address": "경남 거창군 가조면 온천길 161 (가조면 일부리)",
-  "lat": 35.7029,
-  "lng": 128.02293,
-  "approx": true,
+  "lat": 35.698493,
+  "lng": 128.022912,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -25990,9 +25990,9 @@ const places = [
   "region": "전북",
   "city": "무주군",
   "address": "전북특별자치도 무주군 설천면 만선로 185 (설천면 심곡리)",
-  "lat": 35.893654,
-  "lng": 127.742056,
-  "approx": true,
+  "lat": 35.8931307,
+  "lng": 127.7434495,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -26008,9 +26008,9 @@ const places = [
   "region": "서울",
   "city": "강서구",
   "address": "서울 강서구 방화대로 94 (외발산동)",
-  "lat": 37.54794,
-  "lng": 126.818341,
-  "approx": true,
+  "lat": 37.5471992,
+  "lng": 126.8191229,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -26026,9 +26026,9 @@ const places = [
   "region": "전남",
   "city": "구례군",
   "address": "전남 구례군 산동면 지리산온천로 317 (산동면 대평리)",
-  "lat": 35.309909,
-  "lng": 127.433655,
-  "approx": true,
+  "lat": 35.321885,
+  "lng": 127.4613722,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -26044,9 +26044,9 @@ const places = [
   "region": "서울",
   "city": "강남구",
   "address": "서울 강남구 테헤란로25길 10 (역삼동)",
-  "lat": 37.501287,
-  "lng": 127.0355,
-  "approx": true,
+  "lat": 37.5012691,
+  "lng": 127.0355647,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -26062,9 +26062,9 @@ const places = [
   "region": "서울",
   "city": "성북구",
   "address": "서울 성북구 고려대로13길 10-3 1층 (안암동2가)",
-  "lat": 37.587305,
-  "lng": 127.023912,
-  "approx": true,
+  "lat": 37.5871732,
+  "lng": 127.0236124,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -26080,9 +26080,9 @@ const places = [
   "region": "경남",
   "city": "창원시",
   "address": "경남 창원시 의창구 북면 천주로 1167 (북면 신촌리)",
-  "lat": 35.32664,
-  "lng": 128.602169,
-  "approx": true,
+  "lat": 35.3545731,
+  "lng": 128.6095022,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -26098,9 +26098,9 @@ const places = [
   "region": "강원",
   "city": "삼척시",
   "address": "강원특별자치도 삼척시 가곡면 가곡천로 1510 (가곡면 탕곡리)",
-  "lat": 37.137767,
-  "lng": 129.185381,
-  "approx": true,
+  "lat": 37.1507296,
+  "lng": 129.2062389,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -26134,9 +26134,9 @@ const places = [
   "region": "경기",
   "city": "가평군",
   "address": "경기 가평군 청평면 경춘로 699 (청평면 청평리)",
-  "lat": 37.723131,
-  "lng": 127.406672,
-  "approx": true,
+  "lat": 37.7313035,
+  "lng": 127.4085716,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -26188,9 +26188,9 @@ const places = [
   "region": "충남",
   "city": "아산시",
   "address": "충남 아산시 도고면 도고면로 188 (도고면 기곡리)",
-  "lat": 36.757368,
-  "lng": 126.872383,
-  "approx": true,
+  "lat": 36.7635084,
+  "lng": 126.8845293,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -26224,9 +26224,9 @@ const places = [
   "region": "충남",
   "city": "아산시",
   "address": "충남 아산시 음봉면 아산온천로157번길 67 (음봉면 신수리)",
-  "lat": 36.85954,
-  "lng": 127.04955,
-  "approx": true,
+  "lat": 36.8556847,
+  "lng": 126.9807073,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -26242,9 +26242,9 @@ const places = [
   "region": "경기",
   "city": "화성시",
   "address": "경기 화성시 장안면 황골길 52 (장안면 수촌리)",
-  "lat": 37.07875,
-  "lng": 126.83484,
-  "approx": true,
+  "lat": 37.0931363,
+  "lng": 126.8666232,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -26260,9 +26260,9 @@ const places = [
   "region": "강원",
   "city": "철원군",
   "address": "강원특별자치도 철원군 동송읍 태봉로 1799-22 (동송읍 장흥리)",
-  "lat": 38.217436,
-  "lng": 127.234991,
-  "approx": true,
+  "lat": 38.1863029,
+  "lng": 127.2897769,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -26278,9 +26278,9 @@ const places = [
   "region": "경기",
   "city": "파주시",
   "address": "경기 파주시 법원읍 사임당로 674 (법원읍 가야리)",
-  "lat": 37.855101,
-  "lng": 126.849848,
-  "approx": true,
+  "lat": 37.8512074,
+  "lng": 126.8566232,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -26314,9 +26314,9 @@ const places = [
   "region": "경기",
   "city": "김포시",
   "address": "경기 김포시 대곶면 약암로 965-7 (대곶면 약암리)",
-  "lat": 37.623451,
-  "lng": 126.555968,
-  "approx": true,
+  "lat": 37.6384664,
+  "lng": 126.5518764,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -26368,9 +26368,9 @@ const places = [
   "region": "충북",
   "city": "진천군",
   "address": "충북 진천군 진천읍 포석길 17 (진천읍 벽암리)",
-  "lat": 36.857318,
-  "lng": 127.437595,
-  "approx": true,
+  "lat": 36.8579892,
+  "lng": 127.4377605,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -26386,9 +26386,9 @@ const places = [
   "region": "부산",
   "city": "기장군",
   "address": "부산 기장군 장안읍 장안로 38 (장안읍 기룡리)",
-  "lat": 35.35768,
-  "lng": 129.250516,
-  "approx": true,
+  "lat": 35.3433513,
+  "lng": 129.2533175,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -26404,9 +26404,9 @@ const places = [
   "region": "경북",
   "city": "영천시",
   "address": "경북 영천시 사일로 458-64 (사일온천) (서산동)",
-  "lat": 35.945474,
-  "lng": 128.863934,
-  "approx": true,
+  "lat": 35.9734215,
+  "lng": 128.8705566,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -26440,9 +26440,9 @@ const places = [
   "region": "충남",
   "city": "예산군",
   "address": "충남 예산군 삽교읍 수암산로 210 (삽교읍 신리)",
-  "lat": 36.687991,
-  "lng": 126.739373,
-  "approx": true,
+  "lat": 36.6856839,
+  "lng": 126.6706517,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -26458,9 +26458,9 @@ const places = [
   "region": "경기",
   "city": "시흥시",
   "address": "경기 시흥시 서울대학로264번길 26-16 해든메칼센타 3층 301~303호 (배곧동)",
-  "lat": 37.368392,
-  "lng": 126.72676,
-  "approx": true,
+  "lat": 37.3669445,
+  "lng": 126.7256641,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -26476,9 +26476,9 @@ const places = [
   "region": "경북",
   "city": "울진군",
   "address": "경북 울진군 북면 덕구온천로 529 1-2층 (북면 덕구리)",
-  "lat": 37.079927,
-  "lng": 129.279791,
-  "approx": true,
+  "lat": 37.0829326,
+  "lng": 129.320598,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -26494,9 +26494,9 @@ const places = [
   "region": "충북",
   "city": "청주시",
   "address": "충북 청주시 흥덕구 복대로175번길 9-2 (복대동)",
-  "lat": 36.632184,
-  "lng": 127.439759,
-  "approx": true,
+  "lat": 36.6320654,
+  "lng": 127.44005,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -26512,9 +26512,9 @@ const places = [
   "region": "경기",
   "city": "하남시",
   "address": "경기 하남시 미사대로 410 오벨리스크 지하1층 (망월동)",
-  "lat": 37.578201,
-  "lng": 127.176591,
-  "approx": true,
+  "lat": 37.5670367,
+  "lng": 127.197075,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -26530,9 +26530,9 @@ const places = [
   "region": "서울",
   "city": "중랑구",
   "address": "서울 중랑구 중랑역로 4 (중화동)",
-  "lat": 37.594705,
-  "lng": 127.077332,
-  "approx": true,
+  "lat": 37.5946714,
+  "lng": 127.0771597,
+  "approx": false,
   "tags": [
    "고독한사우너 지도"
   ],
@@ -27593,10 +27593,10 @@ const places = [
   "name": "TOVA",
   "region": "서울",
   "city": "서초구",
-  "address": "서울특별시 서울 서초구",
-  "lat": 37.4835,
-  "lng": 127.0322,
-  "approx": true,
+  "address": "서울특별시 서초구 방배로22길 20 1층",
+  "lat": 37.4863214,
+  "lng": 126.9959124,
+  "approx": false,
   "tags": [
    "고독한사우너 기록",
    "별점 5"
@@ -27631,10 +27631,10 @@ const places = [
   "name": "신사 시수하우스",
   "region": "서울",
   "city": "강남구",
-  "address": "서울특별시 서울 강남구 신사",
-  "lat": 37.521016,
-  "lng": 127.025277,
-  "approx": true,
+  "address": "서울특별시 강남구 논현로155길 37 1F",
+  "lat": 37.5210152,
+  "lng": 127.0252904,
+  "approx": false,
   "tags": [
    "고독한사우너 기록",
    "별점 5"
@@ -27649,11 +27649,11 @@ const places = [
   "type": "sauna",
   "name": "파주 네이처스파",
   "region": "경기",
-  "city": "",
-  "address": "경기도 파주",
-  "lat": 37.815058,
-  "lng": 126.792428,
-  "approx": true,
+  "city": "파주시",
+  "address": "경기 파주시 교하로 677-20",
+  "lat": 37.7089364,
+  "lng": 126.7043262,
+  "approx": false,
   "tags": [
    "고독한사우너 기록",
    "별점 5"
@@ -27668,11 +27668,11 @@ const places = [
   "type": "sauna",
   "name": "Blue Ocean Wellness Spa (블루오션 웰니스 스파)",
   "region": "인천",
-  "city": "중구",
-  "address": "인천광역시 중구 영종도",
-  "lat": 37.477541,
-  "lng": 126.469704,
-  "approx": true,
+  "city": "영종구",
+  "address": "인천광역시 영종구 자연대로 7 2층 201호",
+  "lat": 37.4864636,
+  "lng": 126.5624824,
+  "approx": false,
   "tags": [
    "고독한사우너 기록",
    "별점 4"
@@ -27688,10 +27688,10 @@ const places = [
   "name": "KT&G 스포테라",
   "region": "서울",
   "city": "강남구",
-  "address": "서울특별시 서울 강남구",
-  "lat": 37.5177,
-  "lng": 127.0473,
-  "approx": true,
+  "address": "서울특별시 강남구 영동대로 416 케이티앤지타워 지하2층",
+  "lat": 37.5065841,
+  "lng": 127.0653267,
+  "approx": false,
   "tags": [
    "고독한사우너 기록",
    "별점 4"
@@ -27706,11 +27706,11 @@ const places = [
   "type": "sauna",
   "name": "광명솔로사우나레포",
   "region": "경기",
-  "city": "",
-  "address": "경기도",
-  "lat": 37.386656,
-  "lng": 127.120124,
-  "approx": true,
+  "city": "광명시",
+  "address": "경기도 광명시 일직로 22 효성 해링턴타워 더퍼스트 309호",
+  "lat": 37.4222701,
+  "lng": 126.8839949,
+  "approx": false,
   "tags": [
    "고독한사우너 기록",
    "별점 4"
@@ -27744,11 +27744,11 @@ const places = [
   "type": "sauna",
   "name": "노량진솔로사우나레포",
   "region": "서울",
-  "city": "",
-  "address": "서울특별시",
-  "lat": 37.554555,
-  "lng": 126.970779,
-  "approx": true,
+  "city": "동작구",
+  "address": "서울특별시 동작구 노들로2길 7 노량진드림스퀘어 A동 206호",
+  "lat": 37.5142424,
+  "lng": 126.9393186,
+  "approx": false,
   "tags": [
    "고독한사우너 기록",
    "별점 4"
@@ -27763,11 +27763,11 @@ const places = [
   "type": "sauna",
   "name": "동묘 황금스파",
   "region": "서울",
-  "city": "",
-  "address": "서울특별시 서울 동묘",
-  "lat": 37.573043,
-  "lng": 127.018278,
-  "approx": true,
+  "city": "중구",
+  "address": "서울 중구 청계천로 400 롯데캐슬베네치아 지하 2층",
+  "lat": 37.570978,
+  "lng": 127.021434,
+  "approx": false,
   "tags": [
    "고독한사우너 기록",
    "별점 4"
@@ -27782,11 +27782,11 @@ const places = [
   "type": "sauna",
   "name": "동묘스파렉스",
   "region": "서울",
-  "city": "",
-  "address": "서울특별시",
-  "lat": 37.554555,
-  "lng": 126.970779,
-  "approx": true,
+  "city": "종로구",
+  "address": "서울특별시 종로구 지봉로 19 13층",
+  "lat": 37.5717317,
+  "lng": 127.0152465,
+  "approx": false,
   "tags": [
    "고독한사우너 기록",
    "별점 4"
@@ -27801,11 +27801,11 @@ const places = [
   "type": "sauna",
   "name": "보광동 보석한증막",
   "region": "서울",
-  "city": "",
-  "address": "서울특별시 서울 보광동",
-  "lat": 37.526711,
-  "lng": 127.000216,
-  "approx": true,
+  "city": "용산구",
+  "address": "서울특별시 용산구 보광로 63 지하1층 보석한증막",
+  "lat": 37.5292632,
+  "lng": 126.9976639,
+  "approx": false,
   "tags": [
    "고독한사우너 기록",
    "별점 4"
@@ -27820,11 +27820,11 @@ const places = [
   "type": "sauna",
   "name": "보광동 신호사우나",
   "region": "서울",
-  "city": "",
-  "address": "서울특별시 서울 보광동",
-  "lat": 37.526711,
-  "lng": 127.000216,
-  "approx": true,
+  "city": "용산구",
+  "address": "서울특별시 용산구 장문로 98-1 1층",
+  "lat": 37.5260431,
+  "lng": 127.0006091,
+  "approx": false,
   "tags": [
    "고독한사우너 기록",
    "별점 4"
@@ -27839,11 +27839,11 @@ const places = [
   "type": "sauna",
   "name": "삼호궁전",
   "region": "서울",
-  "city": "",
-  "address": "서울특별시",
-  "lat": 37.477605,
-  "lng": 127.044334,
-  "approx": true,
+  "city": "서초구",
+  "address": "서울특별시 서초구 논현로 87",
+  "lat": 37.4775719,
+  "lng": 127.0442278,
+  "approx": false,
   "tags": [
    "고독한사우너 기록",
    "별점 4"
@@ -27915,11 +27915,11 @@ const places = [
   "type": "sauna",
   "name": "충정로 미소사우나",
   "region": "서울",
-  "city": "",
-  "address": "서울특별시 서울 충정로",
-  "lat": 37.559433,
-  "lng": 126.963827,
-  "approx": true,
+  "city": "서대문구",
+  "address": "서울특별시 서대문구 서소문로 45 B101호",
+  "lat": 37.5612832,
+  "lng": 126.9662106,
+  "approx": false,
   "tags": [
    "고독한사우너 기록",
    "별점 4"
@@ -27934,11 +27934,11 @@ const places = [
   "type": "sauna",
   "name": "하이렉스파 화랑대",
   "region": "서울",
-  "city": "",
-  "address": "서울특별시 서울 화랑대역",
-  "lat": 37.619784,
-  "lng": 127.083712,
-  "approx": true,
+  "city": "노원구",
+  "address": "서울특별시 노원구 노원로1길 67 대덕프라자 4·5층",
+  "lat": 37.62081,
+  "lng": 127.0836,
+  "approx": false,
   "tags": [
    "고독한사우너 기록",
    "별점 4"
@@ -27953,11 +27953,11 @@ const places = [
   "type": "sauna",
   "name": "Boost Immunity Sauna",
   "region": "경기",
-  "city": "",
-  "address": "경기도 가평",
-  "lat": 37.814518,
-  "lng": 127.510762,
-  "approx": true,
+  "city": "가평군",
+  "address": "경기 가평군 청평면 신청평로 102",
+  "lat": 37.727818,
+  "lng": 127.407797,
+  "approx": false,
   "tags": [
    "고독한사우너 기록",
    "별점 3"
@@ -27972,11 +27972,11 @@ const places = [
   "type": "sauna",
   "name": "Spa Lei (스파레이)",
   "region": "서울",
-  "city": "",
-  "address": "서울특별시 서울 신사역 인근",
-  "lat": 37.558948,
-  "lng": 126.837174,
-  "approx": true,
+  "city": "서초구",
+  "address": "서울특별시 서초구 강남대로107길 5 크레신빌딩",
+  "lat": 37.5181498,
+  "lng": 127.0181435,
+  "approx": false,
   "tags": [
    "고독한사우너 기록",
    "별점 3"
@@ -28030,10 +28030,10 @@ const places = [
   "name": "면목동 한신사우나",
   "region": "서울",
   "city": "중랑구",
-  "address": "서울특별시 서울 중랑구",
-  "lat": 37.6063,
-  "lng": 127.093,
-  "approx": true,
+  "address": "서울특별시 중랑구 동일로101길 63 면목한신아파트",
+  "lat": 37.5886197,
+  "lng": 127.07642,
+  "approx": false,
   "tags": [
    "고독한사우너 기록",
    "별점 3"
@@ -28124,11 +28124,11 @@ const places = [
   "type": "sauna",
   "name": "신라스테이 이호테우",
   "region": "제주",
-  "city": "",
-  "address": "제주특별자치도",
-  "lat": 33.492822,
-  "lng": 126.423068,
-  "approx": true,
+  "city": "제주시",
+  "address": "제주 제주시 연대마을길 76",
+  "lat": 33.4925294,
+  "lng": 126.4226218,
+  "approx": false,
   "tags": [
    "고독한사우너 기록",
    "별점 3"
@@ -28409,10 +28409,10 @@ const places = [
   "name": "솔샘온천",
   "region": "경북",
   "city": "청송군",
-  "address": "경북 청송군 소노벨 청송 (상세주소 확인 필요)",
-  "lat": 36.4358,
-  "lng": 129.0571,
-  "approx": true,
+  "address": "경북 청송군 주왕산면 소노로 38 소노벨 청송 지하 3층",
+  "lat": 36.377006,
+  "lng": 129.109885,
+  "approx": false,
   "tags": [
    "온천"
   ],

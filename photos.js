@@ -7280,5 +7280,197 @@ const photos = {
   "fallback": "https://naverbooking-phinf.pstatic.net/20240515_114/1715760320539c0yab_JPEG/%BF%C2%C3%B5_%C1%A4%B9%AE.jpg",
   "width": 640,
   "height": 380
+ },
+ "n63": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA4MjhfMjA2%2FMDAxNzg3OTE1MDMwNDIy.1KoXiUiVdKnH1F8Js-5mApBnOsAeuEAjezbk2Bqr_zYg.VXYyoPDI_8m4PQERn5_dYwZKhOoqLsp7LShwWujcp2kg.JPEG%2F900_20260828_183541.jpg%23900x507&type=f250_208",
+  "record": "https://blog.naver.com/sur_lee_/224393526922",
+  "credit": "네이버 블로그 · sur_lee_",
+  "caption": "일광사우나 건물 입구",
+  "external": true,
+  "width": 250,
+  "height": 208
+ },
+ "n65": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMzBfNDcg%2FMDAxNzk2MDIyMzg3MTc3.-kN9c1ndy6EQ8b9inZjAwxC201hRVOxYyZb6IchAiRog.1Nj2r-XgfPX7Xi3yHIwr3CAG3rfFhnpRWTzNjAkTJnEg.JPEG%2FIMG_5922.jpeg%234032x3024&type=f250_208",
+  "record": "https://blog.naver.com/redone0324/224498395364",
+  "credit": "네이버 블로그 · redone0324",
+  "caption": "지앤지스파 실내 놀이 공간",
+  "external": true,
+  "width": 250,
+  "height": 208
+ },
+ "n67": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMTFfMjU4%2FMDAxNzk0MzQzMDExODU3.anLhAyJYjYD4kI83urliUGmJTjtfPn1CSn1g01nzg-cg.JPQhqoZ52pznwABya8fT8c_GoBdsRjGHmLDVspxr4vog.JPEG%2FIMG%25A3%25DF6929.jpg%23900x1200&type=f250_208",
+  "record": "https://blog.naver.com/bom_lynx/224472475999",
+  "credit": "네이버 블로그 · bom_lynx",
+  "caption": "신성불가마사우나 건물 간판",
+  "external": true,
+  "width": 250,
+  "height": 208
+ },
+ "n68": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMDVfODgg%2FMDAxNzkzODgyODE1NDk0.u3SJoWt5Y0rYSWMfUAEbU5DaFPoCL1QRb36UwnRDaN0g.TjJQ2i5QRG-0wheYlsLzY0pVWANYDz0oSGUb03PdBlMg.JPEG%2F900_20261101_155909.jpg%23900x675&type=f250_208",
+  "record": "https://blog.naver.com/hatton_mm/224515238213",
+  "credit": "네이버 블로그 · hatton_mm",
+  "caption": "천지연불한증막스파월드 찜질방 입구",
+  "external": true,
+  "width": 250,
+  "height": 208
+ },
+ "n69": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMjRfMTUg%2FMDAxNzk4MDk3MTk3NDc5.Jh_cBHRlV14a0SNB3MvYQkSmLqNwk1YIna_yeooEttkg.sM-oTFc3YNo6ZLcLZfyUOEZAXPYQnUlD_XFKY0y_JoQg.JPEG%2F20260128_170918%25280%2529.jpg%233990x2992&type=f250_208",
+  "record": "https://blog.naver.com/lee_karam65/224529909975",
+  "credit": "네이버 블로그 · lee_karam65",
+  "caption": "쑥고개사우나 24시찜질방 사우나 입구 표지",
+  "external": true,
+  "width": 250,
+  "height": 208
+ },
+ "n118": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMjVfODEg%2FMDAxNzk4MTc4MTA4MjMy.-4y2OASMllogBZv0SafbChmYjqTn_ICxX7tOWRMdnwMg.YKEbSM9Qs1Jr6_b6ozJbPj8j879_tE5BQnFny15zPycg.JPEG%2F900_20261225_125949.jpg%23900x1599&type=f250_208",
+  "record": "https://blog.naver.com/seongjae1222/224530455842",
+  "credit": "네이버 블로그 · seongjae1222",
+  "caption": "계룡스파텔 호텔 전경",
+  "external": true,
+  "width": 250,
+  "height": 208
+ },
+ "n127": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMTdfMTQz%2FMDAxNzk0OTI2OTIyNjA1.HyXxx7U8GDemF7F3m1uOzr5G1aUxu3VjyAVnWNgO5AEg.zx8Qns72VsF1Rl-3gMUBJACtw8OLyN2Q33LendT0J6cg.JPEG%2F900_20261116_152336.jpg%23900x1200&type=f250_208",
+  "record": "https://blog.naver.com/jjany_trip/224528155421",
+  "credit": "네이버 블로그 · jjany_trip",
+  "caption": "온양관광호텔 대온천탕 입구",
+  "external": true,
+  "width": 250,
+  "height": 208
+ },
+ "n132": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEwMjVfNTUg%2FMDAxNzkyOTA1ODAyOTg4.XH72ovV9tmB99rhV0bTSZaphwps4p0ReSlG95pDpqIkg.iEuWbY6MkBq7Xr_4GBDkF8v81JdBqOdgXu7UpHO4rvgg.JPEG%2FIMG%25A3%25DF4773.jpg%23900x676&type=f250_208",
+  "record": "https://blog.naver.com/wldbs980608/224453098450",
+  "credit": "네이버 블로그 · wldbs980608",
+  "caption": "스테이서문 한옥의 야경",
+  "external": true,
+  "width": 250,
+  "height": 208
+ },
+ "n133": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMjNfMTk0%2FMDAxNzk4MDI1MjMyMjY5.3pL51A_XiV5V2jo8UwXLC21_6pleG8nlRmlv32qYIUcg.k9WCqpmYv3K_O27dLcujg4Uuy6H3AZ7w9cI8SiNdG00g.JPEG%2Foutput%25A3%25DF3146773693.jpg%23900x1200&type=f250_208",
+  "record": "https://blog.naver.com/apple_poison/224528458934",
+  "credit": "네이버 블로그 · apple_poison",
+  "caption": "수안보파크호텔 호텔 정문",
+  "external": true,
+  "width": 250,
+  "height": 208
+ },
+ "n138": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA4MTBfMTYy%2FMDAxNzg2MzM4MzE2MjUx.S_seR6mIjNGEwGSukijYoJYZE7bpiJg2Xodw-c54_y8g.q7BInjBFWPylBZ401nA_fU2si87MgAKIKmLRxSKaTSAg.JPEG%2FKakaoTalk_20260809_142449893_02.jpg%233000x4000&type=f250_208",
+  "record": "https://blog.naver.com/ji2river/224373945142",
+  "credit": "네이버 블로그 · ji2river",
+  "caption": "세신샵 스파 헤움 매장 표지",
+  "external": true,
+  "width": 250,
+  "height": 208
+ },
+ "n141": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTVfMjY3%2FMDAxNzk3MzMyNjYxMDUz.i9EYSbt4wVd0TUL0dNZdU-1wLgsYV_Occ3MQD-ejJ38g.sKT3_cl3C7xtpqvSA-Typ6YWpDRs6HQRDksk8BtFElYg.JPEG%2F20261214_170257.jpg%234000x3000&type=f250_208",
+  "record": "https://blog.naver.com/travelgeo/224517551738",
+  "credit": "네이버 블로그 · travelgeo",
+  "caption": "백두산천지온천 족욕장 입구",
+  "external": true,
+  "width": 250,
+  "height": 208
+ },
+ "n149": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA2MzBfMiAg%2FMDAxNzgyODAyNTU2Nzc4.6Vq0MIhC-8ZkMT9EncYH9A2iM_67lNrULIsBuUnZsZgg.3TH6mZN241gvH-HsfFmnlFrrELfNkIM8CooorkH8QCog.JPEG%2Foutput%25A3%25DF3350508077.jpg%23900x900&type=f250_208",
+  "record": "https://blog.naver.com/dbwldus1511/224331885963",
+  "credit": "네이버 블로그 · dbwldus1511",
+  "caption": "1인 세신샵 단오풍정 안암 본점 매장 입구",
+  "external": true,
+  "width": 250,
+  "height": 208
+ },
+ "n164": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMTlfOTkg%2FMDAxNzk3NjgxMTgxNTE4._eAuXl3buVBNwGdLe7f2f1wB7koaY5i3-EFmPo6fpP0g.jZGOUaMKioMo71f1z2pH2Hx8a35warzKLqKASWQa_5Eg.JPEG%2FIMG%25A3%25DF6999.jpg%23900x1200&type=f250_208",
+  "record": "https://blog.naver.com/j_o-y/224523153829",
+  "credit": "네이버 블로그 · j_o-y",
+  "caption": "파주가야랜드 사우나 안내 데스크",
+  "external": true,
+  "width": 250,
+  "height": 208
+ },
+ "n179": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEwMDdfMjI4%2FMDAxNzkxMzI1ODMxNjYz.BSfBmtYTSkapE6lHTho7gHxhq00ES6RaiqMzSIqmGdMg.wO8OaW7SwBllZl_TL8Wzu6RxIYm1f6eakGHg7m-wP8sg.JPEG%2F%25BD%25E6%25B3%25D7%25C0%25CF_%25281%2529.jpg%234284x4284&type=f250_208",
+  "record": "https://blog.naver.com/pang_doo/224433708080",
+  "credit": "네이버 블로그 · pang_doo",
+  "caption": "워터캐슬 하남미사점 신발 보관함",
+  "external": true,
+  "width": 250,
+  "height": 208
+ },
+ "n144": {
+  "naver": "https://m.place.naver.com/place/12219887/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fnaverbooking-phinf.pstatic.net%2F20240418_275%2F1713430000882IqKfu_JPEG%2FExterior_%25288%2529_%25B7%25CE%25B0%25ED_%25C3%25DF%25B0%25A1.jpg",
+  "record": "https://m.place.naver.com/place/12219887/photo",
+  "credit": "네이버 플레이스",
+  "caption": "메이필드호텔 서울 호텔 야경",
+  "external": true,
+  "fallback": "https://naverbooking-phinf.pstatic.net/20240418_275/1713430000882IqKfu_JPEG/Exterior_%288%29_%B7%CE%B0%ED_%C3%DF%B0%A1.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n174": {
+  "naver": "https://m.place.naver.com/place/37604245/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20231123_38%2F1700729434395nXwaQ_JPEG%2FP20230825_141833589_C417AC9F-DA6A-43A1-8189-9C4D582F9DD2.JPG",
+  "record": "https://m.place.naver.com/place/37604245/photo",
+  "credit": "네이버 플레이스",
+  "caption": "세심천온천호텔 객실",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20231123_38/1700729434395nXwaQ_JPEG/P20230825_141833589_C417AC9F-DA6A-43A1-8189-9C4D582F9DD2.JPG",
+  "width": 640,
+  "height": 380
+ },
+ "n175": {
+  "naver": "https://m.place.naver.com/place/1493978969/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20200203_185%2F1580709646158Kkdr7_JPEG%2FWGg7aSSZqRxL7iroQXTDTuP3.JPG.jpg",
+  "record": "https://m.place.naver.com/place/1493978969/photo",
+  "credit": "네이버 플레이스",
+  "caption": "유레카스파 창가 욕조",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20200203_185/1580709646158Kkdr7_JPEG/WGg7aSSZqRxL7iroQXTDTuP3.JPG.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n176": {
+  "naver": "https://m.place.naver.com/place/15655516/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20200521_169%2F15900685117308od2p_JPEG%2FK9D15PEBzbTWDfBM8b46Duh2.jpg",
+  "record": "https://m.place.naver.com/place/15655516/photo",
+  "credit": "네이버 플레이스",
+  "caption": "덕구유황원탕 진입로",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20200521_169/15900685117308od2p_JPEG/K9D15PEBzbTWDfBM8b46Duh2.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n177": {
+  "naver": "https://m.place.naver.com/place/32194736/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20220516_171%2F16526618800312UHiT_JPEG%2F20220512_190315.jpg",
+  "record": "https://m.place.naver.com/place/32194736/photo",
+  "credit": "네이버 플레이스",
+  "caption": "거북목욕탕 목욕탕 입구",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20220516_171/16526618800312UHiT_JPEG/20220512_190315.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n181": {
+  "naver": "https://m.place.naver.com/place/18883703/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20200413_74%2F1586747621449nbr3z_JPEG%2FX1T7UEbbvEg1ZErT7XB9GVFF.jpeg.jpg",
+  "record": "https://m.place.naver.com/place/18883703/photo",
+  "credit": "네이버 플레이스",
+  "caption": "우정사우나 사우나 입구",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20200413_74/1586747621449nbr3z_JPEG/X1T7UEbbvEg1ZErT7XB9GVFF.jpeg.jpg",
+  "width": 640,
+  "height": 380
  }
 };
