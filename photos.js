@@ -6630,5 +6630,215 @@ const photos = {
   "external": true,
   "record": "https://hotspring.or.kr/info/hotspring_pop.php?nmno=725",
   "fallback": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20180914_151%2F1536905155485XprPi_PNG%2FHXkRLeFY1AfHMIElp4guPXaw.PNG.png"
+ },
+ "n72": {
+  "naver": "https://m.place.naver.com/place/1833249762/photo",
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjAyMDVfMTQg%2FMDAxNzcwMjk4Njk2NjAw.V0iLbmXzva0Pcd8ljHBCmni--5mTOOdwBX2ZZj2MZfog._qQTZZ3mrKla-8yaXAzWJaAFJJF8BwUpPUNjmi7bxqcg.JPEG%2FIMG%25A3%25DF20260205%25A3%25DF162625.jpg%23886x665&type=f250_208",
+  "record": "https://blog.naver.com/bl85219/224173980973",
+  "credit": "네이버 블로그 · bl85219",
+  "caption": "해수야놀자 광성해수워터피아 안내 데스크",
+  "width": 250,
+  "height": 208,
+  "external": true
+ },
+ "n254": {
+  "gallery": "https://tova.seoul.kr/",
+  "galleryLabel": "공식 시설 사진",
+  "record": "https://tova.seoul.kr/",
+  "caption": "토바 바스하우스 입구",
+  "credit": "토바 바스하우스",
+  "width": 1365,
+  "height": 2048,
+  "external": true,
+  "file": "https://tova.seoul.kr/assets/hero-storefront.jpg"
+ },
+ "n256": {
+  "naver": "https://m.place.naver.com/place/2072507600/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20260630_3%2F1782802677766RgWvM_JPEG%2FMM_00056.jpg",
+  "record": "https://m.place.naver.com/place/2072507600/photo",
+  "credit": "네이버 플레이스",
+  "caption": "시수하우스 시설 사진",
+  "width": 640,
+  "height": 380,
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20260630_3/1782802677766RgWvM_JPEG/MM_00056.jpg"
+ },
+ "n257": {
+  "gallery": "https://www.instagram.com/naturespa",
+  "galleryLabel": "공식 인스타그램",
+  "naver": "https://m.place.naver.com/place/1222777922/photo",
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMDRfMjEy%2FMDAxNzk2MzM5NTIxMTEy.ha6GJRD2QsIJW-xZSYsr0sHur-4FK_oNqklApQreUncg.y8Qefwu_Hg8QXKQW_6jNg8OPndpX6tEwd2kJ_fGMCSYg.JPEG%2F900_1796339520401.jpg%23900x1086&type=f250_208",
+  "record": "https://blog.naver.com/ksjae0207/224503533686",
+  "credit": "네이버 블로그 · ksjae0207",
+  "caption": "네이처스파 건물 외관",
+  "width": 250,
+  "height": 208,
+  "external": true
+ },
+ "n258": {
+  "gallery": "https://www.blueoceanhotel.co.kr/facilities/4",
+  "galleryLabel": "공식 시설 사진",
+  "record": "https://www.onthetour.co.kr/news/articleView.html?idxno=6575",
+  "caption": "블루오션 웰니스 스파의 창가 온탕",
+  "credit": "온더투어",
+  "width": 1280,
+  "height": 721,
+  "external": true,
+  "file": "https://cdn.onthetour.co.kr/news/photo/202612/6575_11695_4530.png"
+ },
+ "n259": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMjNfMjk2%2FMDAxNzk1MzkyNTY1MDE3.43G8amexPUDPNxlaK6Y3xZ5CrOqw6YO_INJZtCpu1OQg.tp_oQ-dkE34CiwOToay1PjInhXPjVadT1yu50qhXrVAg.JPEG%2FIMG%25A3%25DF5427.jpg%23900x1200&type=f250_208",
+  "record": "https://blog.naver.com/sslove_97/224499758297",
+  "credit": "네이버 블로그 · sslove_97",
+  "caption": "스포테라 로비",
+  "width": 250,
+  "height": 208,
+  "external": true
+ },
+ "n260": {
+  "gallery": "https://www.daangn.com/kr/local-profile/%EC%86%94%EB%A1%9C%EC%82%AC%EC%9A%B0%EB%82%98%EB%A0%88%ED%8F%AC-fysbchjygbkq/",
+  "galleryLabel": "당근 업체 사진",
+  "naver": "https://m.place.naver.com/place/1337107366/photo",
+  "record": "https://www.daangn.com/kr/local-profile/%EC%86%94%EB%A1%9C%EC%82%AC%EC%9A%B0%EB%82%98%EB%A0%88%ED%8F%AC-fysbchjygbkq/",
+  "caption": "솔로사우나 레포 광명점의 실내 입구",
+  "credit": "솔로사우나 레포 광명점 · 당근",
+  "width": 1440,
+  "height": 960,
+  "external": true,
+  "file": "https://dnvefa72aowie.cloudfront.net/businessPlatform/bizPlatform/profile/center_biz_10677080/1693896747195/b966566166530d0eaa8340b945ef19eb7eeb259a2f4f0fb0538bb5bf801c2cea.jpeg?q=95&s=1440x1440&t=inside&service=business-profile"
+ },
+ "n262": {
+  "naver": "https://m.place.naver.com/place/1546278372/photo",
+  "record": "https://www.daangn.com/kr/local-profile/%EC%86%94%EB%A1%9C%EC%82%AC%EC%9A%B0%EB%82%98%EB%A0%88%ED%8F%AC-%EB%85%B8%EB%9F%89%EC%A7%84%EC%A0%90-kmkc5iebuf76/",
+  "caption": "솔로사우나 레포 노량진점의 사우나실",
+  "credit": "솔로사우나 레포 노량진점 · 당근",
+  "width": 1080,
+  "height": 1440,
+  "external": true,
+  "file": "https://img.kr.gcp-karroter.net/businessPlatform/bizPlatform/profile/center_biz_1558174/1725410353754/8cb68b42c4654358ec5d24002c58af6e5d1d4e44895918472e24c5c45ba3c4f4.jpeg?q=95&s=1440x1440&t=inside&service=business-profile",
+  "fallback": "https://ldb-phinf.pstatic.net/20240910_63/1725952783809sf38C_JPEG/SXT56276.jpg"
+ },
+ "n263": {
+  "gallery": "https://www.goldspa11.com/",
+  "galleryLabel": "공식 홈페이지",
+  "record": "https://mom-mom.net/travel/places/66ab48346b0594bd5754ffca",
+  "caption": "황금스파의 이집트풍 찜질방 입구",
+  "credit": "맘맘",
+  "width": 1080,
+  "height": 1440,
+  "external": true,
+  "file": "https://image.mom-mom.net/eyJidWNrZXQiOiJtb21tb20tbW9tc3RvdWNoIiwia2V5IjoicGxhY2VzLzY2YTZlYmY4YmYzMDM5YjUxOWU2OGZkMC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEwODAsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZX0sInRvRm9ybWF0Ijoid2VicCIsIndlYnAiOnsicXVhbGl0eSI6NzV9LCJyb3RhdGUiOm51bGx9fQ==",
+  "fallback": "https://ldb-phinf.pstatic.net/20180803_143/1533284946949v9jh9_JPEG/ztKkcE8CVIoERWpm0iidgBe4.jpg"
+ },
+ "n264": {
+  "file": "https://blogthumb.pstatic.net/MjAyNTAyMDlfMTgx/MDAxNzM5MDk4ODM4MjY2.VCi0zxIvuMaTYz1laqIeuDQSszP4GPiRH8vo63rIrVEg.LarSti2KpN_9hm-NgKhnrFpJL8Of4-kg1Rx569B0Bpwg.JPEG/IMG_1302.JPG?type=w2",
+  "record": "https://m.blog.naver.com/gold_g0704/223755194104",
+  "credit": "네이버 블로그 · gold_g0704",
+  "caption": "스파렉스 동묘 실내 시설",
+  "width": 743,
+  "height": 991,
+  "external": true
+ },
+ "n265": {
+  "file": "https://img.kr.gcp-karroter.net/business/bizPlatform/profile/12694508/1753686622476/OTE4ZGU4NjgyMTVkNjBhMDM2ZjAyNzVlNTIwM2E2ZjFiMzEzNjFiOTA1ZDZiMmViOTg5ZTM4NTkxYjE3OWM3YV8wLmpwZWc=.jpeg?q=95&s=1200x630&t=cover&service=business-profile",
+  "caption": "용산 보석한증막 입구의 한증막 표지",
+  "credit": "보석한증막 · 당근",
+  "width": 1200,
+  "height": 630,
+  "external": true,
+  "record": "https://www.daangn.com/kr/local-profile/%EB%B3%B4%EC%84%9D%ED%95%9C%EC%A6%9D%EB%A7%89-rj3ddqs4284n/"
+ },
+ "n266": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEyMDhfMTI3%2FMDAxNzk2NzM1NDg3NDM3.nI5Bvt1yL3hMMK9pjpIUFBQDYn-KSKjd1QBQozUX1pog.KUV9aHU6Gk3xX8H-4y91NZiXnbLVb9qUUk4LVdZZyRUg.JPEG%2F1796538841000%25A3%25DF%25A3%25DFR010856.JPG%23900x600&type=f250_208",
+  "record": "https://blog.naver.com/angdunx/224509101726",
+  "credit": "네이버 블로그 · angdunx",
+  "caption": "신호사우나 입구",
+  "width": 250,
+  "height": 208,
+  "external": true
+ },
+ "n267": {
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20211011_213%2F16339413473855j9rY_JPEG%2FxdiPIIE55O4mH0dmEicEOVG5.JPG.jpg",
+  "record": "https://m.place.naver.com/place/1775721650/photo",
+  "credit": "네이버 플레이스",
+  "caption": "삼호궁전사우나 시설 사진",
+  "width": 640,
+  "height": 380,
+  "external": true,
+  "naver": "https://m.place.naver.com/place/1775721650/photo",
+  "fallback": "https://ldb-phinf.pstatic.net/20211011_213/16339413473855j9rY_JPEG/xdiPIIE55O4mH0dmEicEOVG5.JPG.jpg"
+ },
+ "n271": {
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20181225_299%2F1545699416782A13hQ_JPEG%2FG706dXIA0q38Msr10TLP_1C6.jpg",
+  "record": "https://m.place.naver.com/place/1402931124/photo",
+  "credit": "네이버 플레이스",
+  "caption": "미소사우나 시설 사진",
+  "width": 640,
+  "height": 380,
+  "external": true,
+  "naver": "https://m.place.naver.com/place/1402931124/photo"
+ },
+ "n272": {
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDAxMzFfMTU3%2FMDAxNzA2NjY5MzUxMjkz.kWyQUKt3ELim1NkCc8ywfV5cZ4fUtQK6_BKPLA75mOYg.46lLhWMpZCc6AAu9H_nLlWy7kiKHvPnuJ-xhGeDYh8Mg.JPEG.ibbuny777%2FIMG_0986.JPG%23900x676",
+  "record": "https://m.place.naver.com/place/13519990/photo",
+  "credit": "네이버 플레이스",
+  "caption": "하이렉스파 시설 사진",
+  "width": 640,
+  "height": 380,
+  "external": true,
+  "naver": "https://m.place.naver.com/place/13519990/photo"
+ },
+ "n273": {
+  "file": "https://file.cafe24cos.com/banner-admin-live/upload/boostimmunity/99fa0552-da6e-40d5-fe96-e915d0185655.png",
+  "caption": "부스트이뮤니티의 핀란드식 사우나 내부",
+  "credit": "부스트이뮤니티",
+  "width": 1920,
+  "height": 1200,
+  "external": true,
+  "record": "https://boost-up.co.kr/"
+ },
+ "n274": {
+  "gallery": "https://korean.visitseoul.net/area/%EC%8A%A4%ED%8C%8C%EB%A0%88%EC%9D%B4/KOP009746",
+  "galleryLabel": "서울관광재단 사진",
+  "file": "assets/places/c8.jpg",
+  "source": "https://tong.visitkorea.or.kr/cms/resource/72/2024972_image2_1.jpg",
+  "caption": "스파레이 건물 외관",
+  "credit": "한국관광공사",
+  "license": "공공누리 제3유형",
+  "width": 700,
+  "height": 525,
+  "licenseUrl": "https://www.kogl.or.kr/info/license.do",
+  "naver": "https://m.place.naver.com/place/11641438/photo"
+ },
+ "n277": {
+  "file": "https://mblogthumb-phinf.pstatic.net/MjAyNjAxMjJfMjg2/MDAxNzY5MDM4NjYwMzQx.fAW83ZZ_xzdCjqPfK7KmR4-IfqGO0CwKzYAlu6KZBYsg.NrDLixrzK_okkaQPhns8B0LuWc8gma2k_DdhSu9G7aYg.PNG/image.png?type=w800",
+  "record": "https://m.blog.naver.com/moneyforcoffee/224149984200",
+  "credit": "네이버 블로그 · moneyforcoffee",
+  "caption": "면목한신사우나 건물 외관",
+  "width": 800,
+  "height": 763,
+  "external": true
+ },
+ "n282": {
+  "file": "https://api.cdn.visitjeju.net/photomng/imgpath/202405/13/7688fe0b-0157-4e4f-8fc5-c99ca312c545.webp",
+  "caption": "신라스테이 플러스 이호테우의 야외 수영장과 건물 전경",
+  "credit": "비짓제주 · 제주관광공사",
+  "width": 1280,
+  "height": 662,
+  "external": true,
+  "record": "https://m.visitjeju.net/kr/detail/view?contentsid=CNTS_300000000013016",
+  "fallback": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20260326_35%2F17744903246232EX5q_JPEG%2F%25BD%25C5%25B6%25F3%25BD%25BA%25C5%25D7%25C0%25CC_%25BF%25DC%25B0%25FC_%25C0%25CC%25C8%25A3%25C5%25D7%25BF%25EC.jpg"
+ },
+ "n297": {
+  "gallery": "https://www.sonohotelsresorts.com/belle_cs/facilitiesviewall/detail/ADD00124110",
+  "galleryLabel": "공식 시설 사진",
+  "file": "assets/places/b5.png",
+  "source": "https://tong.visitkorea.or.kr/cms/resource/04/3407404_image2_1.png",
+  "caption": "솔샘온천이 있는 소노벨 청송 입구",
+  "credit": "한국관광공사",
+  "license": "공공누리 제3유형",
+  "width": 940,
+  "height": 626,
+  "licenseUrl": "https://www.kogl.or.kr/info/license.do"
  }
 };
