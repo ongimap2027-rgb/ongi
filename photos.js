@@ -7472,5 +7472,219 @@ const photos = {
   "fallback": "https://ldb-phinf.pstatic.net/20200413_74/1586747621449nbr3z_JPEG/X1T7UEbbvEg1ZErT7XB9GVFF.jpeg.jpg",
   "width": 640,
   "height": 380
+ },
+ "n22": {
+  "naver": "https://m.place.naver.com/place/2029837231/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20260721_26%2F1784603809020DwaXB_JPEG%2F20191105_122420.jpg",
+  "record": "https://m.place.naver.com/place/2029837231/photo",
+  "credit": "네이버 플레이스",
+  "caption": "종로사우나 사우나 간판",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20260721_26/1784603809020DwaXB_JPEG/20191105_122420.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n27": {
+  "naver": "https://m.place.naver.com/place/11525120/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20150831_188%2F1440993011999e8RKb_JPEG%2F11525120_0.jpg",
+  "record": "https://m.place.naver.com/place/11525120/photo",
+  "credit": "네이버 플레이스",
+  "caption": "태종대온천 실내 휴게 공간",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20150831_188/1440993011999e8RKb_JPEG/11525120_0.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n37": {
+  "naver": "https://m.place.naver.com/place/1565258849/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20230925_98%2F16956388943018f8rT_JPEG%2F1000001539.jpg",
+  "record": "https://m.place.naver.com/place/1565258849/photo",
+  "credit": "네이버 플레이스",
+  "caption": "세신샵바스 광명점 매장 내부",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20230925_98/16956388943018f8rT_JPEG/1000001539.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n41": {
+  "naver": "https://m.place.naver.com/place/1424486559/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fnaverbooking-phinf.pstatic.net%2F20250317_290%2F1742213437716p12Na_JPEG%2F2_%25BF%25F8%25C1%25D6%25C8%25A3%25C5%25DA_%25BA%25B8%25C1%25A4%25BA%25BB-20.jpg",
+  "record": "https://m.place.naver.com/place/1424486559/photo",
+  "credit": "네이버 플레이스",
+  "caption": "원주 시티호텔 기업도시점 호텔 전경",
+  "external": true,
+  "fallback": "https://naverbooking-phinf.pstatic.net/20250317_290/1742213437716p12Na_JPEG/2_%BF%F8%C1%D6%C8%A3%C5%DA_%BA%B8%C1%A4%BA%BB-20.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n43": {
+  "gallery": "https://instagram.com/sparex_bupyeong/",
+  "galleryLabel": "공식 인스타그램",
+  "record": "https://www.daangn.com/kr/local-profile/%EC%8A%A4%ED%8C%8C%EB%A0%89%EC%8A%A4-%EB%B6%80%ED%8F%89-yvb7eyxerzi9/?q=%EB%B6%80%EA%B0%9C+%EC%8A%A4%ED%8C%8C",
+  "caption": "스파렉스 부평점의 찜질방 입구",
+  "credit": "스파렉스 부평 · 당근",
+  "width": 1079,
+  "height": 548,
+  "external": true,
+  "file": "https://img.kr.gcp-karroter.net/BUSINESS_REVIEW/etc/202608/efd1f821-f1f8-455d-9fb3-61809fc0abda.webp?service=business-profile"
+ },
+ "n49": {
+  "naver": "https://m.place.naver.com/place/1168625426/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20251223_111%2F1766491211700Q8d6a_JPEG%2F13119.jpg",
+  "record": "https://m.place.naver.com/place/1168625426/photo",
+  "credit": "네이버 플레이스",
+  "caption": "신봉녹주불한증사우나 불가마 사우나 내부",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20251223_111/1766491211700Q8d6a_JPEG/13119.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n54": {
+  "naver": "https://m.place.naver.com/place/1980775144/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20211127_208%2F1637961064231Elw0A_JPEG%2F768C540B-8B00-4F03-A75B-309F607C3C22.jpeg",
+  "record": "https://m.place.naver.com/place/1980775144/photo",
+  "credit": "네이버 플레이스",
+  "caption": "1925감포 실내 장식과 책장",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20211127_208/1637961064231Elw0A_JPEG/768C540B-8B00-4F03-A75B-309F607C3C22.jpeg",
+  "width": 640,
+  "height": 380
+ },
+ "n82": {
+  "naver": "https://m.place.naver.com/place/37592099/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20200514_24%2F1589435445227aR650_JPEG%2F7RZURXj9M4PbmmJiApR_pbL-.jpg",
+  "record": "https://m.place.naver.com/place/37592099/photo",
+  "credit": "네이버 플레이스",
+  "caption": "락고재 서울 본관 한옥 안뜰",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20200514_24/1589435445227aR650_JPEG/7RZURXj9M4PbmmJiApR_pbL-.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n83": {
+  "naver": "https://m.place.naver.com/place/32622112/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20240703_188%2F17199947829276fqOY_JPEG%2F%25BF%25DC%25B0%25FC-%25281%2529.jpg",
+  "record": "https://m.place.naver.com/place/32622112/photo",
+  "credit": "네이버 플레이스",
+  "caption": "네스트호텔 수변에서 본 호텔 전경",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20240703_188/17199947829276fqOY_JPEG/%BF%DC%B0%FC-%281%29.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n97": {
+  "naver": "https://m.place.naver.com/place/35769664/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20211110_281%2F1636535004670zAM7y_PNG%2F%25B4%25EB%25C7%25A5%25C0%25CC%25B9%25CC%25C1%25F61.png",
+  "record": "https://m.place.naver.com/place/35769664/photo",
+  "credit": "네이버 플레이스",
+  "caption": "호텔스카이파크 제주1호점 호텔 입구",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20211110_281/1636535004670zAM7y_PNG/%B4%EB%C7%A5%C0%CC%B9%CC%C1%F61.png",
+  "width": 640,
+  "height": 380
+ },
+ "n255": {
+  "naver": "https://m.place.naver.com/place/695321679/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20170622_288%2F1498098199874dYw2M_JPEG%2F186572515339583_0.jpeg",
+  "record": "https://m.place.naver.com/place/695321679/photo",
+  "credit": "네이버 플레이스",
+  "caption": "비스타워커힐 호텔과 한강 야경",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20170622_288/1498098199874dYw2M_JPEG/186572515339583_0.jpeg",
+  "width": 640,
+  "height": 380
+ },
+ "n261": {
+  "naver": "https://m.place.naver.com/place/1770283659/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20240607_172%2F1717739764844o7HUa_JPEG%2FKakaoTalk_20240607_145401398_06.jpg",
+  "record": "https://m.place.naver.com/place/1770283659/photo",
+  "credit": "네이버 플레이스",
+  "caption": "군산 모락 실내 공간",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20240607_172/1717739764844o7HUa_JPEG/KakaoTalk_20240607_145401398_06.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n268": {
+  "file": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=891beeca-f0a6-4102-a83d-59e873c77524",
+  "caption": "북한산 산자락에 자리한 안토 리조트 전경",
+  "credit": "한국관광공사 대한민국 구석구석",
+  "width": 940,
+  "height": 688,
+  "external": true,
+  "record": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=f39c9629-a384-4512-b51a-7041fa3675aa",
+  "fallback": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20261117_224%2F1794874019970z6y1J_JPEG%2F2026%25B3%25D7%25C0%25CC%25B9%25F6%25C7%25C3%25B7%25B9%25C0%25CC%25BD%25BA%25BE%25C8%25C5%25E41.jpg"
+ },
+ "n270": {
+  "naver": "https://m.place.naver.com/place/1465974869/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20210710_73%2F162589706621559UAO_JPEG%2Fuvu0TEi75PldoiJiNCOGvFkG.jpg",
+  "record": "https://m.place.naver.com/place/1465974869/photo",
+  "credit": "네이버 플레이스",
+  "caption": "중곡동 실로암사우나 사우나 건물 외관",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20210710_73/162589706621559UAO_JPEG/uvu0TEi75PldoiJiNCOGvFkG.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n276": {
+  "naver": "https://m.place.naver.com/place/18864526/photo",
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20191102_202%2F1572687320746UC0fc_JPEG%2FD7A_LQZKDdDdxjyCHqorq0tH.jpg",
+  "record": "https://m.place.naver.com/place/18864526/photo",
+  "credit": "네이버 플레이스",
+  "caption": "동현사우나 지하 입구",
+  "external": true,
+  "fallback": "https://ldb-phinf.pstatic.net/20191102_202/1572687320746UC0fc_JPEG/D7A_LQZKDdDdxjyCHqorq0tH.jpg",
+  "width": 640,
+  "height": 380
+ },
+ "n281": {
+  "file": "https://naverbooking-phinf.pstatic.net/20250218_82/1739858471029XKmXs_PNG/IMG_3391.png",
+  "record": "https://m.place.naver.com/place/1056786316/photo",
+  "credit": "네이버 플레이스",
+  "caption": "1인 세신샵 술리스 시설 사진",
+  "width": 1169,
+  "height": 1014,
+  "external": true,
+  "naver": "https://m.place.naver.com/place/1056786316/photo"
+ },
+ "n284": {
+  "file": "https://citihotel.kr/images/gieob/facilities/sauna/facilities_sauna_01.jpg",
+  "caption": "원주 시티호텔 기업도시점 사우나의 창가 욕탕",
+  "credit": "원주 시티호텔",
+  "width": 2560,
+  "height": 838,
+  "external": true,
+  "record": "https://citihotel.kr/gieob/facilities/sauna",
+  "fallback": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fnaverbooking-phinf.pstatic.net%2F20250317_290%2F1742213437716p12Na_JPEG%2F2_%25BF%25F8%25C1%25D6%25C8%25A3%25C5%25DA_%25BA%25B8%25C1%25A4%25BA%25BB-20.jpg"
+ },
+ "n285": {
+  "file": "assets/places/gs078.jpg",
+  "source": "https://tong.visitkorea.or.kr/cms/resource/75/3511975_image2_1.jpg",
+  "caption": "원주 카페 고래호수 외벽의 고래 조형물",
+  "credit": "한국관광공사",
+  "width": 470,
+  "height": 627,
+  "license": "공공누리 제1유형",
+  "licenseUrl": "https://www.kogl.or.kr/info/license.do",
+  "record": "https://www.ktriptips.com/kor/food/3511993"
+ },
+ "n286": {
+  "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjExMjRfMTI3%2FMDAxNzk1NDc1ODk1NjA0.NgTsnmdVt7Ye6eXsuvEi2lCQHkxiiZHyuEDUPczU5QIg.m_hmbQyFAG-gH3f7xZYERs4PNVqMgkJTtBCIDbXvlWkg.JPEG%2F900_1795475706405.jpg%23900x1200&type=f250_208",
+  "record": "https://blog.naver.com/dorami1215/224507753051",
+  "credit": "네이버 블로그 · dorami1215",
+  "caption": "수락산 편백원 편백 찜질 공간",
+  "width": 250,
+  "height": 208,
+  "external": true
+ },
+ "n287": {
+  "file": "https://search.pstatic.net/common/?autoRotate=true&quality=100&type=f640_380&src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20200724_42%2F1595558647046IOI0f_JPEG%2F5Clwwez209xVEs2nDgL5wGvt.jpg",
+  "record": "https://m.place.naver.com/place/36560640/photo",
+  "credit": "네이버 플레이스",
+  "caption": "제이제이여성전용사우나 시설 사진",
+  "width": 640,
+  "height": 380,
+  "external": true,
+  "naver": "https://m.place.naver.com/place/36560640/photo"
  }
 };
