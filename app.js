@@ -313,6 +313,7 @@ function placeDetail(p,prev){
 }
 function isOpen(){return elPane.classList.contains('expanded')}
 function expand(value){
+ if(!state.focus)syncRootSheet(value);
  elPane.classList.toggle('expanded',Boolean(value));$('#grab').setAttribute('aria-expanded',String(Boolean(value)));
  $('#grab').setAttribute('aria-label',value?'아래 창 접기':'아래 창 펼치기');
  if(!value&&mobile())$('#scrollbody')?.scrollTo({top:0});
@@ -382,6 +383,12 @@ const themeKey=label=>{
  return t?t.type+'-'+t.slug:'';
 };
 let lastDetail='';
+function detailURL(key){
+ const url=new URL(location.href);
+ if(key)url.searchParams.set('show',key);
+ else url.searchParams.delete('show');
+ return url;
+}
 function syncDetailURL(){
  const categoryKey=state.view==='list'&&!state.q&&state.area==='전국'&&state.category!=='all'?(state.category==='camp'?'camping':'sauna'):'';
  const next=detailKey(state.focus)||(state.courseView!=='all'?state.courseView:bathList(state.theme)?.link||(state.theme==='찜질방 50선'?'jjim50':state.theme===saunaReviews?'spa200':state.theme===chabakTheme?selectedCarGroup().link:state.theme===campReviews?'auto200':themeKey(state.theme)))||categoryKey;
@@ -389,9 +396,7 @@ function syncDetailURL(){
  lastDetail=next;
  syncTitle(next);
  try{
-   const url=new URL(location.href);
-   if(next)url.searchParams.set('show',next);
-   else url.searchParams.delete('show');
+   const url=detailURL(next);
    if(url.href!==location.href)history.replaceState(history.state,'',url);
  }catch{} // Some embedded views disallow history changes.
 }
@@ -414,7 +419,7 @@ function clean(){
  state={view:'home',area:'전국',theme:'모든 테마',category:'all',offset:0,q:'',focus:null,courseView:'all'};
  stack=[];search.value='';
 }
-function home(){clean();render('home');expand(false)}
+function home(expanded=false){clean();render('home');expand(expanded)}
 function showChabak(group=chabakGroups[0]){
  const nearby=nearbyList()&&state.category==='camp';
  clean();
@@ -425,10 +430,77 @@ function showBathList(list){
  clean();state.category='sauna';state.view='list';state.theme=list.theme;
  render('home');expand(true);
 }
+function paneSnapshot(){
+ return {state:{...state},where:atlas.snapshot(),scroll:$('#scrollbody')?.scrollTop||0,
+   outerScroll:content.scrollTop||0,expanded:isOpen()};
+}
+function restorePane(last){
+ clearTimeout(searchTimer);
+ state={...last.state};search.value=state.q;render('keep');atlas.restore(last.where);
+ expand(last.expanded);
+ content.scrollTop=last.outerScroll;
+ $('#scrollbody').scrollTop=last.scroll;
+}
+// Android Back travels through browser history. Only store a step number there:
+// search text, scroll positions and the map center stay in this document.
+let restoringSheet=Number.isInteger(history.state?.ongiStep);
+let sheetStep=restoringSheet?history.state.ongiStep:0,resettingSheet=false;
+const sheetViews=[];
+function rememberSheet(view){
+ sheetViews[sheetStep]={view,stack:stack.slice()};
+}
+function pushSheet(view){
+ if((!mobile()&&!sheetStep)||restoringSheet||resettingSheet||!history.pushState)return;
+ try{
+   history.replaceState({...history.state,ongiStep:sheetStep},'',detailURL(lastDetail));
+   history.pushState({...history.state,ongiStep:sheetStep+1},'',location.href);
+   rememberSheet(view);
+   sheetViews.length=++sheetStep;
+   if(sheetStep>50)delete sheetViews[sheetStep-51];
+ }catch{} // Keep the in-page controls working in restricted webviews.
+}
+function syncRootSheet(expanded){
+ if(restoringSheet||resettingSheet)return;
+ if(!sheetStep&&expanded){
+   pushSheet({...paneSnapshot(),expanded:false,scroll:0,outerScroll:0});
+ }else if(sheetStep>Number(expanded)){
+   // A category change, a new search or dragging down can replace a whole
+   // detail chain. Reuse the root entries instead of leaving stale Back steps.
+   resettingSheet=true;
+   history.go(Number(expanded)-sheetStep);
+ }
+}
+window.addEventListener('popstate',e=>{
+ const target=e.state?.ongiStep;
+ if(!Number.isInteger(target)||target===sheetStep)return;
+ const entry=sheetViews[target];
+ rememberSheet(paneSnapshot());
+ sheetStep=target;
+ if(resettingSheet){
+   resettingSheet=false;
+   lastDetail=null;syncDetailURL();
+   return;
+ }
+ restoringSheet=true;
+ try{
+   if(entry){
+     lastDetail=null;
+     stack=entry.stack.slice();
+     restorePane(entry.view);
+   }else{
+     // A reload discarded the in-memory snapshots. Reopen the URL without
+     // pushing another copy of it onto the browser's Back stack.
+     clean();lastDetail='';syncTitle('');render('home');openSharedView();
+     if(!state.focus)expand(sheetStep>0);
+   }
+ }finally{restoringSheet=false}
+});
 function openItem(id){
  if(state.focus===id){expand(true);return}
  if(!get(id))return;
- stack.push({state:{...state},where:atlas.snapshot(),scroll:$('#scrollbody')?.scrollTop||0,expanded:isOpen()});
+ const previous=paneSnapshot();
+ pushSheet(previous);
+ stack.push(previous);
  if(stack.length>25)stack.shift();
  state.focus=id;
  const object=get(id);
@@ -436,10 +508,12 @@ function openItem(id){
  render('focus');expand(true);
 }
 function back(all=false){
+ if(sheetStep&&!resettingSheet){
+   history.go(-Math.min(sheetStep,all?stack.length:1));return;
+ }
  const last=all?stack.shift():stack.pop();if(all)stack=[];
  if(!last)return home();
- state=last.state;search.value=state.q;render('keep');atlas.restore(last.where);
- $('#scrollbody').scrollTop=last.scroll;expand(last.expanded);
+ restorePane(last);
 }
 function changeType(category){
  clearTimeout(searchTimer);stack=[];
@@ -564,11 +638,11 @@ document.addEventListener('click',e=>{
   case 'list':
    if(state.focus)return back();
    if(state.view!=='home'){
-     if(bathList(state.theme)||state.theme===chabakTheme){home();expand(true);return}
+     if(bathList(state.theme)||state.theme===chabakTheme)return home(true);
      if(state.view==='list'&&!state.q&&routes.some(r=>currentRows().some(p=>p.id===r.a||p.id===r.b))){
         state.view='home';render();expand(true);return;
      }
-     home();expand(true);return;
+     return home(true);
    }
    state.view='list';render();expand(true);break;
   case 'shuffle':state.offset+=1;render();expand(true);break;
@@ -684,3 +758,5 @@ function openSharedView(){
  }
 }
 openSharedView();
+if(restoringSheet&&!state.focus)expand(sheetStep>0);
+restoringSheet=false;
