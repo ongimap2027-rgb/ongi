@@ -74,7 +74,9 @@ function sources(p) {
     list.push(out(href,label+(i>1?' '+i:''),'tag'));
   }
   for(const l of [...(p.reviews||[]),...(p.chabak?.links||[]),...(p.spa?.links||[]),...(p.auto?.links||[])]) add(l.href,l.label);
-  if(p.source!==p.freeCamp?.source) add(p.source,'장소 정보 출처');
+  // Keep the official label when the same URL also supplies the place info.
+  const officialSource = d?.galleryLabel==='공식 홈페이지' && d.gallery===p.source;
+  if(p.source!==p.freeCamp?.source) add(p.source,officialSource?d.galleryLabel:'장소 정보 출처');
   add(p.chabak?.guide,'이용 구역 안내');
   add(p.auto?.reference,'고캠핑 정보');
   add(p.priceSource,'이용 요금 출처');
