@@ -24,9 +24,28 @@ function load(width, query, savedIds = []) {
   const map={set(places,{focus}){this.focus=focus;this.places=places},snapshot(){return {}},restore(){}};
   const location=new URL('https://ongimap.com/'+query);
   let stored = JSON.stringify(savedIds);
-  const window={innerWidth:width,addEventListener(){}};
-  const context=vm.createContext({URL, URLSearchParams,location,window,document,
-    history:{replaceState(a,b,url){location.href=url.href}},
+  const entries=[{url:location.href,state:null}];
+  let index=0,onPop;
+  const window={innerWidth:width,addEventListener(name,fn){if(name==='popstate')onPop=fn}};
+  const history={
+    get state(){return entries[index].state},
+    get length(){return entries.length},
+    replaceState(state,title,url){
+      location.href=url;
+      entries[index]={url:location.href,state};
+    },
+    pushState(state,title,url){
+      entries.length=++index;
+      this.replaceState(state,title,url);
+    },
+    go(delta){
+      assert.ok(delta && entries[index+delta],'Unexpected navigation outside the map');
+      index+=delta;
+      location.href=entries[index].url;
+      onPop({state:this.state});
+    }
+  };
+  const context=vm.createContext({URL, URLSearchParams,location,window,document,history,
     matchMedia:()=>({matches:width<801}), navigator:{userAgent:width<801?'Android':'desktop'},
     localStorage:{getItem:()=>stored,setItem:(k,v)=>{stored=v}},
     createNaverMap:()=>map,assert,map,setTimeout(){},clearTimeout(){}});
@@ -36,6 +55,41 @@ function load(width, query, savedIds = []) {
   }
   return code=>vm.runInContext(code,context);
 }
+// A pin on the collapsed map and a stop inside a course have different parents.
+const phone=load(390,'?from=share');
+phone(`
+  assert.equal(history.length,1);
+  openItem('s11');openItem('s11');
+  assert.equal(history.length,2);
+  assert.deepEqual(Object.keys(history.state),['ongiStep']);
+  history.go(-1);
+  assert.equal(location.search,'?from=share');
+  assert.equal(state.focus,null);
+  assert.equal(isOpen(),false);
+  history.go(1);
+  assert.equal(state.focus,'s11');
+  back();
+  expand(true);
+  $('#scrollbody').scrollTop=170;
+  openItem('rs11-s31');
+  $('#scrollbody').scrollTop=52;
+  openItem('s11');
+  history.go(-1);
+  assert.equal(state.focus,'rs11-s31');
+  assert.equal($('#scrollbody').scrollTop,52);
+  assert.equal(location.searchParams.get('show'),state.focus);
+  assert.ok(isOpen());
+  history.go(-1);
+  assert.equal(state.focus,null);
+  assert.equal($('#scrollbody').scrollTop,170);
+  assert.ok(isOpen());
+  history.go(-1);
+  assert.ok(!isOpen());
+  openItem('rs11-s31');openItem('s11');back(true);
+  assert.equal(state.focus,null);
+  assert.equal(history.state.ongiStep,0);
+  assert.equal(location.search,'?from=share');
+`);
 for(const width of [390,1440]){
   const run=load(width,'?show=winter',['rjc01-c28','not-real']);
   run(`
@@ -77,6 +131,7 @@ for(const width of [390,1440]){
       assert.equal(location.searchParams.get('show'),'winter');
     }
     assert.equal(saved.size,13);
+    if(!mobile())assert.equal(history.length,1);
     clean();state.view='saved';render();
     assert.equal(content.innerHTML.split('class="course-card"').length-1,13);
     home();
