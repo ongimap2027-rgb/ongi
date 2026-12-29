@@ -22,7 +22,7 @@ const photos = {
  },
  "jc05": {
   "gallery": "https://www.yjcharmsoot.co.kr/board/list.php?bo_table=board3",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "file": "assets/places/jc05.jpg",
   "source": "https://tong.visitkorea.or.kr/cms/resource/32/3383432_image2_1.jpg",
   "caption": "여주참숯마을 입구",
@@ -44,7 +44,7 @@ const photos = {
  },
  "jc02": {
   "gallery": "https://www.hapyland.co.kr/jjimjilbang",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "file": "assets/places/jc02.jpg",
   "source": "https://tong.visitkorea.or.kr/cms/resource/85/3577785_image2_1.jpg",
   "caption": "하피랜드 외관",
@@ -113,7 +113,7 @@ const photos = {
  },
  "c11": {
   "gallery": "https://www.aquafield.co.kr/facility.html",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "file": "assets/places/c11.png",
   "source": "https://tong.visitkorea.or.kr/cms/resource/21/3500221_image2_1.png",
   "caption": "아쿠아필드 하남 야외 수영장",
@@ -125,7 +125,7 @@ const photos = {
  },
  "c12": {
   "gallery": "https://www.starfield.co.kr/goyang/entertainment/aquafield.do",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "file": "assets/places/c12.png",
   "source": "https://tong.visitkorea.or.kr/cms/resource/44/3500244_image2_1.png",
   "caption": "아쿠아필드 고양 야외 수영장 야경",
@@ -138,7 +138,7 @@ const photos = {
  },
  "c13": {
   "gallery": "https://www.starfield.co.kr/anseong/entertainment/aquafield.do",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "file": "assets/places/c13.png",
   "source": "https://tong.visitkorea.or.kr/cms/resource/34/3500234_image2_1.png",
   "caption": "아쿠아필드 안성 야외 수영장",
@@ -162,7 +162,7 @@ const photos = {
  },
  "c20": {
   "gallery": "https://www.p-city.com/front/cimer/facility",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "file": "assets/places/c20.jpg",
   "source": "https://tong.visitkorea.or.kr/cms/resource/13/3352413_image2_1.jpg",
   "caption": "파라다이스시티 씨메르 실내 수영장",
@@ -259,7 +259,7 @@ const photos = {
  },
  "c17": {
   "gallery": "https://www.hanwharesort.co.kr/irsweb/resort3/resort/rs_addition.do?af_tp=AKAAAE&bp_cd=0701&schMenuTp=1",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "file": "assets/places/c17.jpg",
   "source": "https://tong.visitkorea.or.kr/cms/resource/22/4006322_image2_1.jpg",
   "caption": "한화리조트 산정호수 안시 로비",
@@ -271,7 +271,7 @@ const photos = {
  },
  "a4": {
   "gallery": "https://starlord.co.kr/facility.html?id=5",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "record": "https://starlord.co.kr/facility.html?id=5",
   "caption": "가평 스타로드 숙소 단지 야경",
   "credit": "스타로드",
@@ -282,7 +282,7 @@ const photos = {
  },
  "a5": {
   "gallery": "https://m.joypark24h.com/_vb/page/sub/sauna.html",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "record": "https://m.joypark24h.com/_vb/page/sub/sauna.html",
   "caption": "양평 조이파크의 통나무 모양 핀란드 사우나",
   "credit": "조이파크",
@@ -293,7 +293,7 @@ const photos = {
  },
  "jc06": {
   "gallery": "https://island-castle.com/bbs/board.php?bo_table=free1",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "record": "https://island-castle.com/bbs/board.php?bo_table=free1",
   "caption": "의정부 아일랜드캐슬 온천사우나 내부",
   "credit": "아일랜드캐슬",
@@ -373,7 +373,7 @@ const photos = {
  },
  "c2": {
   "gallery": "https://tova.seoul.kr/",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "record": "https://tova.seoul.kr/",
   "caption": "토바 바스하우스 입구",
   "credit": "토바 바스하우스",
@@ -407,7 +407,7 @@ const photos = {
  },
  "c19": {
   "gallery": "https://www.blueoceanhotel.co.kr/facilities/4",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "record": "https://www.onthetour.co.kr/news/articleView.html?idxno=6575",
   "caption": "블루오션 웰니스 스파의 창가 온탕",
   "credit": "온더투어",
@@ -444,7 +444,7 @@ const photos = {
  },
  "e7": {
   "gallery": "https://resom.co.kr/forest/theme/have9.asp?tab=0",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "file": "assets/places/e7.jpg",
   "source": "https://tong.visitkorea.or.kr/cms/resource/81/4090581_image2_1.jpg",
   "caption": "포레스트 리솜 해브나인 스파의 야외 인피니티풀",
@@ -467,7 +467,7 @@ const photos = {
  },
  "e12": {
   "gallery": "https://www.paradisespa.co.kr/Information/Spa.do?MM=101",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "file": "assets/places/e12.jpg",
   "source": "https://tong.visitkorea.or.kr/cms/resource/38/2480338_image2_1.jpg",
   "caption": "파라다이스 스파 도고",
@@ -479,7 +479,7 @@ const photos = {
  },
  "e13": {
   "gallery": "https://www.resom.co.kr/island/theme/have9.asp?tab=1",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "file": "assets/places/e13.jpg",
   "source": "https://tong.visitkorea.or.kr/cms/resource/31/4073631_image2_1.jpg",
   "caption": "아일랜드 리솜 오아식스 선셋스파의 해 질 무렵",
@@ -491,7 +491,7 @@ const photos = {
  },
  "e0": {
   "gallery": "https://www.seolhaeone.com/hotspring/hotspring-sauna.do",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "source": "https://tong.visitkorea.or.kr/cms/resource/79/4073779_image2_1.jpg",
   "record": "https://www.koreatriptips.com/accommodation/2710638.html",
   "caption": "양양 설해원 건물 입구 야경",
@@ -504,7 +504,7 @@ const photos = {
  },
  "e1": {
   "gallery": "https://www.potalaka.co.kr/",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "record": "https://www.potalaka.co.kr/",
   "caption": "포타라카 해수 사우나의 사물함과 탈의 공간",
   "credit": "포타라카 낙산비치웰니스 호텔",
@@ -515,7 +515,7 @@ const photos = {
  },
  "e3": {
   "gallery": "https://www.seamarqhotel.com/leisure/the-spa",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "file": "assets/places/e3.jpg",
   "source": "https://tong.visitkorea.or.kr/cms/resource/94/4010894_image2_1.jpg",
   "caption": "강릉 씨마크 호텔 전경",
@@ -527,7 +527,7 @@ const photos = {
  },
  "e4": {
   "gallery": "https://www.cassia.com/ko/south-korea/cassia-sokcho/facilities",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "record": "https://cassiasokcho.org/facilities",
   "caption": "카시아 속초 사우나 내부",
   "credit": "카시아 속초 오너스멤버십",
@@ -551,7 +551,7 @@ const photos = {
  },
  "e6": {
   "gallery": "https://park-roche.com/wellness-club/aqua-club",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "file": "assets/places/e6.jpg",
   "source": "https://tong.visitkorea.or.kr/cms/resource/50/3086450_image2_1.jpg",
   "caption": "파크로쉬 아쿠아 클럽 야외 수영장",
@@ -563,7 +563,7 @@ const photos = {
  },
  "e10": {
   "gallery": "https://enfordhotels.com/experience/detail/?experience_id=5",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "record": "https://enfordhotels.com/experience/detail/?experience_id=5",
   "caption": "엔포드호텔 어반오아시스의 건식 사우나",
   "credit": "엔포드호텔",
@@ -575,7 +575,7 @@ const photos = {
  },
  "e11": {
   "gallery": "https://resom.co.kr/spa/water/music_spa.asp",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "record": "https://resom.co.kr/spa/water/music_spa.asp",
   "caption": "스플라스 리솜의 야외 스파 공간",
   "credit": "스플라스 리솜",
@@ -621,7 +621,7 @@ const photos = {
  },
  "a1": {
   "gallery": "https://terene.kr/unmu",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "record": "https://terene.kr/unmu",
   "caption": "테레네 운무의 창밖을 바라보는 욕조",
   "credit": "테레네",
@@ -632,7 +632,7 @@ const photos = {
  },
  "d1": {
   "gallery": "https://www.sonohotelsresorts.com/complex_vp/sauna/detail/ADD00076860",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "file": "assets/places/d1.jpg",
   "source": "https://tong.visitkorea.or.kr/cms/resource/81/4080781_image2_1.jpg",
   "caption": "소노펠리체 비발디파크 리조트 전경",
@@ -644,7 +644,7 @@ const photos = {
  },
  "d3": {
   "gallery": "https://www.sonohotelsresorts.com/belle_ca/facilitiesviewall/detail/ADD00000605",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "file": "assets/places/d3.jpg",
   "source": "https://tong.visitkorea.or.kr/cms/resource/36/4060636_image2_1.jpg",
   "caption": "소노벨 천안 리조트와 오션어드벤처 전경",
@@ -692,7 +692,7 @@ const photos = {
  },
  "e16": {
   "gallery": "https://www.marriott.com/ko/hotels/cjjak-hotel-onoma-daejeon-autograph-collection/photos/",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "record": "https://www.marriott.com/ko/hotels/cjjak-hotel-onoma-daejeon-autograph-collection/photos/",
   "caption": "호텔 오노마 사우나의 창가 욕탕",
   "credit": "메리어트 본보이",
@@ -761,7 +761,7 @@ const photos = {
  },
  "s0": {
   "gallery": "https://ananti.kr/ko/cove/CV1403",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "file": "assets/places/s0.jpg",
   "source": "https://tong.visitkorea.or.kr/cms/resource/21/3512521_image2_1.jpg",
   "caption": "아난티 앳 부산 코브 호텔 외관",
@@ -773,7 +773,7 @@ const photos = {
  },
  "s3": {
   "gallery": "https://www.shinsegae.com/store/entertainment/centum-spaland.do?storeCd=SC00008",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "file": "assets/places/s3.jpg",
   "source": "https://tong.visitkorea.or.kr/cms/resource/02/3544802_image2_1.JPEG",
   "caption": "신세계 센텀시티 스파랜드 야외 휴식 공간",
@@ -785,7 +785,7 @@ const photos = {
  },
  "s7": {
   "gallery": "https://app.lottehotel.com/ulsan-hotel/ko/facilities/sauna",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "file": "https://ldb-phinf.pstatic.net/20150831_211/1441027065499XpQQS_JPEG/SUBMIT_1297320397480_12829459.jpg",
   "record": "https://m.place.naver.com/place/12829459/photo",
   "credit": "네이버 플레이스",
@@ -797,7 +797,7 @@ const photos = {
  },
  "s8": {
   "gallery": "https://www.ambatel.com/mercure/ulsan/kr/facilitiesView.do?facilities_contents_seq=170",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "record": "https://www.ambatel.com/mercure/ulsan/kr/facilitiesView.do?facilities_contents_seq=170",
   "caption": "머큐어 앰배서더 울산의 사우나와 실내 욕탕",
   "credit": "머큐어 앰배서더 울산",
@@ -809,7 +809,7 @@ const photos = {
  },
  "s11": {
   "gallery": "https://www.sonohotelsresorts.com/solbeach_nh/sauna/detail/ADD00131683",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "file": "assets/places/s11.jpg",
   "source": "https://tong.visitkorea.or.kr/cms/resource/16/3567816_image2_1.jpg",
   "caption": "쏠비치 남해의 야외 수영장과 바다 전망",
@@ -821,7 +821,7 @@ const photos = {
  },
  "s15": {
   "gallery": "https://www.sonohotelsresorts.com/calm_gju/entertainment/detail/ADD00131931",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "file": "assets/places/s15.jpg",
   "source": "https://tong.visitkorea.or.kr/cms/resource/73/3583873_image2_1.jpg",
   "caption": "보문호에서 바라본 소노캄 경주 외관",
@@ -833,7 +833,7 @@ const photos = {
  },
  "s16": {
   "gallery": "https://www.sonohotelsresorts.com/belle_fcgp/sauna/detail/ADD00132881",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "record": "https://www.sonohotelsresorts.com/belle_fcgp/sauna/detail/ADD00132881",
   "caption": "소노벨 경주 감포 사우나의 실내 욕탕",
   "credit": "소노호텔앤리조트",
@@ -844,7 +844,7 @@ const photos = {
  },
  "s17": {
   "gallery": "https://www.dukgu.com/spa/",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "file": "assets/places/s17.jpg",
   "source": "https://tong.visitkorea.or.kr/cms/resource/33/3503533_image2_1.jpg",
   "caption": "덕구온천 리조트 스파월드 실내 전경",
@@ -856,7 +856,7 @@ const photos = {
  },
  "b3": {
   "gallery": "https://www.stxresort.com/facility-spa/",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "file": "assets/places/b3.jpg",
   "source": "https://tong.visitkorea.or.kr/cms/resource/87/1070987_image2_1.jpg",
   "caption": "STX리조트 정원과 건물 외관",
@@ -868,7 +868,7 @@ const photos = {
  },
  "b5": {
   "gallery": "https://www.sonohotelsresorts.com/belle_cs/facilitiesviewall/detail/ADD00124110",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "file": "assets/places/b5.png",
   "source": "https://tong.visitkorea.or.kr/cms/resource/04/3407404_image2_1.png",
   "caption": "솔샘온천이 있는 소노벨 청송 입구",
@@ -880,7 +880,7 @@ const photos = {
  },
  "s2": {
   "gallery": "https://clubdoasis.com/brand/boyang",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "file": "assets/places/s2.jpg",
   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Haeundae_Beach_and_Haeundae_LCT_The_Sharp.jpg/960px-Haeundae_Beach_and_Haeundae_LCT_The_Sharp.jpg",
   "caption": "클럽디 오아시스가 있는 해운대 엘시티 전경",
@@ -893,7 +893,7 @@ const photos = {
  },
  "s4": {
   "gallery": "https://www.hotelnongshim.com/kr/index.php?pCode=spa_facil",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "file": "assets/places/s4.jpg",
   "source": "https://tong.visitkorea.or.kr/cms/resource/37/4090237_image2_1.jpg",
   "caption": "유리 돔 아래의 허심청 대온천탕",
@@ -905,7 +905,7 @@ const photos = {
  },
  "s10": {
   "gallery": "https://naturepark.co.kr/facilities/indoor.asp",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "file": "assets/places/s10.jpg",
   "source": "https://tong.visitkorea.or.kr/cms/resource/39/4081039_image2_1.jpg",
   "caption": "스파밸리 야외 파도풀",
@@ -917,7 +917,7 @@ const photos = {
  },
  "js03": {
   "gallery": "https://www.spahaesurang.co.kr/facilities/jjimjil",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "naver": "https://m.place.naver.com/place/2000513092/photo",
   "record": "https://www.spahaesurang.co.kr/facilities/jjimjil",
   "caption": "부산 스파 해수랑의 찜질방 내부",
@@ -1035,7 +1035,7 @@ const photos = {
  },
  "s5": {
   "gallery": "https://badenbaden.co.kr/page/space",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "naver": "https://m.place.naver.com/place/1084271220/photo",
   "record": "https://badenbaden.co.kr/page/space",
   "caption": "바덴바덴스파 서면점의 건식 사우나실",
@@ -1047,7 +1047,7 @@ const photos = {
  },
  "js09": {
   "gallery": "https://gunbulo.imweb.me/chacoal",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "source": "https://tong.visitkorea.or.kr/cms/resource/74/4271674_image2_1.jpg",
   "record": "https://www.koreatriptips.com/tourist-attractions/127491.html",
   "caption": "청도 군불로의 야외 핀란드 사우나",
@@ -1085,7 +1085,7 @@ const photos = {
  },
  "w1": {
   "gallery": "https://www.orevespa.co.kr/Spa/Aqua.asp",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "file": "assets/places/w1.jpg",
   "source": "https://tong.visitkorea.or.kr/cms/resource/11/3343511_image2_1.jpg",
   "caption": "오레브 핫스프링 앤 스파 실내 온천풀",
@@ -1132,7 +1132,7 @@ const photos = {
  },
  "w6": {
   "gallery": "https://www.sonohotelsresorts.com/belle_bs/sauna/detail/ADD00025830",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "file": "assets/places/w6.jpg",
   "source": "https://tong.visitkorea.or.kr/cms/resource/06/4061006_image2_1.jpg",
   "caption": "소노벨 변산 오션플레이 전경",
@@ -1144,7 +1144,7 @@ const photos = {
  },
  "w7": {
   "gallery": "https://www.huespapension.com/huespa/spainfo.asp",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "file": "assets/places/w7.jpg",
   "source": "https://tong.visitkorea.or.kr/cms/resource/25/2780625_image2_1.jpg",
   "caption": "석정온천휴스파 입구",
@@ -1156,7 +1156,7 @@ const photos = {
  },
  "w11": {
   "gallery": "https://www.theoceanresort.co.kr/Sauna",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "file": "assets/places/w11.jpg",
   "source": "https://tong.visitkorea.or.kr/cms/resource/76/1972176_image2_1.jpg",
   "caption": "디오션리조트 건물 외관",
@@ -1168,7 +1168,7 @@ const photos = {
  },
  "w2": {
   "gallery": "https://www.jejudreamtower.com/kor/things/JjimjilSpa.jdt",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "file": "assets/places/w2.jpg",
   "source": "https://tong.visitkorea.or.kr/cms/resource/83/2876783_image2_1.jpg",
   "caption": "그랜드 하얏트 제주가 있는 드림타워 전경",
@@ -1180,7 +1180,7 @@ const photos = {
  },
  "w13": {
   "gallery": "https://www.sonohotelsresorts.com/solbeach_jd/sauna/detail/ADD00000510",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "file": "assets/places/w13.jpg",
   "source": "https://tong.visitkorea.or.kr/cms/resource/59/4062459_image2_1.jpg",
   "caption": "쏠비치 진도 리조트 전경",
@@ -1192,7 +1192,7 @@ const photos = {
  },
  "w15": {
   "gallery": "https://www.higwangju.com/index.php?cate=007004",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "file": "assets/places/w15.jpg",
   "source": "https://tong.visitkorea.or.kr/cms/resource/63/4063663_image2_1.jpg",
   "caption": "홀리데이 인 광주 호텔 외관",
@@ -1350,7 +1350,7 @@ const photos = {
  },
  "w5": {
   "gallery": "https://koomdaspaland.com/pages/facility",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "record": "https://www.domin.co.kr/news/articleView.html?idxno=1500416",
   "caption": "김제 쿰다스파랜드 정문",
   "credit": "전북도민일보",
@@ -4660,7 +4660,7 @@ const photos = {
  },
  "spa196": {
   "gallery": "https://shinhwaworld.com/conveniencesm/37727.jhtml",
-  "galleryLabel": "공식 시설 사진",
+  "galleryLabel": "공식 홈페이지",
   "file": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA4MTFfMTc2%2FMDAxNzg2NDI4NzM3NTcx.mzTRdHZrSS5ZB4PanFRgYugmnRkzO1FC4dDzq8bExhwg.8B-Vd-11pleSB0G2Qxioz1szZWIqgekS5Iyotb-91kkg.JPEG%2F900_1786280576421.jpg%23900x1200&type=f250_208",
   "record": "https://blog.naver.com/dkfehdqkd/224375191996",
   "credit": "네이버 블로그 · dkfehdqkd",
