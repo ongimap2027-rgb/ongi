@@ -2051,7 +2051,7 @@ const places = [
   "name": "미래지농촌테마공원 오토캠핑장",
   "region": "충북",
   "city": "청주시",
-  "address": "충북 청주시 청원구 오창읍 용두리 170",
+  "address": "충북 청주시 청원구 오창읍 미래지로 68",
   "lat": 36.73106,
   "lng": 127.3986,
   "approx": false,
@@ -2060,12 +2060,23 @@ const places = [
    "테마공원",
    "가족"
   ],
-  "desc": "청주 오창의 농촌테마공원 안에 넓은 캠핑 구역이 있어요. 가족이 함께 공원을 둘러보며 쉬어 가기 좋아요.",
-  "price": "",
-  "hours": "",
+  "desc": "청주 오창의 농촌테마공원 안에 넓은 캠핑 구역이 있어요. 가족이 함께 공원을 둘러보며 쉬어 가기 좋아요. [운영 공지] 2027년 1월 1~31일 동절기 휴장. 2월 1일 재개 예정이며 예약 일정은 공식 공지를 확인하세요.",
+  "price": "1박 20,000원(비수기 평일) / 25,000원(성수기·주말·공휴일)",
+  "hours": "입실 14:00 · 퇴실 11:00",
   "source": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=7558",
   "opened": "",
-  "openSource": ""
+  "openSource": "",
+  "priceSource": "https://munam.cheongju.go.kr/ochang/utilization/guide.jsp",
+  "reviews": [
+   {
+    "href": "https://munam.cheongju.go.kr/ochang/board.do?bd_seq=8702&bd_type=notice&command=h_board_view&currentPage=1&keyfield=&keyword=",
+    "label": "2027년 1월 휴장 공지"
+   },
+   {
+    "href": "https://munam.cheongju.go.kr/ochang/reservation/reserve.jsp",
+    "label": "공식 예약"
+   }
+  ]
  },
  {
   "id": "e28",
@@ -5219,7 +5230,13 @@ const places = [
     }
    ],
    "summary": "재오픈한 2000평 규모 부평 24시 찜질방으로 헬스장·키즈존·식당 후기가 많다."
-  }
+  },
+  "reviews": [
+   {
+    "href": "https://pf.kakao.com/_sjhRb/103120764",
+    "label": "공식 운영 안내"
+   }
+  ]
  },
  {
   "id": "jc15",
@@ -8612,7 +8629,7 @@ const places = [
   "name": "추암오토캠핑장",
   "region": "강원",
   "city": "동해시",
-  "address": "강원특별자치도 동해시 촛대바위길 6",
+  "address": "강원특별자치도 동해시 촛대바위길 28 (추암동)",
   "lat": 37.47708927522,
   "lng": 129.15920194843,
   "approx": true,
@@ -8621,7 +8638,7 @@ const places = [
    "바다"
   ],
   "desc": "추암해변 바다뷰 D구역 명당 후기가 많고 오토구역은 차량 접근이 편하다.",
-  "price": "",
+  "price": "자동차캠프장 22,000~45,000원 / 일반캠프장 15,000~36,000원 (시기·요일별)",
   "hours": "",
   "source": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=2975",
   "opened": "",
@@ -8632,7 +8649,7 @@ const places = [
    "name": "추암오토캠핑장",
    "scene": "바다",
    "who": "커플/가족",
-   "facilities": "오토·일반구역 구분, 편의시설",
+   "facilities": "자동차캠프장 32면·일반캠프장 9면, 화장실·온수 샤워장·개수대·전기",
    "limits": "확인 필요",
    "notes": "일반구역은 계단 이동, D구역 예약 경쟁·통행인 시선",
    "links": [
@@ -8646,11 +8663,18 @@ const places = [
     }
    ],
    "platform": "티스토리;네이버블로그",
-   "address": "강원특별자치도 동해시 촛대바위길 6",
+   "address": "강원특별자치도 동해시 촛대바위길 28 (추암동)",
    "campNo": "2975",
    "mapAddress": "강원특별자치도 동해시 촛대바위길 28 (추암동)",
    "season": "봄, 여름, 가을"
-  }
+  },
+  "priceSource": "https://www.dhsisul.org/pages/sub.htm?mv_data=aWR4PTMw%7C%7C&nav_code=new1701823163",
+  "reviews": [
+   {
+    "href": "https://www.dhsisul.org/pages/sub.htm?mv_data=aWR4PTMw%7C%7C&nav_code=new1701823163",
+    "label": "공식 홈페이지"
+   }
+  ]
  },
  {
   "id": "ac2672",
@@ -11443,9 +11467,9 @@ const places = [
    "갯벌",
    "바다"
   ],
-  "desc": "갯벌체험장과 과학관을 함께 이용할 수 있는 대규모 군 운영 캠핑장.",
-  "price": "",
-  "hours": "",
+  "desc": "갯벌체험장과 과학관을 함께 이용할 수 있는 대규모 군 운영 캠핑장. 2027년 1월 1일 휴장, 1월 2일부터 정상 운영 예정(군 공지).",
+  "price": "1박 20,000원(비수기 주중) / 30,000원(성수기·주말)",
+  "hours": "입실 14:00 · 퇴실 11:00",
   "source": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=1107",
   "opened": "",
   "openSource": "",
@@ -11456,8 +11480,8 @@ const places = [
    "scene": "갯벌·바다",
    "who": "가족",
    "facilities": "전기·샤워·온수·놀이터·산책로",
-   "limits": "카라반 구역 언급·반려동물 불가 자료·확인 필요",
-   "notes": "바람 강함·휴무일 확인 필요",
+   "limits": "반려동물·차박·장작 사용 금지. 일반 텐트 사이트는 캠핑카·개인 캐러반·트레일러형 텐트 진입 불가. 개인 캐러반 지정 구역 별도.",
+   "notes": "바람 강함. 온라인 사전예약, 입실 시 예약자 본인 신분증 필요. 당일 전화·현장 접수는 관리소 확인.",
    "links": [
     {
      "href": "https://m.blog.naver.com/PostView.naver?blogId=muhasina&logNo=223768268068",
@@ -11473,7 +11497,18 @@ const places = [
    "campNo": "1107",
    "mapAddress": "전라남도 무안군 해제면 만송로 36",
    "season": "봄, 여름, 가을, 겨울"
-  }
+  },
+  "priceSource": "https://www.muan.go.kr/getbol/camping_ground/how_to",
+  "reviews": [
+   {
+    "href": "https://www.muan.go.kr/getbol/camping_ground/online_reservation",
+    "label": "공식 예약"
+   },
+   {
+    "href": "https://www.muan.go.kr/getbol/communication/notice?idx=15208202&mode=view",
+    "label": "2027년 신정 휴장 공지"
+   }
+  ]
  },
  {
   "id": "ac7824",
