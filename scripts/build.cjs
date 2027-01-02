@@ -29,7 +29,7 @@ const index = new Map(records.map(p => [p.id,p]));
 const get = id => index.get(id);
 assert.equal(index.size, records.length, 'Duplicate ID');
 const candidates = [...places, ...chabakExtras];
-const inSearch = p => !!(p.desc?.trim() && !p.inactive && !areaOnly(p));
+const inSearch = p => !p.inactive && !areaOnly(p) && !!(p.desc?.trim() || p.address?.trim());
 const e = v => String(v ?? '').replaceAll('&','&amp;').replaceAll('<','&lt;')
   .replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
 const clean = s => String(s || '').replace(/\s*;\s*/g,' · ').replace(/\s+/g,' ').trim();
@@ -53,12 +53,12 @@ const mapButton = (url,text='지도에서 보기') => `<a class="button" href="$
 const actions = (p,target,from) => `<div class="actions">${out(naverDrive(from,target),from?'네이버 경로 보기':'네이버 길찾기','button solid')}${mapButton(mapLink(p.id))}</div>`;
 const imageSearch = p => 'https://search.naver.com/search.naver?where=image&query='+encodeURIComponent(area(p)+' '+p.name);
 const nav = group => sections.map(k => `<a href="/${k}/"${group===k?' aria-current="page"':''}>${titles[k]}</a>`).join('');
-const figure = p => {
+const figure = (p,lazy=false) => {
   const m = image(p);
   if (!m) return '';
   const credit = [out(m.record || m.source,m.credit||'사진 출처'),out(m.licenseUrl,m.license),m.record&&!m.external&&out(m.source,'원본')].filter(Boolean);
   return `<figure><div class="frame${m.license?.includes('3유형')?' full':''}">
-    <img referrerpolicy="no-referrer" src="${e(photoUrl(m))}" alt="${e(m.caption||p.name)}" width="${Number(m.width)||600}" height="${Number(m.height)||410}"${web(m.fallback)?' data-fallback="'+e(m.fallback)+'"':''}>
+    <img ${lazy?'loading="lazy" decoding="async" ':''}referrerpolicy="no-referrer" src="${e(photoUrl(m))}" alt="${e(m.caption||p.name)}" width="${Number(m.width)||600}" height="${Number(m.height)||410}"${web(m.fallback)?' data-fallback="'+e(m.fallback)+'"':''}>
     </div><figcaption>${e(m.caption||p.name)} ${credit.join(' · ')}</figcaption></figure>`;
 };
 function sources(p) {
@@ -91,15 +91,83 @@ const details = pairs => {
   const lines = pairs.filter(([,v])=>!!v).map(([k,v])=>`<div><dt>${e(k)}</dt><dd>${e(clean(v))}</dd></div>`);
   return lines.length?`<dl>${lines.join('')}</dl>`:'';
 };
-function notes(p) {
-  const spa = p.spa, auto = p.auto, car = p.chabak;
-  const fields = spa ? [['유형',spa.kind],['추천 대상',spa.who],['주요 시설',spa.facilities],
-    ['심야·수면',spa.nights],['참고 사항',spa.notes]] :
-    auto ? [['경관',auto.scene],['추천 대상',auto.who],['운영 계절',auto.season],['주요 시설',auto.facilities],
-      ['차량·반려동물',auto.limits],['참고 사항',auto.notes],['고캠핑 등록명',auto.nameNote && auto.registryName],
-      ['고캠핑 주소',auto.mapAddress],['후기 속 주소',auto.reviewAddress]] : [];
-  const summary = [...new Set([spa?.summary,auto?.summary,car?.summary].filter(t=>t&&t!==p.desc))];
-  return summary.map(t=>`<p>${e(clean(t))}</p>`).join('')+details(fields);
+const nearbyTerm = p => p.type==='camp'?'근처 사우나':'근처 캠핑장';
+function visitGuide(p) {
+  const {spa,auto,chabak}=p;
+  const tags=guideTags(p);
+  const fields=[
+    ['유형',spa?.kind || chabak?.kind || kind(p)],
+    ['주요 시설',spa?.facilities || auto?.facilities],
+    ['시설 특징',!spa && !auto && tags.join(' · ')],
+    ['추천 대상',spa?.who || auto?.who],
+    ['심야·수면',spa?.nights],['경관',auto?.scene],['운영 계절',auto?.season],
+    ['차량·반려동물',auto?.limits],['고캠핑 등록명',auto?.nameNote && auto.registryName],
+    ['고캠핑 주소',auto?.mapAddress],['후기 속 주소',auto?.reviewAddress]
+  ];
+  const summary=[...new Set([spa?.summary,auto?.summary,chabak?.summary].filter(t=>t&&t!==p.desc))];
+  const tips=[spa?.notes,auto?.notes,spa?.positionNote,auto?.positionNote].filter(Boolean);
+  const context=[...tags,p.desc,p.name].join(' ');
+  if(p.type==='sauna'){
+    if(/예약|프라이빗|개인실/.test(context)) tips.push('예약 시간에 탈의와 샤워 시간이 포함되는지 확인해 두세요.');
+    if(/수영복|혼성|풀장|수영장/.test(context)) tips.push('물놀이 구역의 수영복·수모 규정과 대여 여부를 확인하세요.');
+    if(/찜질|숯가마|한증막/.test(context)) tips.push('목욕만 할 때와 찜질까지 이용할 때의 요금, 찜질복 대여료를 비교해 보세요.');
+    if(!tips.length) tips.push('마지막 입장 시간과 정기 휴무일을 확인하세요. 수건과 세면도구 제공 여부도 미리 물어보세요.');
+  } else if(!chabak || auto) {
+    if(/데크/.test(context+' '+auto?.facilities)) tips.push('텐트 바닥 크기를 데크 규격과 비교하고 데크용 팩을 준비하세요.');
+    else if(/글램핑|카라반/.test(context)) tips.push('침구와 취사도구 제공 범위, 바비큐 추가 비용을 예약 전에 확인하세요.');
+    else tips.push('예약 전 사이트 크기와 차량 진입 가능 여부, 전기 사용 한도를 확인하세요.');
+  } else tips.push('현장 표지판과 지자체 공지를 먼저 확인하세요. 주차가 가능해도 숙박이나 취사가 제한될 수 있어요.');
+  if(p.approx) tips.push('위치는 대략적으로 표시돼요. '+p.name+'의 실제 입구를 지도에서 확인한 뒤 출발하세요.');
+  const reviews=[...(p.reviews||[]),...(spa?.links||[]),...(auto?.links||[]),...(chabak?.links||[])];
+  return section('시설 정보',details(fields)+(!spa?.facilities&&!auto?.facilities?info('세부 시설과 이용 가능 여부는 방문 전 시설에 문의해 주세요.'):''))
+    +section('방문 꿀팁',summary.map(t=>`<p>${e(clean(t))}</p>`).join('')+
+      `<ul class="tips">${tips.map(t=>`<li>${icon('check',18)}<span>${e(clean(t))}</span></li>`).join('')}</ul>`+
+      chips(reviews.slice(0,3).map((l,i)=>out(l.href,(l.label||'방문 기록')+' '+(i+1),'tag'))));
+}
+function linkedTrip(p,near,trips) {
+  if(trips.length) return trips.map(r=>`<div class="journey"><small>${e(r.area)} · 1박 2일</small>
+    <h3>${e(r.title)}</h3><p>${e(get(r.a).name)} → ${e(r.secondName||get(r.b).name)} · ${dist(get(r.a),get(r.b))}</p>
+    ${link(guideLink(r),'코스 자세히 보기','button solid')}</div>`).join('');
+  if(!near.length) {
+    const regional=routes.filter(r=>[get(r.a),get(r.b)].some(q=>q.region===p.region)).slice(0,3);
+    return info('이 장소는 지역만 확인돼 거리순으로 연결하기 어려워요. '+(regional.length?p.region+' 지역의 다른 코스를 살펴보세요.':'전국 추천 코스를 살펴보세요.'))+
+      (regional.length?cards(regional.map(r=>card(r))):link('/course/','추천 코스 보기','button'));
+  }
+  const q=near[0][0];
+  const [a,b]=p.type==='camp'?[p,q]:[q,p];
+  const walk=a.chabak&&!a.auto&&!a.freeCamp;
+  const same=eq(a,b);
+  return `<div class="journey"><small>거리 기준 제안 · ${same?'같은 위치':dist(a,b)}</small>
+    <h3>${walk?'산책 후 사우나':'캠핑 후 사우나'}</h3>
+    <div class="stops">${[a,b].map((stop,i)=>`<div>${icon(svg(stop),21)}${stop===p?e(stop.name):link(tripUrl(stop),stop.name)}</div>`).join('')}</div>
+    <p>${walk?'산책을 위한 방문 지점이에요. 숙박 가능 여부는 별도로 확인하세요.':'캠핑장을 나서는 시간에 맞춰 사우나 입장 시간을 확인하세요.'}
+    ${a.approx||b.approx?'대략적인 위치가 포함돼 있어요. 출발 전 주소를 확인하세요.':''}</p>
+    ${same?mapButton(mapLink(p.id)):out(naverDrive(a,b),'네이버 경로 보기','button solid')}</div>`;
+}
+// These records show surrounding scenery rather than the facility itself.
+const sceneryOnly=new Set(['car005','car011','car014','car024','car031','car040']);
+function album(p) {
+  const m=photos[p.id];
+  const shot=image(p)&&!sceneryOnly.has(p.id)
+    ? `<div class="shot">${figure(p,true)}</div>`
+    : info('등록된 시설 사진이 없어요. 아래 링크에서 사진을 찾아보세요.');
+  return `<div class="album">${shot}${chips([
+    out(m?.naver||imageSearch(p),m?.naver?'네이버 플레이스 사진':'네이버 사진 검색','tag'),
+    out(m?.gallery,m?.galleryLabel,'tag'),out(p.auto?.reference,'고캠핑 시설 사진','tag')
+  ])}</div>`;
+}
+function visitLinks(p) {
+  const m=photos[p.id];
+  const official=p.officialUrl || (/^공식 (홈페이지|호텔)/.test(m?.galleryLabel)?m.gallery:null);
+  const place=m?.naver?.match(/^https:\/\/m\.place\.naver\.com\/place\/\d+\//)?.[0];
+  const direct=p.placeUrl || (place && place+'home');
+  return chips([
+    out(official,'공식 홈페이지','tag'),
+    out(direct||naverPlaceLink(p),direct?'네이버 플레이스':'네이버 장소 검색','tag'),
+    out(p.priceSource,'요금 안내','tag'),
+    ...(p.visitSources||[]).map(([url,label])=>out(url,label,'tag')),
+    !official && !p.visitSources?.some(([url])=>url===p.source) ? out(p.source,'장소 정보 출처','tag') : ''
+  ]);
 }
 function limits(p) {
   let body = '';
@@ -113,7 +181,15 @@ function limits(p) {
   }
   return body;
 }
-const card = (p,sub=area(p),url=tripUrl(p)) => `<a class="card ${guideGroup(p)}" href="${e(url)}"><span class="badge">${icon(svg(p),21)}</span><span><small>${e(sub)}</small><b>${e(name(p))}</b></span>${icon('right',16)}</a>`;
+const badge = p => `<span class="badge">${icon(svg(p),21)}</span>`;
+function nearbyThumb(p) {
+  const m=image(p);
+  if(!m) return badge(p);
+  return `<span class="near-thumb${m.license?.includes('3유형')?' full':''}">
+    <img alt="" width="72" height="60" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="${e(photoUrl(m))}"${web(m.fallback)?' data-fallback="'+e(m.fallback)+'"':''}>
+    ${badge(p)}</span>`;
+}
+const card = (p,sub=area(p),url=tripUrl(p),visual=badge(p)) => `<a class="card ${guideGroup(p)}" href="${e(url)}">${visual}<span><small>${e(sub)}</small><b>${e(name(p))}</b></span>${icon('right',16)}</a>`;
 const cards = items => items.length?`<div class="grid">${items.join('')}</div>`:'';
 function extraPoint(q) {
   return `<section id="${q.id}" class="block"><span class="eyebrow">같은 여행지의 별도 지점</span><h2>${e(q.name)}</h2>
@@ -121,26 +197,35 @@ function extraPoint(q) {
 }
 function renderPlace(p) {
   const tags = themedPlaces.get(p.id);
-  const photo = figure(p);
+  const photo = sceneryOnly.has(p.id)?'':figure(p);
+  const gallery = link('#photos','사진 갤러리','gallery');
   const near = places.filter(q=>!areaOnly(p) && p.type!==q.type && nearbyCandidate(q))
     .map(q=>[q,km(p,q)]).sort((a,b)=>a[1]-b[1]).slice(0,3);
   const trips = routes.filter(r=>tripStops(r).includes(p.id));
-  const text = p.desc || p.address;
-  const directions = areaOnly(p) ? '<div class="actions">'+out(naverPlaceLink(p),'네이버 장소 검색','button solid')+mapButton(mapLink(p.id))+'</div>' : actions(p,p);
-  const facts = details([['주소',p.address],[p.type==='camp'?'입실·퇴실':'운영 시간',p.hours],['참고 요금',p.price]]);
+  const search = out(naverPlaceLink(p),'네이버 장소 검색',areaOnly(p)?'button solid':'button');
+  const directions = areaOnly(p)?search+mapButton(mapLink(p.id)):
+    '<a class="button solid" target="_blank" rel="noopener noreferrer" href="'+e(naverDrive(null,p))+'">'+icon('route',19)+'네이버 길찾기</a>'+search;
+  const facts = [['pin','주소',p.address],['clock',p.type==='camp'?'입실·퇴실':'운영 시간',p.hours],['price','참고 요금',p.price || (p.freeCamp?'무료 · 지정 구간에 한함':'')]]
+    .filter(([, ,value])=>value).map(([key,label,value])=>`<div><dt>${icon(key,18)}${label}</dt><dd>${e(clean(value))}</dd>
+      ${key==='pin'?`<button id="copy-address" hidden>${icon('copy',17)}<span aria-live="polite">복사</span></button>`:''}</div>`).join('');
   const chipsHtml = chips(tags.map(t=>link(t.url,t.label,'tag')).concat(
     guideTags(p).filter(x=>!x.split(/\s+/).every(word=>tags.some(t=>t.label===word))).slice(0,3).map(x=>`<span>${e(x)}</span>`)));
-  return `<div class="intro ${photo?'paired':''}"><div>
-    <div class="eyebrow">${icon(svg(p),22)} ${e(area(p))} · ${p.chabak?.kind==='주차장'?'주차 전용':kind(p)}</div>
-    <h1>${e(p.name)}</h1>${chipsHtml}<p class="lead">${e(text)}</p>${directions}
-    </div>${photo}</div>
+  return `<div class="intro place ${photo?'with-photo':''}">
+    <div class="place-heading"><div class="eyebrow">${icon(svg(p),22)} ${e(area(p))} · ${p.chabak?.kind==='주차장'?'주차 전용':kind(p)}
+    <button id="favorite" data-id="${e(p.id)}" hidden aria-pressed="false">${icon('bookmark',19)}<span>저장</span></button></div>
+    <h1>${e(p.name)}</h1>${chipsHtml}</div>
+    ${photo}
+    <div class="place-info"><div class="place-links">${areaOnly(p)?'':mapButton(mapLink(p.id),'온기맵에서 보기')}${gallery}</div>
+    <div class="actions">${directions}</div>
+    ${p.desc?`<p class="lead">${e(p.desc)}</p>`:''}</div></div>
     ${limits(p)}
-    ${section('방문 정보',facts+info((areaOnly(p)?'지역 단위로만 표시된 곳이에요. 네이버에서 상세 주소를 확인하세요. ':p.approx?'지도 핀은 대략적인 위치예요. ':'')+'운영 시간과 요금, 입장 조건은 출발 전에 시설에 확인해 주세요.'))}
-    ${section('후기로 보는 이용 팁',notes(p))}
-    ${section('사진과 참고 자료',sources(p))}
+    ${section('방문 정보','<dl id="visit" class="visit">'+facts+'</dl>'+visitLinks(p)+info((areaOnly(p)?'지역 단위로만 표시된 곳이에요. 네이버에서 상세 주소를 확인하세요. ':p.approx?'지도 핀은 대략적인 위치예요. ':'')+'운영 시간과 요금, 입장 조건은 출발 전에 시설에 확인해 주세요.'))}
+    ${visitGuide(p)}
+    <section class="block" id="photos"><h2>사진 갤러리</h2>${album(p)}</section>
+    ${section('연계 코스',linkedTrip(p,near,trips))}
     ${chabakExtras.filter(q=>q.chabak.related===p.id).map(extraPoint).join('')}
-    ${section('이곳을 지나는 추천코스',cards(trips.map(r=>card(r))))}
-    ${near.length===0?'':section(p.type==='sauna'?'가까운 캠핑장':'가까운 사우나',cards(near.map(([q])=>card(q,area(q)+' · '+dist(p,q))))+info('지도 핀 사이의 직선거리예요. 도로를 따라 이동하는 거리는 네이버 길찾기에서 확인하세요.'))}`;
+    ${near.length===0?link(p.type==='sauna'?'/camping/':'/sauna/',nearbyTerm(p)+' 찾기','button'):section(nearbyTerm(p),cards(near.map(([q])=>card(q,area(q)+' · '+dist(p,q),tripUrl(q),nearbyThumb(q))))+info('지도 핀 사이의 직선거리예요. 도로를 따라 이동하는 거리는 네이버 길찾기에서 확인하세요.'))}
+    ${section('참고 자료',sources(p))}`;
 }
 function day(r,p,num) {
   const first = num===1;
@@ -177,6 +262,7 @@ function renderCourse(r) {
 }
 function placeSchema(p) {
   const obj = {'@type':'Place',name:p.name,address:p.address,url:absolute(tripUrl(p))};
+  if(guideTags(p).length) obj.keywords=guideTags(p);
   if(!p.approx) obj.geo={'@type':'GeoCoordinates',latitude:p.lat,longitude:p.lng};
   return obj;
 }
@@ -193,8 +279,8 @@ function page({url,group,title,subtitle,description,body,data,shot,searchable=tr
   const canonical = absolute(url);
   const fullTitle = title+' | 온기맵';
   const desc = clean(description);
-  const m = localPhoto(shot)?shot:photos.e19;
-  const img = e(absolute(photoUrl(m)));
+  const m = localPhoto(shot)?shot:{file:'assets/ongi.svg',caption:'온기맵',credit:'ONGI'};
+  const img = absolute(photoUrl(m));
   const crumbs = [['온기맵','/'],[titles[group],'/'+group+'/']];
   if(url!==crumbs[1][1]) crumbs.push([subtitle,url]);
   const graph = {'@context':'https://schema.org','@graph':[
@@ -210,10 +296,10 @@ function page({url,group,title,subtitle,description,body,data,shot,searchable=tr
 <title>${e(fullTitle)}</title>
 <meta name="description" content="${e(desc)}">
 <meta name="theme-color" content="#fbf6ed">
-${searchable && !preview?'':'<meta name="robots" content="noindex,follow">'}
+${searchable && !preview?'<meta name="robots" content="max-image-preview:large">':'<meta name="robots" content="noindex,follow">'}
 <link rel="canonical" href="${e(canonical)}">
 <link rel="icon" href="/assets/ongi.svg">
-<link rel="stylesheet" href="/pages.css?v=guide2">
+<link rel="stylesheet" href="/pages.css?v=gallery5">
 <link rel="alternate" type="application/rss+xml" title="차박 성지와 추천코스" href="/rss.xml">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
@@ -221,19 +307,20 @@ ${searchable && !preview?'':'<meta name="robots" content="noindex,follow">'}
 <meta property="og:title" content="${e(fullTitle)}">
 <meta property="og:description" content="${e(desc)}">
 <meta property="og:url" content="${e(canonical)}">
-<meta property="og:image" content="${img}">
+<meta property="og:image" content="${e(img)}">
 <meta property="og:image:alt" content="${e(m.caption)} · ${e(m.credit)}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="${img}">
+<meta name="twitter:image" content="${e(img)}">
 <script type="application/ld+json">${JSON.stringify(graph).replaceAll('<','\\u003c')}</script>
-<script src="/pages.js?v=guide3" defer></script>
+<script src="/pages.js?v=gallery5" defer></script>
 ${ad?adScript+'<script defer src="/sponsor.js?v=guide2"></script>':''}
 </head>
 <body>
 ${ad?adTemplate:''}
 <header><div class="wrap"><a href="/" class="logo" aria-label="온기맵 처음으로"><img src="/assets/ongi.svg" width="40" height="40" alt="">온기<span>ONGI</span></a>
 <nav aria-label="주 메뉴">${nav(group)}</nav></div></header>
-<main class="wrap"><div class="tools"><nav aria-label="현재 위치">${crumbs.slice(0,-1).map(([label,u])=>link(u,label)).join(icon('right',12))}${icon('right',12)}<span>${e(crumbs.at(-1)[0])}</span></nav>
+<main class="wrap"><div class="tools"><nav aria-label="현재 위치">${crumbs.slice(0,-1).map(([label,u])=>u==='/' && data['@type']!=='CollectionPage'
+    ? `<a href="/" id="home-back">${icon('left',16)}홈으로</a>` : link(u,label)).join(icon('right',12))}${icon('right',12)}<span>${e(crumbs.at(-1)[0])}</span></nav>
 <button id="share" hidden>${icon('link',16)}공유</button></div>
 ${body}
 </main>
@@ -242,12 +329,13 @@ ${body}
   assert(!/undefined|NaN|href=""|고독한사우너/.test(html),url+' invalid content');
   write(url.slice(1)+'index.html',html);
 }
-for(const p of [...places,...routes]) {
+for(const p of [...candidates,...routes]) {
   const group=guideGroup(p);
+  const features=p.title?'':guideTags(p).slice(0,3).join(' · ');
   const desc=p.title?get(p.a).name+'에서 '+(p.secondName||get(p.b).name)+'까지. '+p.desc:
-    p.name+' · '+area(p)+'. '+(p.desc||p.address)+(p.price?' 참고 요금 '+p.price:'');
-  page({url:guideLink(p),group,title:area(p)+' '+name(p)+' · '+kind(p),subtitle:name(p),description:desc,
-    data:schema(p),shot:hero(p),body:p.title?renderCourse(p):renderPlace(p),searchable:inSearch(p),showAd:true});
+    area(p)+' '+p.name+' · '+(features?features+'. ':'')+(areaOnly(p)?'지역별 연계 코스와 '+nearbyTerm(p)+' 찾기. ':'시설 정보와 방문 꿀팁, '+nearbyTerm(p)+' 연계 코스를 확인하세요. ')+(p.desc||p.address)+(p.price?' 참고 요금 '+p.price:'');
+  page({url:guideLink(p),group,title:area(p)+' '+name(p)+' · '+(p.title?kind(p):(p.chabak?.kind||kind(p))+' 정보와 '+nearbyTerm(p)),subtitle:name(p),description:desc,
+    data:schema(p),shot:hero(p),body:p.title?renderCourse(p):renderPlace(p),searchable:inSearch(p),showAd:!!p.desc?.trim()});
 }
 const winter = {type:'course',slug:'winter',label:'겨울 차박과 사우나',url:'/course/theme/winter/',accepts:r=>r.winter};
 const published = [...guideThemes.filter(t=>candidates.some(p=>t.accepts(p))),winter];
@@ -274,7 +362,7 @@ function directory(group,theme) {
     const extra=chabakExtras.includes(p);
     const sub=area(p)+(p.title?' · '+(p.visit?'산책 후 사우나':'캠핑 후 사우나'):p.chabak?.kind==='주차장'?' · 주차 전용':extra?' · 별도 지점':'');
     const more=p.title?[...tripStops(p).map(id=>get(id).name),p.secondName,...(p.coast||[])]:[p.address,...(p.aliases||[])];
-    return `<li${extra?' id="'+p.id+'"':''} data-region="${e(region)}" data-words="${e(more.join(' '))}">${card(p,sub,extra?mapLink(p.id):guideLink(p))}</li>`;
+    return `<li${extra?' id="'+p.id+'"':''} data-region="${e(region)}" data-words="${e(more.join(' '))}">${card(p,sub,guideLink(p))}</li>`;
   });
   const groups = [link('/'+group+'/','전체','tag'+(!theme?' selected':'')),...categories.map(t=>link(t.url,t.label,'tag'+(t===theme?' selected':'')))];
   const mapURL = theme?mapLink(theme===winter?'winter':theme.type+'-'+theme.slug):group==='course'?'/':mapLink(group);

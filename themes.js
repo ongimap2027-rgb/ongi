@@ -47,8 +47,7 @@ const guideLink=p=>'/'+guideGroup(p)+'/'+p.id+'/';
 const themedPlaces=new Map([...places,...chabakExtras].map(p=>[p.id,guideThemes.filter(t=>t.accepts(p))]));
 const themeLabels=p=>(themedPlaces.get(p.id)||[]).map(t=>t.label);
 const tripUrl=p=>p.courseOnly?guideLink(routes.find(r=>r.a===p.id))+'#day-1':
-  p.chabak?.related?'/camping/'+p.chabak.related+'/#'+p.id:
-  chabakExtras.includes(p)?'/camping/theme/car-camping/#'+p.id:guideLink(p);
+  guideLink(p);
 const mapLink=id=>'/?show='+encodeURIComponent(id==='spa200'?'place-spa200':id);
 // Avoid directing drivers to a city centroid in older location-only records.
 const areaOnly=p=>p.type==='sauna' && p.approx && !/\d/.test(p.address);

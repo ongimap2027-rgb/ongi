@@ -3,6 +3,7 @@ const $=s=>document.querySelector(s);
 const phoneLayout=matchMedia('(max-width: 800px)');
 const mobile=()=>phoneLayout.matches;
 const elPane=$('#pane'),content=$('#pane-content'),dialog=$('#dialog'),search=$('#search'),listBtn=$('#listbtn');
+const discovery=content.innerHTML;
 const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
 // Keep the separate stops searchable and bookmarkable without inflating
 // the ordinary campground list or reusing an existing campground's pin.
@@ -143,6 +144,15 @@ function matchingPlaces(){
 function saveButton(id,style=''){
  let mark=saved.has(id);return `<button class="save ${style}${mark?' marked':''}" aria-label="${esc(get(id).title||get(id).name)} ${mark?'저장 취소':'저장'}" aria-pressed="${mark}" data-save="${id}">${icon('bookmark',20)}</button>`;
 }
+window.addEventListener('pageshow',event=>{
+ if(!event.persisted||!stored)return;
+ try{
+   const next=new Set(JSON.parse(localStorage.getItem('ongi-favorites-v1')||'[]').filter(id=>get(id)));
+   if(next.size===saved.size&&[...next].every(id=>saved.has(id)))return;
+   saved=next;
+   render('keep',true);
+ }catch{}
+});
 function save(id){
  if(saved.has(id))saved.delete(id);else saved.add(id);
  try{localStorage.setItem('ongi-favorites-v1',JSON.stringify([...saved]));stored=true}catch{stored=false}
@@ -203,7 +213,7 @@ function displayCourses(data){
    `<button data-courses="${g.key}" aria-pressed="${g.key===state.courseView}" ${g.list.length?'':'disabled'}>${g.label} <b>${g.list.length}</b></button>`
  ).join('')}</div>`;
  const note=state.courseView==='winter'?'<p class="winter-note">'+winterNote+'</p>':'';
- return head+scrollBody(tabs+note+guideBar('course')+collectionBar(data)+list.map(r=>routeCard(r)).join('')+`<p class="end-note">사진을 누르면 코스와 사진 출처를 볼 수 있어요.</p>`);
+ return head+scrollBody(tabs+note+guideBar('course')+collectionBar(data)+(state.courseView==='all'?discovery:'')+list.map(r=>routeCard(r)).join('')+`<p class="end-note">사진을 누르면 코스와 사진 출처를 볼 수 있어요.</p>`);
 }
 function showCourses(key){
  if(!courseGroups.some(g=>g.key===key))return;
@@ -238,9 +248,9 @@ function displayList(data){
     collectionBar(data)+(!isNew&&!state.q&&state.category!=='all'?guideBar(state.category):'')+(isNew?'<p class="subtle intro">2025~2026년에 문을 열거나 새로 단장한 곳이에요. 지역과 테마로 좁혀 보세요.</p>':'')+
     (data.length?data.map(p=>locationRow(p,distances.has(p)?'직선 '+distanceText(distances.get(p)):'')).join(''):empty('일치하는 장소가 없어요.')));
 }
-function bar(label,id){
+function bar(id){
  const page=tripUrl(get(id));
- return `<div class="detail-bar"><button data-action="back" class="back">${icon('left',18)}${label}</button><div><a class="guide-button" href="${esc(page)}">상세 페이지 ${icon('right',14)}</a>${saveButton(id)}<button class="close" aria-label="상세 닫기" data-action="dismiss">${icon('x',20)}</button></div></div>`
+ return `<div class="detail-bar"><button data-action="back" class="back">${icon('left',18)}홈으로</button><div><a class="guide-button" href="${esc(page)}">상세 페이지 ${icon('right',14)}</a>${saveButton(id)}<button class="close" aria-label="상세 닫기" data-action="dismiss">${icon('x',20)}</button></div></div>`
 }
 function tripOptions(r){
  const other=(r.alternatives||[]).map(id=>`<button class="secondary" data-open="${id}">다른 사우나 · ${esc(get(id).name)} ${icon('right',14)}</button>`);
@@ -248,10 +258,10 @@ function tripOptions(r){
  for(const name of r.coast||[])other.push(sourceLink(naverPlaceLink({region:r.area,name}),name+' 위치'));
  return other.length?`<div class="trip-options">${other.join('')}</div>`:'';
 }
-function courseDetail(r,prev){
+function courseDetail(r){
  const a=get(r.a),b=get(r.b);
  const samePin=eq(a,b);
- return bar(prev,r.id)+scrollBody(`<div class="detail route-detail">${photo(r,true)}
+ return bar(r.id)+scrollBody(`<div class="detail route-detail">${photo(r,true)}
     <h2>${esc(r.title)}</h2>
     <div class="distance">${icon('route',17)}${dist(a,b)} <span>·</span> ${r.visit?'산책 후 사우나':r.winter?'겨울 캠핑 후 사우나':'캠핑 후 사우나'} · 1박 2일</div>
     <p class="description">${esc(r.desc)}</p>
@@ -274,11 +284,11 @@ function courseDetail(r,prev){
 function detailRow(ic,label,value,addon=''){
  return `<div class="fact">${icon(ic,18)}<div><small>${label}</small><span>${esc(value)}</span></div>${addon}</div>`;
 }
-function placeDetail(p,prev){
+function placeDetail(p){
  const near=p.inactive||areaOnly(p)?[]:places.filter(o=>nearbyCandidate(o)&&o.type!==p.type).map(o=>({p:o,d:km(p,o)})).sort((a,b)=>a.d-b.d).slice(0,3);
  const course=routes.find(r=>tripStops(r).includes(p.id));
  const otherStop=chabakExtras.find(x=>x.chabak.related===p.id);
- return bar(prev,p.id)+scrollBody(`<div class="detail place-detail">
+ return bar(p.id)+scrollBody(`<div class="detail place-detail">
   <div class="where ${p.type}">${icon(p.chabak?'car':p.type,20)}${p.courseOnly?'코스 방문지':p.chabak?chabakTheme:typeWord[p.type]}<span>·</span>${esc(areaText(p))}</div>
   <h2>${esc(p.name)}</h2>
   ${p.inactive?`<section class="inactive-note"><strong>${esc(p.inactive.label)}</strong><p>${esc(p.inactive.note)}</p>${p.inactive.source?sourceLink(p.inactive.source,'운영 상태 확인'):''}</section>`:''}
@@ -294,7 +304,10 @@ function placeDetail(p,prev){
   ${p.hours?detailRow('clock',p.type==='camp'?'입실·퇴실':'운영 시간',p.hours):''}`}
   </section>
   <div class="links">
-  ${!p.inactive&&p.source?sourceLink(p.source,p.chabak&&!p.auto?'장소 정보':'시설 정보 출처'):''}
+  ${p.officialUrl?sourceLink(p.officialUrl,'공식 홈페이지'):''}
+  ${p.placeUrl?sourceLink(p.placeUrl,'네이버 플레이스'):''}
+  ${(p.visitSources||[]).filter(([url])=>url!==p.source&&url!==p.auto?.reference).map(([url,label])=>sourceLink(url,label)).join('')}
+  ${!p.inactive&&p.source&&p.source!==p.officialUrl?sourceLink(p.source,p.chabak&&!p.auto?'장소 정보':'시설 정보 출처'):''}
   ${p.coordSource?sourceLink(p.coordSource,'위치 출처'):''}
   ${p.spa?.geoSource?sourceLink(p.spa.geoSource,'위치 출처'):''}
   ${p.auto?.reference&&p.auto.reference!==p.inactive?.source?sourceLink(p.auto.reference,'고캠핑 정보'):''}
@@ -404,10 +417,8 @@ function render(kind='keep',keepScroll=false){
  syncDetailURL();
  let data=currentRows();const selected=get(state.focus);
  const detail=Boolean(selected);
- let previous=stack.at(-1)?.state;
- let prev=previous?.focus?(get(previous.focus)?.title?'코스 상세':'장소 상세'):(state.theme===chabakTheme?chabakTheme:state.view==='home'?'추천 코스':state.view==='new'?'신상 사우나':state.view==='saved'?'저장함':state.q?'검색 결과':'장소 목록');
  let y=keepScroll?$('#scrollbody')?.scrollTop:0;
- content.innerHTML=detail?(selected.title?courseDetail(selected,prev):placeDetail(selected,prev)):state.view==='home'?displayCourses(data):displayList(data);
+ content.innerHTML=detail?(selected.title?courseDetail(selected):placeDetail(selected)):state.view==='home'?displayCourses(data):displayList(data);
  if(y)$('#scrollbody').scrollTop=y;
  headerState(data);
  let focus=detail?(selected.title?[get(selected.a),get(selected.b)]:[selected]):[];

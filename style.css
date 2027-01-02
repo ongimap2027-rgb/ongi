@@ -575,3 +575,9 @@ figcaption a,.photo-sources summary{text-decoration:underline;text-underline-off
 .guide-bar .ico-right{margin-left:auto}
 .guide-bar:hover,.guide-button:hover{text-decoration:underline}
 @media(max-width:360px){.detail-bar .back{font-size:.85rem;max-width:115px}.guide-button{margin:0;font-size:.8rem}}
+
+.discover{margin:14px 0 18px;padding:15px;border-radius:14px;background:#f7efe4;color:#543521}
+.discover h1{font-size:1.05rem;margin:0;letter-spacing:-.03em}
+.discover p{font-size:.875rem;line-height:1.5;margin:6px 0 10px;word-break:keep-all}
+.discover a{display:inline-block;background:#fffaf4;border-radius:16px;padding:8px 10px;margin:2px 4px 2px 0;font-size:.83rem;font-weight:650}
+.discover a:hover{text-decoration:underline}

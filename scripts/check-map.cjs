@@ -55,6 +55,28 @@ function load(width, query, savedIds = []) {
   }
   return code=>vm.runInContext(code,context);
 }
+load(390,'')(`
+  for(const p of [...places,...chabakExtras]){
+    const row=locationRow(p);
+    assert.ok(row.includes('<button class="place-open" data-open="'+p.id+'">'));
+    assert.ok(!row.includes('<a class="place-open"'));
+    assert.ok(bar(p.id).includes('href="'+esc(tripUrl(p))+'"'));
+    assert.ok(row.includes('data-save="'+p.id+'"'));
+  }
+`);
+for(const width of [390,1440]){
+  load(width,'')(`
+    expand(true);
+    $('#scrollbody').scrollTop=128;
+    const before=content.innerHTML;
+    openItem('s15');
+    assert.ok(content.innerHTML.includes('data-action="back" class="back">'+icon('left',18)+'홈으로</button>'));
+    back();
+    assert.equal(content.innerHTML,before);
+    assert.equal($('#scrollbody').scrollTop,128);
+    assert.ok(isOpen());
+  `);
+}
 // A pin on the collapsed map and a stop inside a course have different parents.
 const phone=load(390,'?from=share');
 phone(`
@@ -113,6 +135,7 @@ for(const width of [390,1440]){
       openItem(r.id);
       assert.equal(state.focus,r.id);
       assert.equal(map.focus[0],a);
+      assert.ok(content.innerHTML.includes('홈으로</button>'),r.id);
       assert.equal(map.focus[1],b);
       assert.equal(location.searchParams.get('show'),r.id);
       assert.ok(content.innerHTML.includes('data-naver="drive"'));
@@ -120,6 +143,7 @@ for(const width of [390,1440]){
       assert.ok(!content.innerHTML.includes('undefined'),r.id);
       for(const id of tripStops(r)){
         openItem(id);
+        assert.ok(content.innerHTML.includes('홈으로</button>'),id);
         assert.equal(state.focus,id);
         assert.ok(content.innerHTML.includes(esc(get(id).name)));
         assert.ok(!content.innerHTML.includes('href=""'),id);

@@ -3,15 +3,17 @@
 const fs = require('node:fs');
 const assert = require('node:assert/strict');
 const path = require('node:path');
-const {places, chabakExtras, courseStops, routes, guideLink, tripUrl, guideThemes, mapLink, areaOnly} = require('./catalog.cjs');
+const {places, photos, chabakExtras, courseStops, routes, guideLink, tripUrl, guideThemes, mapLink, areaOnly} = require('./catalog.cjs');
 const root=path.resolve(__dirname,'..');
 const base='https://ongimap.com';
 const read=url=>fs.readFileSync(path.join(root,url.endsWith('/')?url+'index.html':url),'utf8');
-const data=[...places,...routes];
+const data=[...places,...chabakExtras,...routes];
 const all=[...places,...chabakExtras];
 const directories=['/sauna/','/camping/','/course/','/course/theme/winter/',
   ...guideThemes.filter(t=>all.some(p=>t.accepts(p))).map(t=>t.url)];
 const pages=[...data.map(guideLink),...directories];
+for(const term of ['근처 사우나','근처 캠핑장','사우나 추천','캠핑장 추천','근처 찜질방'])
+  assert(read('/index.html').split('<body>')[1].includes(term),term);
 const site=read('/sitemap.xml');
 const listed=new Set([...site.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]));
 const rss=read('/rss.xml');
@@ -42,13 +44,29 @@ for(const url of pages){
 for(const p of data) {
   const url=guideLink(p), html=read(url);
   assert(html.includes('href="'+mapLink(p.id)+'"'),p.id);
-  assert.equal(listed.has(base+url),!!(p.desc?.trim()&&!p.inactive&&!areaOnly(p)),url);
+  assert.match(html, /id="home-back">.*홈으로<\/a>/,p.id);
+  if(!p.title){
+    assert(html.includes('id="favorite" data-id="'+p.id+'"'));
+    for(const label of ['사진 갤러리','시설 정보','방문 꿀팁','연계 코스']) assert(html.includes('<h2>'+label+'</h2>'),url);
+    const album=html.split('id="photos">')[1].split('</section>')[0];
+    const images=[...album.matchAll(/<img [^>]*src="([^"]+)"/g)];
+    const own=photos[p.id]?.file;
+    assert.equal(images.length,own&&!['car005','car011','car014','car024','car031','car040'].includes(p.id)?1:0,url);
+    for(const [,src] of images) assert.equal(src.replaceAll('&amp;','&'),own.startsWith('http')?own:'/'+own,url);
+    assert(!album.includes('다른 장소')&&!album.includes('주변 ·'),url);
+    assert(album.includes('네이버 사진 검색')||album.includes('네이버 플레이스 사진'),url);
+    const term=p.type==='camp'?'근처 사우나':'근처 캠핑장';
+    assert(html.match(/<title>(.*?)<\/title>/)[1].includes(term),url);
+    assert(html.match(/<meta name="description" content="([^"]+)/)[1].includes(term),url);
+    assert.equal(html.includes('네이버 길찾기'),!areaOnly(p));
+  }
+  assert.equal(listed.has(base+url),!!((p.desc?.trim()||p.address?.trim())&&!p.inactive&&!areaOnly(p)),url);
   if(!listed.has(base+url)){
     assert(html.includes('noindex,follow'));
     assert(!html.includes('adsbygoogle'));
   }
 }
-for(const p of [...chabakExtras,...courseStops]){
+for(const p of courseStops){
   const [url,fragment]=tripUrl(p).split('#');
   assert(pages.includes(url)&&read(url).includes('id="'+fragment+'"'),p.id);
 }
